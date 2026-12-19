@@ -1,0 +1,225 @@
+{
+  "name": "github-developers-by-country",
+  "title": "GitHub developers by country",
+  "description": "How many GitHub developer accounts each country has every quarter since 2020, and how many developers push code in each major programming language. India, with 29 million, is closing on the US (35 million) and added more in the past year.",
+  "keywords": [
+    "github developers by country",
+    "software developers by country",
+    "programming languages by country",
+    "github innovation graph",
+    "developer population",
+    "open source activity"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "CC0 1.0: GitHub Innovation Graph data are dedicated to the public domain.",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitHub Innovation Graph (github/innovationgraph): developers.csv and languages.csv",
+      "path": "https://github.com/github/innovationgraph"
+    },
+    {
+      "title": "DataHub country list (economy names)",
+      "path": "https://github.com/datasets/country-list"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 200,
+    "gate": {
+      "resources": {
+        "developers": {
+          "minRows": 5800,
+          "key": [
+            "iso2",
+            "quarter"
+          ]
+        },
+        "languages": {
+          "minRows": 60000,
+          "key": [
+            "iso2",
+            "quarter",
+            "language"
+          ]
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/github-developers.csv",
+      "name": "developers",
+      "title": "GitHub developer accounts by economy and quarter since 2020",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "iso2",
+          "quarter"
+        ],
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "string",
+            "description": "Quarter, e.g. 2026-Q2 (counts are as of its last day)."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code (EU: the European Union as a whole)."
+          },
+          {
+            "name": "economy",
+            "type": "string",
+            "description": "Country, territory or the European Union."
+          },
+          {
+            "name": "developers",
+            "type": "integer",
+            "description": "GitHub developer accounts located in the economy (by mode daily IP location), excluding bots and spam accounts."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/github-languages.csv",
+      "name": "languages",
+      "title": "Developers pushing code in the 25 most-used programming languages, by economy and quarter",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "iso2",
+          "quarter",
+          "language"
+        ],
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "string",
+            "description": "Quarter."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code (EU: the European Union as a whole)."
+          },
+          {
+            "name": "economy",
+            "type": "string",
+            "description": "Country, territory or the European Union."
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Programming language of the repository (GitHub Linguist)."
+          },
+          {
+            "name": "developers_pushing",
+            "type": "integer",
+            "description": "Unique developers in the economy who pushed code to a repository in that language during the quarter (do not sum across languages or economies)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "top4",
+      "title": "India is closing on the US: 29 million GitHub developers against 35 million in mid-2026",
+      "description": "GitHub developer accounts located in each country at the end of each quarter, millions, 2020 to mid-2026, for the four largest countries. In the year to mid-2026 India added 8.5 million accounts and the US 7.9 million.",
+      "resources": [
+        "developers"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": {
+              "field": "iso2",
+              "oneOf": [
+                "US",
+                "IN",
+                "CN",
+                "BR"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(datum.developers) / 1e6",
+            "as": "m"
+          },
+          {
+            "calculate": "datetime(toNumber(slice(datum.quarter, 0, 4)), toNumber(slice(datum.quarter, 6, 7)) * 3, 0)",
+            "as": "d"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2.2
+        },
+        "encoding": {
+          "x": {
+            "field": "d",
+            "type": "temporal",
+            "title": null,
+            "axis": {
+              "format": "%Y"
+            }
+          },
+          "y": {
+            "field": "m",
+            "type": "quantitative",
+            "title": "GitHub developer accounts (millions)"
+          },
+          "color": {
+            "field": "economy",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "United States",
+              "India",
+              "China",
+              "Brazil"
+            ],
+            "scale": {
+              "range": [
+                "#111827",
+                "#b91c1c",
+                "#2563eb",
+                "#9ca3af"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "economy",
+              "title": "Country"
+            },
+            {
+              "field": "quarter",
+              "title": "Quarter"
+            },
+            {
+              "field": "m",
+              "title": "Millions",
+              "format": ".1f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,5889 @@
+quarter,iso2,economy,developers
+2020-Q1,AF,Afghanistan,6481
+2020-Q2,AF,Afghanistan,7457
+2020-Q3,AF,Afghanistan,8214
+2020-Q4,AF,Afghanistan,9236
+2021-Q1,AF,Afghanistan,10176
+2021-Q2,AF,Afghanistan,11195
+2021-Q3,AF,Afghanistan,12024
+2021-Q4,AF,Afghanistan,13038
+2022-Q1,AF,Afghanistan,14215
+2022-Q2,AF,Afghanistan,15473
+2022-Q3,AF,Afghanistan,16913
+2022-Q4,AF,Afghanistan,18290
+2023-Q1,AF,Afghanistan,19894
+2023-Q2,AF,Afghanistan,21664
+2023-Q3,AF,Afghanistan,23912
+2023-Q4,AF,Afghanistan,25795
+2024-Q1,AF,Afghanistan,28223
+2024-Q2,AF,Afghanistan,30143
+2024-Q3,AF,Afghanistan,32356
+2024-Q4,AF,Afghanistan,35158
+2025-Q1,AF,Afghanistan,38203
+2025-Q2,AF,Afghanistan,41629
+2025-Q3,AF,Afghanistan,47750
+2025-Q4,AF,Afghanistan,54155
+2026-Q1,AF,Afghanistan,59957
+2026-Q2,AF,Afghanistan,66531
+2020-Q1,AL,Albania,28833
+2020-Q2,AL,Albania,31852
+2020-Q3,AL,Albania,34198
+2020-Q4,AL,Albania,37541
+2021-Q1,AL,Albania,40744
+2021-Q2,AL,Albania,43582
+2021-Q3,AL,Albania,44938
+2021-Q4,AL,Albania,46795
+2022-Q1,AL,Albania,49486
+2022-Q2,AL,Albania,53489
+2022-Q3,AL,Albania,55658
+2022-Q4,AL,Albania,56814
+2023-Q1,AL,Albania,58221
+2023-Q2,AL,Albania,60525
+2023-Q3,AL,Albania,62709
+2023-Q4,AL,Albania,65419
+2024-Q1,AL,Albania,68358
+2024-Q2,AL,Albania,70631
+2024-Q3,AL,Albania,73563
+2024-Q4,AL,Albania,75961
+2025-Q1,AL,Albania,81106
+2025-Q2,AL,Albania,83901
+2025-Q3,AL,Albania,88782
+2025-Q4,AL,Albania,94816
+2026-Q1,AL,Albania,103489
+2026-Q2,AL,Albania,111115
+2020-Q1,DZ,Algeria,91819
+2020-Q2,DZ,Algeria,103633
+2020-Q3,DZ,Algeria,112889
+2020-Q4,DZ,Algeria,122426
+2021-Q1,DZ,Algeria,132744
+2021-Q2,DZ,Algeria,145009
+2021-Q3,DZ,Algeria,157075
+2021-Q4,DZ,Algeria,169045
+2022-Q1,DZ,Algeria,181881
+2022-Q2,DZ,Algeria,193177
+2022-Q3,DZ,Algeria,205340
+2022-Q4,DZ,Algeria,219383
+2023-Q1,DZ,Algeria,238157
+2023-Q2,DZ,Algeria,256873
+2023-Q3,DZ,Algeria,273534
+2023-Q4,DZ,Algeria,291726
+2024-Q1,DZ,Algeria,313294
+2024-Q2,DZ,Algeria,331205
+2024-Q3,DZ,Algeria,346777
+2024-Q4,DZ,Algeria,367363
+2025-Q1,DZ,Algeria,393565
+2025-Q2,DZ,Algeria,422835
+2025-Q3,DZ,Algeria,467820
+2025-Q4,DZ,Algeria,532883
+2026-Q1,DZ,Algeria,586990
+2026-Q2,DZ,Algeria,652936
+2020-Q1,AS,American Samoa,133
+2020-Q2,AS,American Samoa,160
+2020-Q3,AS,American Samoa,172
+2020-Q4,AS,American Samoa,188
+2021-Q1,AS,American Samoa,199
+2021-Q2,AS,American Samoa,216
+2021-Q3,AS,American Samoa,232
+2021-Q4,AS,American Samoa,250
+2022-Q1,AS,American Samoa,286
+2022-Q2,AS,American Samoa,324
+2022-Q3,AS,American Samoa,350
+2022-Q4,AS,American Samoa,371
+2023-Q1,AS,American Samoa,401
+2023-Q2,AS,American Samoa,435
+2023-Q3,AS,American Samoa,462
+2023-Q4,AS,American Samoa,489
+2024-Q1,AS,American Samoa,518
+2024-Q2,AS,American Samoa,544
+2024-Q3,AS,American Samoa,564
+2024-Q4,AS,American Samoa,593
+2025-Q1,AS,American Samoa,630
+2025-Q2,AS,American Samoa,711
+2025-Q3,AS,American Samoa,723
+2025-Q4,AS,American Samoa,790
+2026-Q1,AS,American Samoa,830
+2026-Q2,AS,American Samoa,926
+2020-Q1,AD,Andorra,1026
+2020-Q2,AD,Andorra,1188
+2020-Q3,AD,Andorra,1281
+2020-Q4,AD,Andorra,1389
+2021-Q1,AD,Andorra,1543
+2021-Q2,AD,Andorra,1686
+2021-Q3,AD,Andorra,1790
+2021-Q4,AD,Andorra,1898
+2022-Q1,AD,Andorra,2113
+2022-Q2,AD,Andorra,2305
+2022-Q3,AD,Andorra,2418
+2022-Q4,AD,Andorra,2629
+2023-Q1,AD,Andorra,2906
+2023-Q2,AD,Andorra,3181
+2023-Q3,AD,Andorra,3392
+2023-Q4,AD,Andorra,3643
+2024-Q1,AD,Andorra,3975
+2024-Q2,AD,Andorra,4092
+2024-Q3,AD,Andorra,4291
+2024-Q4,AD,Andorra,4723
+2025-Q1,AD,Andorra,5042
+2025-Q2,AD,Andorra,5510
+2025-Q3,AD,Andorra,6022
+2025-Q4,AD,Andorra,6593
+2026-Q1,AD,Andorra,7489
+2026-Q2,AD,Andorra,8427
+2020-Q1,AO,Angola,7156
+2020-Q2,AO,Angola,8310
+2020-Q3,AO,Angola,9402
+2020-Q4,AO,Angola,10554
+2021-Q1,AO,Angola,11601
+2021-Q2,AO,Angola,12850
+2021-Q3,AO,Angola,14041
+2021-Q4,AO,Angola,15173
+2022-Q1,AO,Angola,16473
+2022-Q2,AO,Angola,17817
+2022-Q3,AO,Angola,18931
+2022-Q4,AO,Angola,20396
+2023-Q1,AO,Angola,22138
+2023-Q2,AO,Angola,24114
+2023-Q3,AO,Angola,26665
+2023-Q4,AO,Angola,29325
+2024-Q1,AO,Angola,31944
+2024-Q2,AO,Angola,34555
+2024-Q3,AO,Angola,37430
+2024-Q4,AO,Angola,41323
+2025-Q1,AO,Angola,46997
+2025-Q2,AO,Angola,51884
+2025-Q3,AO,Angola,60554
+2025-Q4,AO,Angola,70305
+2026-Q1,AO,Angola,81314
+2026-Q2,AO,Angola,93395
+2020-Q1,AI,Anguilla,102
+2020-Q2,AI,Anguilla,161
+2020-Q3,AI,Anguilla,185
+2020-Q4,AI,Anguilla,219
+2021-Q1,AI,Anguilla,248
+2021-Q2,AI,Anguilla,297
+2021-Q3,AI,Anguilla,298
+2021-Q4,AI,Anguilla,324
+2022-Q1,AI,Anguilla,333
+2022-Q2,AI,Anguilla,326
+2022-Q3,AI,Anguilla,345
+2022-Q4,AI,Anguilla,349
+2023-Q1,AI,Anguilla,365
+2023-Q2,AI,Anguilla,382
+2023-Q3,AI,Anguilla,387
+2023-Q4,AI,Anguilla,401
+2024-Q1,AI,Anguilla,419
+2024-Q2,AI,Anguilla,440
+2024-Q3,AI,Anguilla,487
+2024-Q4,AI,Anguilla,572
+2025-Q1,AI,Anguilla,548
+2025-Q2,AI,Anguilla,552
+2025-Q3,AI,Anguilla,548
+2025-Q4,AI,Anguilla,571
+2026-Q1,AI,Anguilla,634
+2026-Q2,AI,Anguilla,2028
+2026-Q2,AQ,Antarctica,151
+2020-Q1,AG,Antigua and Barbuda,553
+2020-Q2,AG,Antigua and Barbuda,628
+2020-Q3,AG,Antigua and Barbuda,633
+2020-Q4,AG,Antigua and Barbuda,662
+2021-Q1,AG,Antigua and Barbuda,719
+2021-Q2,AG,Antigua and Barbuda,786
+2021-Q3,AG,Antigua and Barbuda,830
+2021-Q4,AG,Antigua and Barbuda,878
+2022-Q1,AG,Antigua and Barbuda,993
+2022-Q2,AG,Antigua and Barbuda,1098
+2022-Q3,AG,Antigua and Barbuda,1162
+2022-Q4,AG,Antigua and Barbuda,1253
+2023-Q1,AG,Antigua and Barbuda,1325
+2023-Q2,AG,Antigua and Barbuda,1366
+2023-Q3,AG,Antigua and Barbuda,1455
+2023-Q4,AG,Antigua and Barbuda,1476
+2024-Q1,AG,Antigua and Barbuda,1558
+2024-Q2,AG,Antigua and Barbuda,1635
+2024-Q3,AG,Antigua and Barbuda,1753
+2024-Q4,AG,Antigua and Barbuda,1837
+2025-Q1,AG,Antigua and Barbuda,1957
+2025-Q2,AG,Antigua and Barbuda,2251
+2025-Q3,AG,Antigua and Barbuda,2201
+2025-Q4,AG,Antigua and Barbuda,2351
+2026-Q1,AG,Antigua and Barbuda,2570
+2026-Q2,AG,Antigua and Barbuda,2826
+2020-Q1,AR,Argentina,280922
+2020-Q2,AR,Argentina,318451
+2020-Q3,AR,Argentina,355388
+2020-Q4,AR,Argentina,384559
+2021-Q1,AR,Argentina,411159
+2021-Q2,AR,Argentina,451295
+2021-Q3,AR,Argentina,492810
+2021-Q4,AR,Argentina,527540
+2022-Q1,AR,Argentina,578400
+2022-Q2,AR,Argentina,637275
+2022-Q3,AR,Argentina,696258
+2022-Q4,AR,Argentina,741211
+2023-Q1,AR,Argentina,801254
+2023-Q2,AR,Argentina,870966
+2023-Q3,AR,Argentina,927049
+2023-Q4,AR,Argentina,969604
+2024-Q1,AR,Argentina,1026667
+2024-Q2,AR,Argentina,1082163
+2024-Q3,AR,Argentina,1130022
+2024-Q4,AR,Argentina,1173944
+2025-Q1,AR,Argentina,1223581
+2025-Q2,AR,Argentina,1293018
+2025-Q3,AR,Argentina,1390918
+2025-Q4,AR,Argentina,1485741
+2026-Q1,AR,Argentina,1599355
+2026-Q2,AR,Argentina,1761088
+2020-Q1,AM,Armenia,31298
+2020-Q2,AM,Armenia,34296
+2020-Q3,AM,Armenia,36975
+2020-Q4,AM,Armenia,39501
+2021-Q1,AM,Armenia,42696
+2021-Q2,AM,Armenia,45631
+2021-Q3,AM,Armenia,48884
+2021-Q4,AM,Armenia,52206
+2022-Q1,AM,Armenia,56410
+2022-Q2,AM,Armenia,64712
+2022-Q3,AM,Armenia,67845
+2022-Q4,AM,Armenia,75703
+2023-Q1,AM,Armenia,81482
+2023-Q2,AM,Armenia,86107
+2023-Q3,AM,Armenia,90234
+2023-Q4,AM,Armenia,93483
+2024-Q1,AM,Armenia,97456
+2024-Q2,AM,Armenia,101120
+2024-Q3,AM,Armenia,104855
+2024-Q4,AM,Armenia,108552
+2025-Q1,AM,Armenia,114516
+2025-Q2,AM,Armenia,116873
+2025-Q3,AM,Armenia,123705
+2025-Q4,AM,Armenia,131918
+2026-Q1,AM,Armenia,141176
+2026-Q2,AM,Armenia,151675
+2020-Q1,AW,Aruba,1006
+2020-Q2,AW,Aruba,1139
+2020-Q3,AW,Aruba,1230
+2020-Q4,AW,Aruba,1304
+2021-Q1,AW,Aruba,1411
+2021-Q2,AW,Aruba,1497
+2021-Q3,AW,Aruba,1589
+2021-Q4,AW,Aruba,1653
+2022-Q1,AW,Aruba,1741
+2022-Q2,AW,Aruba,1808
+2022-Q3,AW,Aruba,1924
+2022-Q4,AW,Aruba,1958
+2023-Q1,AW,Aruba,2070
+2023-Q2,AW,Aruba,2173
+2023-Q3,AW,Aruba,2263
+2023-Q4,AW,Aruba,2352
+2024-Q1,AW,Aruba,2477
+2024-Q2,AW,Aruba,2554
+2024-Q3,AW,Aruba,2652
+2024-Q4,AW,Aruba,2828
+2025-Q1,AW,Aruba,2932
+2025-Q2,AW,Aruba,3198
+2025-Q3,AW,Aruba,3351
+2025-Q4,AW,Aruba,3570
+2026-Q1,AW,Aruba,3848
+2026-Q2,AW,Aruba,4294
+2020-Q1,AU,Australia,678548
+2020-Q2,AU,Australia,734852
+2020-Q3,AU,Australia,787386
+2020-Q4,AU,Australia,823279
+2021-Q1,AU,Australia,864370
+2021-Q2,AU,Australia,909967
+2021-Q3,AU,Australia,963984
+2021-Q4,AU,Australia,1006710
+2022-Q1,AU,Australia,1066359
+2022-Q2,AU,Australia,1125184
+2022-Q3,AU,Australia,1181691
+2022-Q4,AU,Australia,1231761
+2023-Q1,AU,Australia,1292102
+2023-Q2,AU,Australia,1366384
+2023-Q3,AU,Australia,1439219
+2023-Q4,AU,Australia,1498591
+2024-Q1,AU,Australia,1574903
+2024-Q2,AU,Australia,1646351
+2024-Q3,AU,Australia,1719948
+2024-Q4,AU,Australia,1785160
+2025-Q1,AU,Australia,1870706
+2025-Q2,AU,Australia,1978084
+2025-Q3,AU,Australia,2106533
+2025-Q4,AU,Australia,2217966
+2026-Q1,AU,Australia,2368357
+2026-Q2,AU,Australia,2570949
+2020-Q1,AT,Austria,148081
+2020-Q2,AT,Austria,158917
+2020-Q3,AT,Austria,167753
+2020-Q4,AT,Austria,181245
+2021-Q1,AT,Austria,194191
+2021-Q2,AT,Austria,204619
+2021-Q3,AT,Austria,213986
+2021-Q4,AT,Austria,226778
+2022-Q1,AT,Austria,242864
+2022-Q2,AT,Austria,256698
+2022-Q3,AT,Austria,268691
+2022-Q4,AT,Austria,283530
+2023-Q1,AT,Austria,299861
+2023-Q2,AT,Austria,316584
+2023-Q3,AT,Austria,331849
+2023-Q4,AT,Austria,350282
+2024-Q1,AT,Austria,372722
+2024-Q2,AT,Austria,390566
+2024-Q3,AT,Austria,406297
+2024-Q4,AT,Austria,428437
+2025-Q1,AT,Austria,457562
+2025-Q2,AT,Austria,483425
+2025-Q3,AT,Austria,518862
+2025-Q4,AT,Austria,559921
+2026-Q1,AT,Austria,611388
+2026-Q2,AT,Austria,663325
+2020-Q1,AZ,Azerbaijan,25130
+2020-Q2,AZ,Azerbaijan,30536
+2020-Q3,AZ,Azerbaijan,35233
+2020-Q4,AZ,Azerbaijan,37908
+2021-Q1,AZ,Azerbaijan,42581
+2021-Q2,AZ,Azerbaijan,46598
+2021-Q3,AZ,Azerbaijan,50341
+2021-Q4,AZ,Azerbaijan,54354
+2022-Q1,AZ,Azerbaijan,60005
+2022-Q2,AZ,Azerbaijan,65003
+2022-Q3,AZ,Azerbaijan,70881
+2022-Q4,AZ,Azerbaijan,77114
+2023-Q1,AZ,Azerbaijan,83478
+2023-Q2,AZ,Azerbaijan,89643
+2023-Q3,AZ,Azerbaijan,97249
+2023-Q4,AZ,Azerbaijan,103201
+2024-Q1,AZ,Azerbaijan,110204
+2024-Q2,AZ,Azerbaijan,115054
+2024-Q3,AZ,Azerbaijan,120797
+2024-Q4,AZ,Azerbaijan,126911
+2025-Q1,AZ,Azerbaijan,136030
+2025-Q2,AZ,Azerbaijan,143069
+2025-Q3,AZ,Azerbaijan,157848
+2025-Q4,AZ,Azerbaijan,176566
+2026-Q1,AZ,Azerbaijan,195331
+2026-Q2,AZ,Azerbaijan,214005
+2020-Q1,BS,Bahamas,2431
+2020-Q2,BS,Bahamas,2926
+2020-Q3,BS,Bahamas,3276
+2020-Q4,BS,Bahamas,3648
+2021-Q1,BS,Bahamas,4003
+2021-Q2,BS,Bahamas,4303
+2021-Q3,BS,Bahamas,4558
+2021-Q4,BS,Bahamas,4867
+2022-Q1,BS,Bahamas,5283
+2022-Q2,BS,Bahamas,5662
+2022-Q3,BS,Bahamas,5914
+2022-Q4,BS,Bahamas,6150
+2023-Q1,BS,Bahamas,6440
+2023-Q2,BS,Bahamas,6726
+2023-Q3,BS,Bahamas,6955
+2023-Q4,BS,Bahamas,7177
+2024-Q1,BS,Bahamas,7642
+2024-Q2,BS,Bahamas,7873
+2024-Q3,BS,Bahamas,8046
+2024-Q4,BS,Bahamas,8505
+2025-Q1,BS,Bahamas,8950
+2025-Q2,BS,Bahamas,9312
+2025-Q3,BS,Bahamas,9727
+2025-Q4,BS,Bahamas,10337
+2026-Q1,BS,Bahamas,11344
+2026-Q2,BS,Bahamas,12318
+2020-Q1,BH,Bahrain,9381
+2020-Q2,BH,Bahrain,10836
+2020-Q3,BH,Bahrain,12182
+2020-Q4,BH,Bahrain,13588
+2021-Q1,BH,Bahrain,14877
+2021-Q2,BH,Bahrain,16170
+2021-Q3,BH,Bahrain,17405
+2021-Q4,BH,Bahrain,19084
+2022-Q1,BH,Bahrain,20701
+2022-Q2,BH,Bahrain,22089
+2022-Q3,BH,Bahrain,23345
+2022-Q4,BH,Bahrain,24950
+2023-Q1,BH,Bahrain,26988
+2023-Q2,BH,Bahrain,29282
+2023-Q3,BH,Bahrain,31017
+2023-Q4,BH,Bahrain,33198
+2024-Q1,BH,Bahrain,35254
+2024-Q2,BH,Bahrain,36939
+2024-Q3,BH,Bahrain,38462
+2024-Q4,BH,Bahrain,40923
+2025-Q1,BH,Bahrain,45181
+2025-Q2,BH,Bahrain,47722
+2025-Q3,BH,Bahrain,51539
+2025-Q4,BH,Bahrain,57359
+2026-Q1,BH,Bahrain,62656
+2026-Q2,BH,Bahrain,68372
+2020-Q1,BD,Bangladesh,215789
+2020-Q2,BD,Bangladesh,246934
+2020-Q3,BD,Bangladesh,279159
+2020-Q4,BD,Bangladesh,312435
+2021-Q1,BD,Bangladesh,342028
+2021-Q2,BD,Bangladesh,376506
+2021-Q3,BD,Bangladesh,413698
+2021-Q4,BD,Bangladesh,458953
+2022-Q1,BD,Bangladesh,498464
+2022-Q2,BD,Bangladesh,529276
+2022-Q3,BD,Bangladesh,568145
+2022-Q4,BD,Bangladesh,615925
+2023-Q1,BD,Bangladesh,711521
+2023-Q2,BD,Bangladesh,805826
+2023-Q3,BD,Bangladesh,945696
+2023-Q4,BD,Bangladesh,1073374
+2024-Q1,BD,Bangladesh,1156619
+2024-Q2,BD,Bangladesh,1200916
+2024-Q3,BD,Bangladesh,1247382
+2024-Q4,BD,Bangladesh,1321053
+2025-Q1,BD,Bangladesh,1399654
+2025-Q2,BD,Bangladesh,1475344
+2025-Q3,BD,Bangladesh,1612960
+2025-Q4,BD,Bangladesh,1748240
+2026-Q1,BD,Bangladesh,1882249
+2026-Q2,BD,Bangladesh,2029710
+2020-Q1,BB,Barbados,3049
+2020-Q2,BB,Barbados,3428
+2020-Q3,BB,Barbados,3686
+2020-Q4,BB,Barbados,3970
+2021-Q1,BB,Barbados,4343
+2021-Q2,BB,Barbados,4566
+2021-Q3,BB,Barbados,4743
+2021-Q4,BB,Barbados,4985
+2022-Q1,BB,Barbados,5327
+2022-Q2,BB,Barbados,5591
+2022-Q3,BB,Barbados,5796
+2022-Q4,BB,Barbados,6001
+2023-Q1,BB,Barbados,6223
+2023-Q2,BB,Barbados,6491
+2023-Q3,BB,Barbados,6728
+2023-Q4,BB,Barbados,6973
+2024-Q1,BB,Barbados,7291
+2024-Q2,BB,Barbados,7497
+2024-Q3,BB,Barbados,7720
+2024-Q4,BB,Barbados,8230
+2025-Q1,BB,Barbados,8685
+2025-Q2,BB,Barbados,9168
+2025-Q3,BB,Barbados,9533
+2025-Q4,BB,Barbados,9982
+2026-Q1,BB,Barbados,10660
+2026-Q2,BB,Barbados,11735
+2020-Q1,BY,Belarus,148529
+2020-Q2,BY,Belarus,158595
+2020-Q3,BY,Belarus,170054
+2020-Q4,BY,Belarus,181242
+2021-Q1,BY,Belarus,194051
+2021-Q2,BY,Belarus,204731
+2021-Q3,BY,Belarus,216789
+2021-Q4,BY,Belarus,231051
+2022-Q1,BY,Belarus,246969
+2022-Q2,BY,Belarus,253594
+2022-Q3,BY,Belarus,263163
+2022-Q4,BY,Belarus,273207
+2023-Q1,BY,Belarus,281666
+2023-Q2,BY,Belarus,290484
+2023-Q3,BY,Belarus,297656
+2023-Q4,BY,Belarus,306332
+2024-Q1,BY,Belarus,317967
+2024-Q2,BY,Belarus,326258
+2024-Q3,BY,Belarus,333334
+2024-Q4,BY,Belarus,341334
+2025-Q1,BY,Belarus,352093
+2025-Q2,BY,Belarus,358848
+2025-Q3,BY,Belarus,372944
+2025-Q4,BY,Belarus,390305
+2026-Q1,BY,Belarus,407977
+2026-Q2,BY,Belarus,424593
+2020-Q1,BE,Belgium,215927
+2020-Q2,BE,Belgium,232366
+2020-Q3,BE,Belgium,246364
+2020-Q4,BE,Belgium,265029
+2021-Q1,BE,Belgium,282771
+2021-Q2,BE,Belgium,296092
+2021-Q3,BE,Belgium,308251
+2021-Q4,BE,Belgium,325754
+2022-Q1,BE,Belgium,347648
+2022-Q2,BE,Belgium,364198
+2022-Q3,BE,Belgium,378625
+2022-Q4,BE,Belgium,397241
+2023-Q1,BE,Belgium,418586
+2023-Q2,BE,Belgium,437457
+2023-Q3,BE,Belgium,454427
+2023-Q4,BE,Belgium,476604
+2024-Q1,BE,Belgium,501472
+2024-Q2,BE,Belgium,518561
+2024-Q3,BE,Belgium,536055
+2024-Q4,BE,Belgium,560768
+2025-Q1,BE,Belgium,589582
+2025-Q2,BE,Belgium,617775
+2025-Q3,BE,Belgium,652073
+2025-Q4,BE,Belgium,696057
+2026-Q1,BE,Belgium,748934
+2026-Q2,BE,Belgium,806986
+2020-Q1,BZ,Belize,1675
+2020-Q2,BZ,Belize,1891
+2020-Q3,BZ,Belize,2170
+2020-Q4,BZ,Belize,2462
+2021-Q1,BZ,Belize,2696
+2021-Q2,BZ,Belize,2896
+2021-Q3,BZ,Belize,3170
+2021-Q4,BZ,Belize,3416
+2022-Q1,BZ,Belize,3657
+2022-Q2,BZ,Belize,3854
+2022-Q3,BZ,Belize,4105
+2022-Q4,BZ,Belize,4325
+2023-Q1,BZ,Belize,4709
+2023-Q2,BZ,Belize,4991
+2023-Q3,BZ,Belize,5282
+2023-Q4,BZ,Belize,5517
+2024-Q1,BZ,Belize,5941
+2024-Q2,BZ,Belize,6159
+2024-Q3,BZ,Belize,6399
+2024-Q4,BZ,Belize,6775
+2025-Q1,BZ,Belize,7214
+2025-Q2,BZ,Belize,7696
+2025-Q3,BZ,Belize,8153
+2025-Q4,BZ,Belize,8919
+2026-Q1,BZ,Belize,9715
+2026-Q2,BZ,Belize,10479
+2020-Q1,BJ,Benin,6329
+2020-Q2,BJ,Benin,7239
+2020-Q3,BJ,Benin,8303
+2020-Q4,BJ,Benin,9483
+2021-Q1,BJ,Benin,11223
+2021-Q2,BJ,Benin,13229
+2021-Q3,BJ,Benin,14569
+2021-Q4,BJ,Benin,16107
+2022-Q1,BJ,Benin,17593
+2022-Q2,BJ,Benin,19009
+2022-Q3,BJ,Benin,20636
+2022-Q4,BJ,Benin,21971
+2023-Q1,BJ,Benin,23839
+2023-Q2,BJ,Benin,25934
+2023-Q3,BJ,Benin,27719
+2023-Q4,BJ,Benin,29437
+2024-Q1,BJ,Benin,31293
+2024-Q2,BJ,Benin,33682
+2024-Q3,BJ,Benin,35779
+2024-Q4,BJ,Benin,38346
+2025-Q1,BJ,Benin,42377
+2025-Q2,BJ,Benin,47014
+2025-Q3,BJ,Benin,53043
+2025-Q4,BJ,Benin,59062
+2026-Q1,BJ,Benin,66467
+2026-Q2,BJ,Benin,76908
+2020-Q1,BM,Bermuda,1061
+2020-Q2,BM,Bermuda,1163
+2020-Q3,BM,Bermuda,1240
+2020-Q4,BM,Bermuda,1329
+2021-Q1,BM,Bermuda,1421
+2021-Q2,BM,Bermuda,1482
+2021-Q3,BM,Bermuda,1560
+2021-Q4,BM,Bermuda,1631
+2022-Q1,BM,Bermuda,1710
+2022-Q2,BM,Bermuda,1756
+2022-Q3,BM,Bermuda,1826
+2022-Q4,BM,Bermuda,1883
+2023-Q1,BM,Bermuda,1927
+2023-Q2,BM,Bermuda,1993
+2023-Q3,BM,Bermuda,2061
+2023-Q4,BM,Bermuda,2161
+2024-Q1,BM,Bermuda,2215
+2024-Q2,BM,Bermuda,2281
+2024-Q3,BM,Bermuda,2382
+2024-Q4,BM,Bermuda,2662
+2025-Q1,BM,Bermuda,2658
+2025-Q2,BM,Bermuda,2765
+2025-Q3,BM,Bermuda,2923
+2025-Q4,BM,Bermuda,2996
+2026-Q1,BM,Bermuda,3257
+2026-Q2,BM,Bermuda,3599
+2020-Q1,BT,Bhutan,1730
+2020-Q2,BT,Bhutan,2007
+2020-Q3,BT,Bhutan,2384
+2020-Q4,BT,Bhutan,2654
+2021-Q1,BT,Bhutan,2895
+2021-Q2,BT,Bhutan,3155
+2021-Q3,BT,Bhutan,3634
+2021-Q4,BT,Bhutan,3965
+2022-Q1,BT,Bhutan,4315
+2022-Q2,BT,Bhutan,4588
+2022-Q3,BT,Bhutan,4914
+2022-Q4,BT,Bhutan,5279
+2023-Q1,BT,Bhutan,5648
+2023-Q2,BT,Bhutan,6143
+2023-Q3,BT,Bhutan,6701
+2023-Q4,BT,Bhutan,7190
+2024-Q1,BT,Bhutan,7997
+2024-Q2,BT,Bhutan,8430
+2024-Q3,BT,Bhutan,9024
+2024-Q4,BT,Bhutan,9635
+2025-Q1,BT,Bhutan,10505
+2025-Q2,BT,Bhutan,11091
+2025-Q3,BT,Bhutan,12235
+2025-Q4,BT,Bhutan,13253
+2026-Q1,BT,Bhutan,14370
+2026-Q2,BT,Bhutan,16458
+2020-Q1,BO,"Bolivia, Plurinational State of",37160
+2020-Q2,BO,"Bolivia, Plurinational State of",41552
+2020-Q3,BO,"Bolivia, Plurinational State of",45980
+2020-Q4,BO,"Bolivia, Plurinational State of",49502
+2021-Q1,BO,"Bolivia, Plurinational State of",52758
+2021-Q2,BO,"Bolivia, Plurinational State of",56922
+2021-Q3,BO,"Bolivia, Plurinational State of",61087
+2021-Q4,BO,"Bolivia, Plurinational State of",64703
+2022-Q1,BO,"Bolivia, Plurinational State of",69079
+2022-Q2,BO,"Bolivia, Plurinational State of",74140
+2022-Q3,BO,"Bolivia, Plurinational State of",79145
+2022-Q4,BO,"Bolivia, Plurinational State of",84311
+2023-Q1,BO,"Bolivia, Plurinational State of",89616
+2023-Q2,BO,"Bolivia, Plurinational State of",98155
+2023-Q3,BO,"Bolivia, Plurinational State of",105628
+2023-Q4,BO,"Bolivia, Plurinational State of",113392
+2024-Q1,BO,"Bolivia, Plurinational State of",121083
+2024-Q2,BO,"Bolivia, Plurinational State of",128989
+2024-Q3,BO,"Bolivia, Plurinational State of",137013
+2024-Q4,BO,"Bolivia, Plurinational State of",145136
+2025-Q1,BO,"Bolivia, Plurinational State of",155263
+2025-Q2,BO,"Bolivia, Plurinational State of",165478
+2025-Q3,BO,"Bolivia, Plurinational State of",183951
+2025-Q4,BO,"Bolivia, Plurinational State of",204554
+2026-Q1,BO,"Bolivia, Plurinational State of",222560
+2026-Q2,BO,"Bolivia, Plurinational State of",247095
+2020-Q1,BQ,"Bonaire, Sint Eustatius and Saba",180
+2020-Q2,BQ,"Bonaire, Sint Eustatius and Saba",194
+2020-Q3,BQ,"Bonaire, Sint Eustatius and Saba",206
+2020-Q4,BQ,"Bonaire, Sint Eustatius and Saba",232
+2021-Q1,BQ,"Bonaire, Sint Eustatius and Saba",249
+2021-Q2,BQ,"Bonaire, Sint Eustatius and Saba",266
+2021-Q3,BQ,"Bonaire, Sint Eustatius and Saba",268
+2021-Q4,BQ,"Bonaire, Sint Eustatius and Saba",280
+2022-Q1,BQ,"Bonaire, Sint Eustatius and Saba",302
+2022-Q2,BQ,"Bonaire, Sint Eustatius and Saba",320
+2022-Q3,BQ,"Bonaire, Sint Eustatius and Saba",332
+2022-Q4,BQ,"Bonaire, Sint Eustatius and Saba",340
+2023-Q1,BQ,"Bonaire, Sint Eustatius and Saba",370
+2023-Q2,BQ,"Bonaire, Sint Eustatius and Saba",395
+2023-Q3,BQ,"Bonaire, Sint Eustatius and Saba",423
+2023-Q4,BQ,"Bonaire, Sint Eustatius and Saba",433
+2024-Q1,BQ,"Bonaire, Sint Eustatius and Saba",447
+2024-Q2,BQ,"Bonaire, Sint Eustatius and Saba",475
+2024-Q3,BQ,"Bonaire, Sint Eustatius and Saba",493
+2024-Q4,BQ,"Bonaire, Sint Eustatius and Saba",519
+2025-Q1,BQ,"Bonaire, Sint Eustatius and Saba",572
+2025-Q2,BQ,"Bonaire, Sint Eustatius and Saba",653
+2025-Q3,BQ,"Bonaire, Sint Eustatius and Saba",636
+2025-Q4,BQ,"Bonaire, Sint Eustatius and Saba",730
+2026-Q1,BQ,"Bonaire, Sint Eustatius and Saba",770
+2026-Q2,BQ,"Bonaire, Sint Eustatius and Saba",861
+2020-Q1,BA,Bosnia and Herzegovina,28503
+2020-Q2,BA,Bosnia and Herzegovina,30889
+2020-Q3,BA,Bosnia and Herzegovina,32844
+2020-Q4,BA,Bosnia and Herzegovina,35753
+2021-Q1,BA,Bosnia and Herzegovina,38521
+2021-Q2,BA,Bosnia and Herzegovina,40680
+2021-Q3,BA,Bosnia and Herzegovina,42709
+2021-Q4,BA,Bosnia and Herzegovina,45481
+2022-Q1,BA,Bosnia and Herzegovina,48428
+2022-Q2,BA,Bosnia and Herzegovina,50835
+2022-Q3,BA,Bosnia and Herzegovina,53194
+2022-Q4,BA,Bosnia and Herzegovina,56236
+2023-Q1,BA,Bosnia and Herzegovina,59368
+2023-Q2,BA,Bosnia and Herzegovina,62183
+2023-Q3,BA,Bosnia and Herzegovina,64438
+2023-Q4,BA,Bosnia and Herzegovina,67206
+2024-Q1,BA,Bosnia and Herzegovina,70334
+2024-Q2,BA,Bosnia and Herzegovina,72427
+2024-Q3,BA,Bosnia and Herzegovina,74838
+2024-Q4,BA,Bosnia and Herzegovina,77322
+2025-Q1,BA,Bosnia and Herzegovina,81944
+2025-Q2,BA,Bosnia and Herzegovina,83971
+2025-Q3,BA,Bosnia and Herzegovina,87805
+2025-Q4,BA,Bosnia and Herzegovina,93254
+2026-Q1,BA,Bosnia and Herzegovina,99259
+2026-Q2,BA,Bosnia and Herzegovina,105111
+2020-Q1,BW,Botswana,4327
+2020-Q2,BW,Botswana,4942
+2020-Q3,BW,Botswana,5416
+2020-Q4,BW,Botswana,5829
+2021-Q1,BW,Botswana,6422
+2021-Q2,BW,Botswana,6966
+2021-Q3,BW,Botswana,7403
+2021-Q4,BW,Botswana,7821
+2022-Q1,BW,Botswana,8501
+2022-Q2,BW,Botswana,9157
+2022-Q3,BW,Botswana,9680
+2022-Q4,BW,Botswana,10237
+2023-Q1,BW,Botswana,11108
+2023-Q2,BW,Botswana,11988
+2023-Q3,BW,Botswana,12780
+2023-Q4,BW,Botswana,13457
+2024-Q1,BW,Botswana,14501
+2024-Q2,BW,Botswana,15508
+2024-Q3,BW,Botswana,16207
+2024-Q4,BW,Botswana,17114
+2025-Q1,BW,Botswana,20006
+2025-Q2,BW,Botswana,21236
+2025-Q3,BW,Botswana,24247
+2025-Q4,BW,Botswana,26883
+2026-Q1,BW,Botswana,30651
+2026-Q2,BW,Botswana,34047
+2020-Q1,BR,Brazil,1400662
+2020-Q2,BR,Brazil,1544319
+2020-Q3,BR,Brazil,1693935
+2020-Q4,BR,Brazil,1820522
+2021-Q1,BR,Brazil,1970500
+2021-Q2,BR,Brazil,2164091
+2021-Q3,BR,Brazil,2373783
+2021-Q4,BR,Brazil,2547533
+2022-Q1,BR,Brazil,2779079
+2022-Q2,BR,Brazil,3048283
+2022-Q3,BR,Brazil,3301942
+2022-Q4,BR,Brazil,3501226
+2023-Q1,BR,Brazil,3736602
+2023-Q2,BR,Brazil,4024727
+2023-Q3,BR,Brazil,4315369
+2023-Q4,BR,Brazil,4532935
+2024-Q1,BR,Brazil,4812874
+2024-Q2,BR,Brazil,5139186
+2024-Q3,BR,Brazil,5483694
+2024-Q4,BR,Brazil,5770595
+2025-Q1,BR,Brazil,6098724
+2025-Q2,BR,Brazil,6528548
+2025-Q3,BR,Brazil,7099749
+2025-Q4,BR,Brazil,7653586
+2026-Q1,BR,Brazil,8317960
+2026-Q2,BR,Brazil,9110073
+2020-Q1,BN,Brunei Darussalam,3960
+2020-Q2,BN,Brunei Darussalam,4387
+2020-Q3,BN,Brunei Darussalam,4740
+2020-Q4,BN,Brunei Darussalam,5075
+2021-Q1,BN,Brunei Darussalam,5468
+2021-Q2,BN,Brunei Darussalam,5931
+2021-Q3,BN,Brunei Darussalam,6362
+2021-Q4,BN,Brunei Darussalam,6853
+2022-Q1,BN,Brunei Darussalam,7549
+2022-Q2,BN,Brunei Darussalam,7887
+2022-Q3,BN,Brunei Darussalam,8241
+2022-Q4,BN,Brunei Darussalam,8564
+2023-Q1,BN,Brunei Darussalam,9012
+2023-Q2,BN,Brunei Darussalam,9548
+2023-Q3,BN,Brunei Darussalam,10115
+2023-Q4,BN,Brunei Darussalam,10536
+2024-Q1,BN,Brunei Darussalam,11280
+2024-Q2,BN,Brunei Darussalam,11596
+2024-Q3,BN,Brunei Darussalam,12070
+2024-Q4,BN,Brunei Darussalam,12749
+2025-Q1,BN,Brunei Darussalam,14635
+2025-Q2,BN,Brunei Darussalam,14444
+2025-Q3,BN,Brunei Darussalam,15345
+2025-Q4,BN,Brunei Darussalam,16465
+2026-Q1,BN,Brunei Darussalam,17551
+2026-Q2,BN,Brunei Darussalam,18908
+2020-Q1,BG,Bulgaria,105264
+2020-Q2,BG,Bulgaria,112717
+2020-Q3,BG,Bulgaria,118753
+2020-Q4,BG,Bulgaria,126053
+2021-Q1,BG,Bulgaria,134389
+2021-Q2,BG,Bulgaria,140723
+2021-Q3,BG,Bulgaria,147125
+2021-Q4,BG,Bulgaria,154311
+2022-Q1,BG,Bulgaria,164895
+2022-Q2,BG,Bulgaria,174422
+2022-Q3,BG,Bulgaria,182284
+2022-Q4,BG,Bulgaria,190603
+2023-Q1,BG,Bulgaria,201316
+2023-Q2,BG,Bulgaria,211762
+2023-Q3,BG,Bulgaria,221792
+2023-Q4,BG,Bulgaria,231344
+2024-Q1,BG,Bulgaria,242757
+2024-Q2,BG,Bulgaria,258010
+2024-Q3,BG,Bulgaria,259725
+2024-Q4,BG,Bulgaria,267729
+2025-Q1,BG,Bulgaria,283597
+2025-Q2,BG,Bulgaria,295287
+2025-Q3,BG,Bulgaria,315133
+2025-Q4,BG,Bulgaria,337077
+2026-Q1,BG,Bulgaria,362099
+2026-Q2,BG,Bulgaria,384371
+2020-Q1,BF,Burkina Faso,2530
+2020-Q2,BF,Burkina Faso,2888
+2020-Q3,BF,Burkina Faso,3346
+2020-Q4,BF,Burkina Faso,3820
+2021-Q1,BF,Burkina Faso,4382
+2021-Q2,BF,Burkina Faso,5162
+2021-Q3,BF,Burkina Faso,5786
+2021-Q4,BF,Burkina Faso,6433
+2022-Q1,BF,Burkina Faso,7180
+2022-Q2,BF,Burkina Faso,7772
+2022-Q3,BF,Burkina Faso,8465
+2022-Q4,BF,Burkina Faso,9154
+2023-Q1,BF,Burkina Faso,9991
+2023-Q2,BF,Burkina Faso,10891
+2023-Q3,BF,Burkina Faso,11888
+2023-Q4,BF,Burkina Faso,12709
+2024-Q1,BF,Burkina Faso,13706
+2024-Q2,BF,Burkina Faso,14728
+2024-Q3,BF,Burkina Faso,16009
+2024-Q4,BF,Burkina Faso,17340
+2025-Q1,BF,Burkina Faso,19673
+2025-Q2,BF,Burkina Faso,21988
+2025-Q3,BF,Burkina Faso,25952
+2025-Q4,BF,Burkina Faso,29644
+2026-Q1,BF,Burkina Faso,33834
+2026-Q2,BF,Burkina Faso,39187
+2020-Q1,BI,Burundi,1009
+2020-Q2,BI,Burundi,1136
+2020-Q3,BI,Burundi,1324
+2020-Q4,BI,Burundi,1481
+2021-Q1,BI,Burundi,1615
+2021-Q2,BI,Burundi,1804
+2021-Q3,BI,Burundi,1965
+2021-Q4,BI,Burundi,2151
+2022-Q1,BI,Burundi,2363
+2022-Q2,BI,Burundi,2614
+2022-Q3,BI,Burundi,2845
+2022-Q4,BI,Burundi,3066
+2023-Q1,BI,Burundi,3326
+2023-Q2,BI,Burundi,3572
+2023-Q3,BI,Burundi,3858
+2023-Q4,BI,Burundi,4119
+2024-Q1,BI,Burundi,4465
+2024-Q2,BI,Burundi,4823
+2024-Q3,BI,Burundi,5273
+2024-Q4,BI,Burundi,5680
+2025-Q1,BI,Burundi,6299
+2025-Q2,BI,Burundi,6964
+2025-Q3,BI,Burundi,7791
+2025-Q4,BI,Burundi,8509
+2026-Q1,BI,Burundi,9617
+2026-Q2,BI,Burundi,11005
+2020-Q1,CV,Cabo Verde,1511
+2020-Q2,CV,Cabo Verde,1670
+2020-Q3,CV,Cabo Verde,1821
+2020-Q4,CV,Cabo Verde,1932
+2021-Q1,CV,Cabo Verde,2108
+2021-Q2,CV,Cabo Verde,2256
+2021-Q3,CV,Cabo Verde,2354
+2021-Q4,CV,Cabo Verde,2513
+2022-Q1,CV,Cabo Verde,2665
+2022-Q2,CV,Cabo Verde,2844
+2022-Q3,CV,Cabo Verde,2989
+2022-Q4,CV,Cabo Verde,3199
+2023-Q1,CV,Cabo Verde,3393
+2023-Q2,CV,Cabo Verde,3580
+2023-Q3,CV,Cabo Verde,3751
+2023-Q4,CV,Cabo Verde,3956
+2024-Q1,CV,Cabo Verde,5548
+2024-Q2,CV,Cabo Verde,6058
+2024-Q3,CV,Cabo Verde,5837
+2024-Q4,CV,Cabo Verde,5358
+2025-Q1,CV,Cabo Verde,5810
+2025-Q2,CV,Cabo Verde,6114
+2025-Q3,CV,Cabo Verde,6325
+2025-Q4,CV,Cabo Verde,6832
+2026-Q1,CV,Cabo Verde,7526
+2026-Q2,CV,Cabo Verde,8327
+2020-Q1,KH,Cambodia,31034
+2020-Q2,KH,Cambodia,33998
+2020-Q3,KH,Cambodia,36858
+2020-Q4,KH,Cambodia,39744
+2021-Q1,KH,Cambodia,42518
+2021-Q2,KH,Cambodia,46147
+2021-Q3,KH,Cambodia,50004
+2021-Q4,KH,Cambodia,53363
+2022-Q1,KH,Cambodia,57246
+2022-Q2,KH,Cambodia,61695
+2022-Q3,KH,Cambodia,66636
+2022-Q4,KH,Cambodia,71746
+2023-Q1,KH,Cambodia,77894
+2023-Q2,KH,Cambodia,84574
+2023-Q3,KH,Cambodia,92864
+2023-Q4,KH,Cambodia,102562
+2024-Q1,KH,Cambodia,112984
+2024-Q2,KH,Cambodia,118284
+2024-Q3,KH,Cambodia,125185
+2024-Q4,KH,Cambodia,133256
+2025-Q1,KH,Cambodia,147712
+2025-Q2,KH,Cambodia,157217
+2025-Q3,KH,Cambodia,180655
+2025-Q4,KH,Cambodia,208188
+2026-Q1,KH,Cambodia,235476
+2026-Q2,KH,Cambodia,262410
+2020-Q1,CM,Cameroon,17469
+2020-Q2,CM,Cameroon,19394
+2020-Q3,CM,Cameroon,21662
+2020-Q4,CM,Cameroon,23662
+2021-Q1,CM,Cameroon,25862
+2021-Q2,CM,Cameroon,28682
+2021-Q3,CM,Cameroon,31193
+2021-Q4,CM,Cameroon,33992
+2022-Q1,CM,Cameroon,37128
+2022-Q2,CM,Cameroon,40226
+2022-Q3,CM,Cameroon,43476
+2022-Q4,CM,Cameroon,47151
+2023-Q1,CM,Cameroon,50882
+2023-Q2,CM,Cameroon,54817
+2023-Q3,CM,Cameroon,58914
+2023-Q4,CM,Cameroon,62879
+2024-Q1,CM,Cameroon,66747
+2024-Q2,CM,Cameroon,71175
+2024-Q3,CM,Cameroon,75936
+2024-Q4,CM,Cameroon,80806
+2025-Q1,CM,Cameroon,87510
+2025-Q2,CM,Cameroon,97917
+2025-Q3,CM,Cameroon,112889
+2025-Q4,CM,Cameroon,125062
+2026-Q1,CM,Cameroon,139140
+2026-Q2,CM,Cameroon,156764
+2020-Q1,CA,Canada,1134715
+2020-Q2,CA,Canada,1228068
+2020-Q3,CA,Canada,1305510
+2020-Q4,CA,Canada,1384211
+2021-Q1,CA,Canada,1475923
+2021-Q2,CA,Canada,1554341
+2021-Q3,CA,Canada,1630783
+2021-Q4,CA,Canada,1721887
+2022-Q1,CA,Canada,1852152
+2022-Q2,CA,Canada,1949763
+2022-Q3,CA,Canada,2041836
+2022-Q4,CA,Canada,2137478
+2023-Q1,CA,Canada,2256444
+2023-Q2,CA,Canada,2370776
+2023-Q3,CA,Canada,2479673
+2023-Q4,CA,Canada,2597209
+2024-Q1,CA,Canada,2752533
+2024-Q2,CA,Canada,2840624
+2024-Q3,CA,Canada,2946022
+2024-Q4,CA,Canada,3064962
+2025-Q1,CA,Canada,3211400
+2025-Q2,CA,Canada,3358504
+2025-Q3,CA,Canada,3540310
+2025-Q4,CA,Canada,3745470
+2026-Q1,CA,Canada,3991305
+2026-Q2,CA,Canada,4266468
+2020-Q1,KY,Cayman Islands,1113
+2020-Q2,KY,Cayman Islands,1246
+2020-Q3,KY,Cayman Islands,1313
+2020-Q4,KY,Cayman Islands,1384
+2021-Q1,KY,Cayman Islands,1489
+2021-Q2,KY,Cayman Islands,1584
+2021-Q3,KY,Cayman Islands,1626
+2021-Q4,KY,Cayman Islands,1740
+2022-Q1,KY,Cayman Islands,1870
+2022-Q2,KY,Cayman Islands,1970
+2022-Q3,KY,Cayman Islands,2067
+2022-Q4,KY,Cayman Islands,2177
+2023-Q1,KY,Cayman Islands,2279
+2023-Q2,KY,Cayman Islands,2442
+2023-Q3,KY,Cayman Islands,2543
+2023-Q4,KY,Cayman Islands,2649
+2024-Q1,KY,Cayman Islands,2824
+2024-Q2,KY,Cayman Islands,2913
+2024-Q3,KY,Cayman Islands,2999
+2024-Q4,KY,Cayman Islands,3173
+2025-Q1,KY,Cayman Islands,3261
+2025-Q2,KY,Cayman Islands,3619
+2025-Q3,KY,Cayman Islands,3776
+2025-Q4,KY,Cayman Islands,4020
+2026-Q1,KY,Cayman Islands,4464
+2026-Q2,KY,Cayman Islands,4947
+2020-Q3,CF,Central African Republic,113
+2020-Q4,CF,Central African Republic,126
+2021-Q1,CF,Central African Republic,136
+2021-Q2,CF,Central African Republic,151
+2021-Q3,CF,Central African Republic,164
+2021-Q4,CF,Central African Republic,185
+2022-Q1,CF,Central African Republic,197
+2022-Q2,CF,Central African Republic,215
+2022-Q3,CF,Central African Republic,243
+2022-Q4,CF,Central African Republic,258
+2023-Q1,CF,Central African Republic,286
+2023-Q2,CF,Central African Republic,317
+2023-Q3,CF,Central African Republic,329
+2023-Q4,CF,Central African Republic,361
+2024-Q1,CF,Central African Republic,374
+2024-Q2,CF,Central African Republic,415
+2024-Q3,CF,Central African Republic,443
+2024-Q4,CF,Central African Republic,471
+2025-Q1,CF,Central African Republic,524
+2025-Q2,CF,Central African Republic,567
+2025-Q3,CF,Central African Republic,676
+2025-Q4,CF,Central African Republic,736
+2026-Q1,CF,Central African Republic,868
+2026-Q2,CF,Central African Republic,1227
+2020-Q1,TD,Chad,263
+2020-Q2,TD,Chad,325
+2020-Q3,TD,Chad,379
+2020-Q4,TD,Chad,431
+2021-Q1,TD,Chad,476
+2021-Q2,TD,Chad,535
+2021-Q3,TD,Chad,636
+2021-Q4,TD,Chad,709
+2022-Q1,TD,Chad,850
+2022-Q2,TD,Chad,1015
+2022-Q3,TD,Chad,1147
+2022-Q4,TD,Chad,1288
+2023-Q1,TD,Chad,1477
+2023-Q2,TD,Chad,1616
+2023-Q3,TD,Chad,1819
+2023-Q4,TD,Chad,1988
+2024-Q1,TD,Chad,2191
+2024-Q2,TD,Chad,2365
+2024-Q3,TD,Chad,2558
+2024-Q4,TD,Chad,2855
+2025-Q1,TD,Chad,3167
+2025-Q2,TD,Chad,3443
+2025-Q3,TD,Chad,4446
+2025-Q4,TD,Chad,5566
+2026-Q1,TD,Chad,6676
+2026-Q2,TD,Chad,7990
+2020-Q1,CL,Chile,161209
+2020-Q2,CL,Chile,180792
+2020-Q3,CL,Chile,201200
+2020-Q4,CL,Chile,219082
+2021-Q1,CL,Chile,233905
+2021-Q2,CL,Chile,254518
+2021-Q3,CL,Chile,273042
+2021-Q4,CL,Chile,287761
+2022-Q1,CL,Chile,306133
+2022-Q2,CL,Chile,328161
+2022-Q3,CL,Chile,347823
+2022-Q4,CL,Chile,364660
+2023-Q1,CL,Chile,383817
+2023-Q2,CL,Chile,413753
+2023-Q3,CL,Chile,438505
+2023-Q4,CL,Chile,459555
+2024-Q1,CL,Chile,490377
+2024-Q2,CL,Chile,520198
+2024-Q3,CL,Chile,545560
+2024-Q4,CL,Chile,569867
+2025-Q1,CL,Chile,598724
+2025-Q2,CL,Chile,637541
+2025-Q3,CL,Chile,693519
+2025-Q4,CL,Chile,748236
+2026-Q1,CL,Chile,809093
+2026-Q2,CL,Chile,905610
+2020-Q1,CN,China,5885036
+2020-Q2,CN,China,6281702
+2020-Q3,CN,China,6565328
+2020-Q4,CN,China,6968848
+2021-Q1,CN,China,7246949
+2021-Q2,CN,China,7424903
+2021-Q3,CN,China,7637259
+2021-Q4,CN,China,7813172
+2022-Q1,CN,China,7956046
+2022-Q2,CN,China,8161027
+2022-Q3,CN,China,8426231
+2022-Q4,CN,China,8648352
+2023-Q1,CN,China,8863326
+2023-Q2,CN,China,9032875
+2023-Q3,CN,China,9131545
+2023-Q4,CN,China,9274587
+2024-Q1,CN,China,9404966
+2024-Q2,CN,China,9751412
+2024-Q3,CN,China,9960503
+2024-Q4,CN,China,10167867
+2025-Q1,CN,China,10382807
+2025-Q2,CN,China,10608138
+2025-Q3,CN,China,10815602
+2025-Q4,CN,China,11063589
+2026-Q1,CN,China,11351939
+2026-Q2,CN,China,11811657
+2020-Q1,CO,Colombia,281269
+2020-Q2,CO,Colombia,318051
+2020-Q3,CO,Colombia,356007
+2020-Q4,CO,Colombia,385848
+2021-Q1,CO,Colombia,419083
+2021-Q2,CO,Colombia,454262
+2021-Q3,CO,Colombia,498795
+2021-Q4,CO,Colombia,532514
+2022-Q1,CO,Colombia,572678
+2022-Q2,CO,Colombia,613348
+2022-Q3,CO,Colombia,664639
+2022-Q4,CO,Colombia,706112
+2023-Q1,CO,Colombia,760170
+2023-Q2,CO,Colombia,817838
+2023-Q3,CO,Colombia,874571
+2023-Q4,CO,Colombia,920019
+2024-Q1,CO,Colombia,981221
+2024-Q2,CO,Colombia,1036936
+2024-Q3,CO,Colombia,1095581
+2024-Q4,CO,Colombia,1150014
+2025-Q1,CO,Colombia,1220078
+2025-Q2,CO,Colombia,1295145
+2025-Q3,CO,Colombia,1419912
+2025-Q4,CO,Colombia,1536569
+2026-Q1,CO,Colombia,1670892
+2026-Q2,CO,Colombia,1837733
+2020-Q1,KM,Comoros,116
+2020-Q2,KM,Comoros,126
+2020-Q3,KM,Comoros,139
+2020-Q4,KM,Comoros,166
+2021-Q1,KM,Comoros,198
+2021-Q2,KM,Comoros,228
+2021-Q3,KM,Comoros,258
+2021-Q4,KM,Comoros,280
+2022-Q1,KM,Comoros,303
+2022-Q2,KM,Comoros,335
+2022-Q3,KM,Comoros,361
+2022-Q4,KM,Comoros,384
+2023-Q1,KM,Comoros,407
+2023-Q2,KM,Comoros,432
+2023-Q3,KM,Comoros,451
+2023-Q4,KM,Comoros,482
+2024-Q1,KM,Comoros,514
+2024-Q2,KM,Comoros,561
+2024-Q3,KM,Comoros,594
+2024-Q4,KM,Comoros,626
+2025-Q1,KM,Comoros,688
+2025-Q2,KM,Comoros,792
+2025-Q3,KM,Comoros,901
+2025-Q4,KM,Comoros,1051
+2026-Q1,KM,Comoros,1194
+2026-Q2,KM,Comoros,1363
+2020-Q1,CG,Congo,983
+2020-Q2,CG,Congo,1095
+2020-Q3,CG,Congo,1214
+2020-Q4,CG,Congo,1331
+2021-Q1,CG,Congo,1461
+2021-Q2,CG,Congo,1651
+2021-Q3,CG,Congo,1874
+2021-Q4,CG,Congo,2069
+2022-Q1,CG,Congo,2302
+2022-Q2,CG,Congo,2507
+2022-Q3,CG,Congo,2817
+2022-Q4,CG,Congo,3098
+2023-Q1,CG,Congo,3475
+2023-Q2,CG,Congo,3910
+2023-Q3,CG,Congo,4410
+2023-Q4,CG,Congo,4959
+2024-Q1,CG,Congo,5508
+2024-Q2,CG,Congo,6094
+2024-Q3,CG,Congo,6913
+2024-Q4,CG,Congo,7819
+2025-Q1,CG,Congo,10127
+2025-Q2,CG,Congo,10518
+2025-Q3,CG,Congo,12882
+2025-Q4,CG,Congo,15493
+2026-Q1,CG,Congo,18243
+2026-Q2,CG,Congo,21795
+2020-Q1,CD,"Congo, The Democratic Republic of the",5406
+2020-Q2,CD,"Congo, The Democratic Republic of the",6208
+2020-Q3,CD,"Congo, The Democratic Republic of the",7028
+2020-Q4,CD,"Congo, The Democratic Republic of the",7840
+2021-Q1,CD,"Congo, The Democratic Republic of the",8689
+2021-Q2,CD,"Congo, The Democratic Republic of the",9674
+2021-Q3,CD,"Congo, The Democratic Republic of the",10520
+2021-Q4,CD,"Congo, The Democratic Republic of the",11266
+2022-Q1,CD,"Congo, The Democratic Republic of the",12368
+2022-Q2,CD,"Congo, The Democratic Republic of the",13632
+2022-Q3,CD,"Congo, The Democratic Republic of the",15072
+2022-Q4,CD,"Congo, The Democratic Republic of the",16228
+2023-Q1,CD,"Congo, The Democratic Republic of the",17766
+2023-Q2,CD,"Congo, The Democratic Republic of the",19364
+2023-Q3,CD,"Congo, The Democratic Republic of the",21023
+2023-Q4,CD,"Congo, The Democratic Republic of the",22552
+2024-Q1,CD,"Congo, The Democratic Republic of the",24594
+2024-Q2,CD,"Congo, The Democratic Republic of the",26951
+2024-Q3,CD,"Congo, The Democratic Republic of the",29397
+2024-Q4,CD,"Congo, The Democratic Republic of the",31782
+2025-Q1,CD,"Congo, The Democratic Republic of the",35272
+2025-Q2,CD,"Congo, The Democratic Republic of the",40814
+2025-Q3,CD,"Congo, The Democratic Republic of the",48716
+2025-Q4,CD,"Congo, The Democratic Republic of the",56465
+2026-Q1,CD,"Congo, The Democratic Republic of the",66438
+2026-Q2,CD,"Congo, The Democratic Republic of the",77334
+2021-Q2,CK,Cook Islands,102
+2021-Q4,CK,Cook Islands,108
+2022-Q1,CK,Cook Islands,114
+2022-Q2,CK,Cook Islands,119
+2022-Q3,CK,Cook Islands,129
+2022-Q4,CK,Cook Islands,128
+2023-Q1,CK,Cook Islands,135
+2023-Q2,CK,Cook Islands,138
+2023-Q3,CK,Cook Islands,142
+2023-Q4,CK,Cook Islands,141
+2024-Q1,CK,Cook Islands,147
+2024-Q2,CK,Cook Islands,148
+2024-Q3,CK,Cook Islands,157
+2024-Q4,CK,Cook Islands,159
+2025-Q1,CK,Cook Islands,232
+2025-Q2,CK,Cook Islands,205
+2025-Q3,CK,Cook Islands,220
+2025-Q4,CK,Cook Islands,251
+2026-Q1,CK,Cook Islands,307
+2026-Q2,CK,Cook Islands,353
+2020-Q1,CR,Costa Rica,52221
+2020-Q2,CR,Costa Rica,57535
+2020-Q3,CR,Costa Rica,63050
+2020-Q4,CR,Costa Rica,67249
+2021-Q1,CR,Costa Rica,71898
+2021-Q2,CR,Costa Rica,78768
+2021-Q3,CR,Costa Rica,84300
+2021-Q4,CR,Costa Rica,88759
+2022-Q1,CR,Costa Rica,94631
+2022-Q2,CR,Costa Rica,100950
+2022-Q3,CR,Costa Rica,106837
+2022-Q4,CR,Costa Rica,111767
+2023-Q1,CR,Costa Rica,118795
+2023-Q2,CR,Costa Rica,127197
+2023-Q3,CR,Costa Rica,133858
+2023-Q4,CR,Costa Rica,139512
+2024-Q1,CR,Costa Rica,147767
+2024-Q2,CR,Costa Rica,154689
+2024-Q3,CR,Costa Rica,161699
+2024-Q4,CR,Costa Rica,167869
+2025-Q1,CR,Costa Rica,177767
+2025-Q2,CR,Costa Rica,186541
+2025-Q3,CR,Costa Rica,201036
+2025-Q4,CR,Costa Rica,214810
+2026-Q1,CR,Costa Rica,231325
+2026-Q2,CR,Costa Rica,253755
+2020-Q1,HR,Croatia,58042
+2020-Q2,HR,Croatia,62191
+2020-Q3,HR,Croatia,66018
+2020-Q4,HR,Croatia,70856
+2021-Q1,HR,Croatia,75376
+2021-Q2,HR,Croatia,79280
+2021-Q3,HR,Croatia,83036
+2021-Q4,HR,Croatia,87610
+2022-Q1,HR,Croatia,93633
+2022-Q2,HR,Croatia,99040
+2022-Q3,HR,Croatia,103503
+2022-Q4,HR,Croatia,108379
+2023-Q1,HR,Croatia,113587
+2023-Q2,HR,Croatia,119237
+2023-Q3,HR,Croatia,124212
+2023-Q4,HR,Croatia,129473
+2024-Q1,HR,Croatia,134842
+2024-Q2,HR,Croatia,139411
+2024-Q3,HR,Croatia,144157
+2024-Q4,HR,Croatia,148878
+2025-Q1,HR,Croatia,156590
+2025-Q2,HR,Croatia,161726
+2025-Q3,HR,Croatia,169981
+2025-Q4,HR,Croatia,179941
+2026-Q1,HR,Croatia,191502
+2026-Q2,HR,Croatia,202839
+2020-Q1,CU,Cuba,12998
+2020-Q2,CU,Cuba,14407
+2020-Q3,CU,Cuba,16049
+2020-Q4,CU,Cuba,17693
+2021-Q1,CU,Cuba,19221
+2021-Q2,CU,Cuba,20918
+2021-Q3,CU,Cuba,22554
+2021-Q4,CU,Cuba,23831
+2022-Q1,CU,Cuba,25653
+2022-Q2,CU,Cuba,27362
+2022-Q3,CU,Cuba,28672
+2022-Q4,CU,Cuba,30356
+2023-Q1,CU,Cuba,31757
+2023-Q2,CU,Cuba,33538
+2023-Q3,CU,Cuba,35000
+2023-Q4,CU,Cuba,36630
+2024-Q1,CU,Cuba,38519
+2024-Q2,CU,Cuba,39952
+2024-Q3,CU,Cuba,41129
+2024-Q4,CU,Cuba,42773
+2025-Q1,CU,Cuba,44370
+2025-Q2,CU,Cuba,45608
+2025-Q3,CU,Cuba,47513
+2025-Q4,CU,Cuba,49992
+2026-Q1,CU,Cuba,52084
+2026-Q2,CU,Cuba,53392
+2020-Q1,CW,Curaçao,1406
+2020-Q2,CW,Curaçao,1563
+2020-Q3,CW,Curaçao,1652
+2020-Q4,CW,Curaçao,1778
+2021-Q1,CW,Curaçao,1912
+2021-Q2,CW,Curaçao,2020
+2021-Q3,CW,Curaçao,2107
+2021-Q4,CW,Curaçao,2202
+2022-Q1,CW,Curaçao,2337
+2022-Q2,CW,Curaçao,2464
+2022-Q3,CW,Curaçao,2555
+2022-Q4,CW,Curaçao,2668
+2023-Q1,CW,Curaçao,2801
+2023-Q2,CW,Curaçao,2951
+2023-Q3,CW,Curaçao,3048
+2023-Q4,CW,Curaçao,3108
+2024-Q1,CW,Curaçao,3243
+2024-Q2,CW,Curaçao,3358
+2024-Q3,CW,Curaçao,3438
+2024-Q4,CW,Curaçao,3576
+2025-Q1,CW,Curaçao,3829
+2025-Q2,CW,Curaçao,4181
+2025-Q3,CW,Curaçao,4303
+2025-Q4,CW,Curaçao,4590
+2026-Q1,CW,Curaçao,5044
+2026-Q2,CW,Curaçao,5879
+2020-Q1,CY,Cyprus,14138
+2020-Q2,CY,Cyprus,15712
+2020-Q3,CY,Cyprus,17220
+2020-Q4,CY,Cyprus,18400
+2021-Q1,CY,Cyprus,20433
+2021-Q2,CY,Cyprus,22079
+2021-Q3,CY,Cyprus,23605
+2021-Q4,CY,Cyprus,25812
+2022-Q1,CY,Cyprus,28252
+2022-Q2,CY,Cyprus,31513
+2022-Q3,CY,Cyprus,34352
+2022-Q4,CY,Cyprus,37993
+2023-Q1,CY,Cyprus,41519
+2023-Q2,CY,Cyprus,45295
+2023-Q3,CY,Cyprus,48129
+2023-Q4,CY,Cyprus,51267
+2024-Q1,CY,Cyprus,54607
+2024-Q2,CY,Cyprus,57164
+2024-Q3,CY,Cyprus,58796
+2024-Q4,CY,Cyprus,63808
+2025-Q1,CY,Cyprus,69908
+2025-Q2,CY,Cyprus,73844
+2025-Q3,CY,Cyprus,77033
+2025-Q4,CY,Cyprus,86456
+2026-Q1,CY,Cyprus,96793
+2026-Q2,CY,Cyprus,109058
+2020-Q1,CZ,Czechia,155721
+2020-Q2,CZ,Czechia,166849
+2020-Q3,CZ,Czechia,176051
+2020-Q4,CZ,Czechia,189136
+2021-Q1,CZ,Czechia,202890
+2021-Q2,CZ,Czechia,213752
+2021-Q3,CZ,Czechia,223549
+2021-Q4,CZ,Czechia,237034
+2022-Q1,CZ,Czechia,253414
+2022-Q2,CZ,Czechia,268517
+2022-Q3,CZ,Czechia,279861
+2022-Q4,CZ,Czechia,295589
+2023-Q1,CZ,Czechia,311778
+2023-Q2,CZ,Czechia,328542
+2023-Q3,CZ,Czechia,343417
+2023-Q4,CZ,Czechia,363958
+2024-Q1,CZ,Czechia,381771
+2024-Q2,CZ,Czechia,396884
+2024-Q3,CZ,Czechia,411778
+2024-Q4,CZ,Czechia,431559
+2025-Q1,CZ,Czechia,462906
+2025-Q2,CZ,Czechia,485665
+2025-Q3,CZ,Czechia,516760
+2025-Q4,CZ,Czechia,556332
+2026-Q1,CZ,Czechia,606127
+2026-Q2,CZ,Czechia,657897
+2020-Q1,CI,Côte d'Ivoire,16280
+2020-Q2,CI,Côte d'Ivoire,17973
+2020-Q3,CI,Côte d'Ivoire,19588
+2020-Q4,CI,Côte d'Ivoire,21066
+2021-Q1,CI,Côte d'Ivoire,22656
+2021-Q2,CI,Côte d'Ivoire,24576
+2021-Q3,CI,Côte d'Ivoire,26608
+2021-Q4,CI,Côte d'Ivoire,28562
+2022-Q1,CI,Côte d'Ivoire,31309
+2022-Q2,CI,Côte d'Ivoire,33560
+2022-Q3,CI,Côte d'Ivoire,35962
+2022-Q4,CI,Côte d'Ivoire,38185
+2023-Q1,CI,Côte d'Ivoire,41200
+2023-Q2,CI,Côte d'Ivoire,44326
+2023-Q3,CI,Côte d'Ivoire,47139
+2023-Q4,CI,Côte d'Ivoire,50334
+2024-Q1,CI,Côte d'Ivoire,53734
+2024-Q2,CI,Côte d'Ivoire,57297
+2024-Q3,CI,Côte d'Ivoire,61348
+2024-Q4,CI,Côte d'Ivoire,65786
+2025-Q1,CI,Côte d'Ivoire,72174
+2025-Q2,CI,Côte d'Ivoire,79444
+2025-Q3,CI,Côte d'Ivoire,90113
+2025-Q4,CI,Côte d'Ivoire,101040
+2026-Q1,CI,Côte d'Ivoire,112935
+2026-Q2,CI,Côte d'Ivoire,128959
+2020-Q1,DK,Denmark,177756
+2020-Q2,DK,Denmark,187717
+2020-Q3,DK,Denmark,198968
+2020-Q4,DK,Denmark,211440
+2021-Q1,DK,Denmark,222468
+2021-Q2,DK,Denmark,231435
+2021-Q3,DK,Denmark,241348
+2021-Q4,DK,Denmark,253517
+2022-Q1,DK,Denmark,269000
+2022-Q2,DK,Denmark,280283
+2022-Q3,DK,Denmark,291541
+2022-Q4,DK,Denmark,303995
+2023-Q1,DK,Denmark,317817
+2023-Q2,DK,Denmark,330524
+2023-Q3,DK,Denmark,344148
+2023-Q4,DK,Denmark,358428
+2024-Q1,DK,Denmark,374840
+2024-Q2,DK,Denmark,387094
+2024-Q3,DK,Denmark,400769
+2024-Q4,DK,Denmark,417886
+2025-Q1,DK,Denmark,439537
+2025-Q2,DK,Denmark,459292
+2025-Q3,DK,Denmark,483401
+2025-Q4,DK,Denmark,510212
+2026-Q1,DK,Denmark,543334
+2026-Q2,DK,Denmark,578859
+2020-Q1,DJ,Djibouti,753
+2020-Q2,DJ,Djibouti,820
+2020-Q3,DJ,Djibouti,889
+2020-Q4,DJ,Djibouti,956
+2021-Q1,DJ,Djibouti,1036
+2021-Q2,DJ,Djibouti,1110
+2021-Q3,DJ,Djibouti,1189
+2021-Q4,DJ,Djibouti,1267
+2022-Q1,DJ,Djibouti,1384
+2022-Q2,DJ,Djibouti,1515
+2022-Q3,DJ,Djibouti,1601
+2022-Q4,DJ,Djibouti,1710
+2023-Q1,DJ,Djibouti,1872
+2023-Q2,DJ,Djibouti,2027
+2023-Q3,DJ,Djibouti,2122
+2023-Q4,DJ,Djibouti,2442
+2024-Q1,DJ,Djibouti,2640
+2024-Q2,DJ,Djibouti,2870
+2024-Q3,DJ,Djibouti,3041
+2024-Q4,DJ,Djibouti,3411
+2025-Q1,DJ,Djibouti,3709
+2025-Q2,DJ,Djibouti,3992
+2025-Q3,DJ,Djibouti,4463
+2025-Q4,DJ,Djibouti,5156
+2026-Q1,DJ,Djibouti,5867
+2026-Q2,DJ,Djibouti,6520
+2020-Q1,DM,Dominica,296
+2020-Q2,DM,Dominica,345
+2020-Q3,DM,Dominica,381
+2020-Q4,DM,Dominica,420
+2021-Q1,DM,Dominica,471
+2021-Q2,DM,Dominica,516
+2021-Q3,DM,Dominica,559
+2021-Q4,DM,Dominica,683
+2022-Q1,DM,Dominica,733
+2022-Q2,DM,Dominica,781
+2022-Q3,DM,Dominica,839
+2022-Q4,DM,Dominica,894
+2023-Q1,DM,Dominica,958
+2023-Q2,DM,Dominica,1010
+2023-Q3,DM,Dominica,1043
+2023-Q4,DM,Dominica,1083
+2024-Q1,DM,Dominica,1131
+2024-Q2,DM,Dominica,1191
+2024-Q3,DM,Dominica,1222
+2024-Q4,DM,Dominica,1277
+2025-Q1,DM,Dominica,1359
+2025-Q2,DM,Dominica,1478
+2025-Q3,DM,Dominica,1523
+2025-Q4,DM,Dominica,1672
+2026-Q1,DM,Dominica,1803
+2026-Q2,DM,Dominica,1951
+2020-Q1,DO,Dominican Republic,38046
+2020-Q2,DO,Dominican Republic,43098
+2020-Q3,DO,Dominican Republic,47859
+2020-Q4,DO,Dominican Republic,51993
+2021-Q1,DO,Dominican Republic,55675
+2021-Q2,DO,Dominican Republic,59641
+2021-Q3,DO,Dominican Republic,63522
+2021-Q4,DO,Dominican Republic,67172
+2022-Q1,DO,Dominican Republic,72082
+2022-Q2,DO,Dominican Republic,76989
+2022-Q3,DO,Dominican Republic,82085
+2022-Q4,DO,Dominican Republic,86973
+2023-Q1,DO,Dominican Republic,92849
+2023-Q2,DO,Dominican Republic,99701
+2023-Q3,DO,Dominican Republic,106058
+2023-Q4,DO,Dominican Republic,112174
+2024-Q1,DO,Dominican Republic,119980
+2024-Q2,DO,Dominican Republic,126140
+2024-Q3,DO,Dominican Republic,132498
+2024-Q4,DO,Dominican Republic,139113
+2025-Q1,DO,Dominican Republic,149792
+2025-Q2,DO,Dominican Republic,159180
+2025-Q3,DO,Dominican Republic,176394
+2025-Q4,DO,Dominican Republic,196190
+2026-Q1,DO,Dominican Republic,217451
+2026-Q2,DO,Dominican Republic,242047
+2020-Q1,EC,Ecuador,70527
+2020-Q2,EC,Ecuador,80365
+2020-Q3,EC,Ecuador,90657
+2020-Q4,EC,Ecuador,99378
+2021-Q1,EC,Ecuador,107074
+2021-Q2,EC,Ecuador,116303
+2021-Q3,EC,Ecuador,125033
+2021-Q4,EC,Ecuador,132928
+2022-Q1,EC,Ecuador,142291
+2022-Q2,EC,Ecuador,152157
+2022-Q3,EC,Ecuador,161205
+2022-Q4,EC,Ecuador,170122
+2023-Q1,EC,Ecuador,180536
+2023-Q2,EC,Ecuador,195414
+2023-Q3,EC,Ecuador,208560
+2023-Q4,EC,Ecuador,221762
+2024-Q1,EC,Ecuador,236684
+2024-Q2,EC,Ecuador,250587
+2024-Q3,EC,Ecuador,263112
+2024-Q4,EC,Ecuador,276454
+2025-Q1,EC,Ecuador,294790
+2025-Q2,EC,Ecuador,314487
+2025-Q3,EC,Ecuador,347719
+2025-Q4,EC,Ecuador,383385
+2026-Q1,EC,Ecuador,418829
+2026-Q2,EC,Ecuador,463609
+2020-Q1,EG,Egypt,236751
+2020-Q2,EG,Egypt,269768
+2020-Q3,EG,Egypt,297793
+2020-Q4,EG,Egypt,329651
+2021-Q1,EG,Egypt,360922
+2021-Q2,EG,Egypt,393395
+2021-Q3,EG,Egypt,427799
+2021-Q4,EG,Egypt,464402
+2022-Q1,EG,Egypt,503619
+2022-Q2,EG,Egypt,542611
+2022-Q3,EG,Egypt,591402
+2022-Q4,EG,Egypt,640531
+2023-Q1,EG,Egypt,687838
+2023-Q2,EG,Egypt,737955
+2023-Q3,EG,Egypt,792790
+2023-Q4,EG,Egypt,841653
+2024-Q1,EG,Egypt,892496
+2024-Q2,EG,Egypt,941000
+2024-Q3,EG,Egypt,994433
+2024-Q4,EG,Egypt,1061997
+2025-Q1,EG,Egypt,1130281
+2025-Q2,EG,Egypt,1210216
+2025-Q3,EG,Egypt,1340900
+2025-Q4,EG,Egypt,1498289
+2026-Q1,EG,Egypt,1626418
+2026-Q2,EG,Egypt,1796799
+2020-Q1,SV,El Salvador,25900
+2020-Q2,SV,El Salvador,28753
+2020-Q3,SV,El Salvador,31981
+2020-Q4,SV,El Salvador,34310
+2021-Q1,SV,El Salvador,36341
+2021-Q2,SV,El Salvador,38979
+2021-Q3,SV,El Salvador,41978
+2021-Q4,SV,El Salvador,44261
+2022-Q1,SV,El Salvador,47224
+2022-Q2,SV,El Salvador,50377
+2022-Q3,SV,El Salvador,54039
+2022-Q4,SV,El Salvador,57232
+2023-Q1,SV,El Salvador,60894
+2023-Q2,SV,El Salvador,65445
+2023-Q3,SV,El Salvador,70577
+2023-Q4,SV,El Salvador,74405
+2024-Q1,SV,El Salvador,79095
+2024-Q2,SV,El Salvador,83407
+2024-Q3,SV,El Salvador,88333
+2024-Q4,SV,El Salvador,92368
+2025-Q1,SV,El Salvador,99197
+2025-Q2,SV,El Salvador,103908
+2025-Q3,SV,El Salvador,113769
+2025-Q4,SV,El Salvador,124177
+2026-Q1,SV,El Salvador,136169
+2026-Q2,SV,El Salvador,150492
+2020-Q1,GQ,Equatorial Guinea,231
+2020-Q2,GQ,Equatorial Guinea,257
+2020-Q3,GQ,Equatorial Guinea,293
+2020-Q4,GQ,Equatorial Guinea,327
+2021-Q1,GQ,Equatorial Guinea,364
+2021-Q2,GQ,Equatorial Guinea,407
+2021-Q3,GQ,Equatorial Guinea,445
+2021-Q4,GQ,Equatorial Guinea,477
+2022-Q1,GQ,Equatorial Guinea,498
+2022-Q2,GQ,Equatorial Guinea,554
+2022-Q3,GQ,Equatorial Guinea,589
+2022-Q4,GQ,Equatorial Guinea,637
+2023-Q1,GQ,Equatorial Guinea,693
+2023-Q2,GQ,Equatorial Guinea,775
+2023-Q3,GQ,Equatorial Guinea,841
+2023-Q4,GQ,Equatorial Guinea,968
+2024-Q1,GQ,Equatorial Guinea,1045
+2024-Q2,GQ,Equatorial Guinea,1114
+2024-Q3,GQ,Equatorial Guinea,1170
+2024-Q4,GQ,Equatorial Guinea,1255
+2025-Q1,GQ,Equatorial Guinea,1450
+2025-Q2,GQ,Equatorial Guinea,1597
+2025-Q3,GQ,Equatorial Guinea,1762
+2025-Q4,GQ,Equatorial Guinea,1966
+2026-Q1,GQ,Equatorial Guinea,2289
+2026-Q2,GQ,Equatorial Guinea,2760
+2020-Q1,ER,Eritrea,129
+2020-Q2,ER,Eritrea,132
+2020-Q3,ER,Eritrea,139
+2020-Q4,ER,Eritrea,549
+2021-Q1,ER,Eritrea,1015
+2021-Q2,ER,Eritrea,1329
+2021-Q3,ER,Eritrea,1382
+2021-Q4,ER,Eritrea,1454
+2022-Q1,ER,Eritrea,1581
+2022-Q2,ER,Eritrea,1738
+2022-Q3,ER,Eritrea,1663
+2022-Q4,ER,Eritrea,1639
+2023-Q1,ER,Eritrea,1601
+2023-Q2,ER,Eritrea,1577
+2023-Q3,ER,Eritrea,1590
+2023-Q4,ER,Eritrea,1637
+2024-Q1,ER,Eritrea,1688
+2024-Q2,ER,Eritrea,1767
+2024-Q3,ER,Eritrea,1754
+2024-Q4,ER,Eritrea,1708
+2025-Q1,ER,Eritrea,1677
+2025-Q2,ER,Eritrea,1676
+2025-Q3,ER,Eritrea,1680
+2025-Q4,ER,Eritrea,1651
+2026-Q1,ER,Eritrea,1628
+2026-Q2,ER,Eritrea,1630
+2020-Q1,EE,Estonia,40432
+2020-Q2,EE,Estonia,42924
+2020-Q3,EE,Estonia,45746
+2020-Q4,EE,Estonia,48999
+2021-Q1,EE,Estonia,51852
+2021-Q2,EE,Estonia,54042
+2021-Q3,EE,Estonia,56894
+2021-Q4,EE,Estonia,60318
+2022-Q1,EE,Estonia,64671
+2022-Q2,EE,Estonia,68457
+2022-Q3,EE,Estonia,71919
+2022-Q4,EE,Estonia,75676
+2023-Q1,EE,Estonia,79333
+2023-Q2,EE,Estonia,83321
+2023-Q3,EE,Estonia,87150
+2023-Q4,EE,Estonia,91613
+2024-Q1,EE,Estonia,97048
+2024-Q2,EE,Estonia,100231
+2024-Q3,EE,Estonia,104593
+2024-Q4,EE,Estonia,107649
+2025-Q1,EE,Estonia,115679
+2025-Q2,EE,Estonia,119176
+2025-Q3,EE,Estonia,126626
+2025-Q4,EE,Estonia,136016
+2026-Q1,EE,Estonia,149001
+2026-Q2,EE,Estonia,164866
+2020-Q1,SZ,Eswatini,998
+2020-Q2,SZ,Eswatini,1137
+2020-Q3,SZ,Eswatini,1279
+2020-Q4,SZ,Eswatini,1412
+2021-Q1,SZ,Eswatini,1527
+2021-Q2,SZ,Eswatini,1660
+2021-Q3,SZ,Eswatini,1787
+2021-Q4,SZ,Eswatini,1951
+2022-Q1,SZ,Eswatini,2175
+2022-Q2,SZ,Eswatini,2319
+2022-Q3,SZ,Eswatini,2463
+2022-Q4,SZ,Eswatini,2576
+2023-Q1,SZ,Eswatini,2728
+2023-Q2,SZ,Eswatini,2920
+2023-Q3,SZ,Eswatini,3132
+2023-Q4,SZ,Eswatini,3269
+2024-Q1,SZ,Eswatini,3730
+2024-Q2,SZ,Eswatini,4011
+2024-Q3,SZ,Eswatini,4334
+2024-Q4,SZ,Eswatini,4652
+2025-Q1,SZ,Eswatini,5167
+2025-Q2,SZ,Eswatini,5668
+2025-Q3,SZ,Eswatini,6399
+2025-Q4,SZ,Eswatini,7105
+2026-Q1,SZ,Eswatini,7975
+2026-Q2,SZ,Eswatini,9134
+2020-Q1,ET,Ethiopia,23109
+2020-Q2,ET,Ethiopia,26677
+2020-Q3,ET,Ethiopia,29308
+2020-Q4,ET,Ethiopia,32068
+2021-Q1,ET,Ethiopia,35422
+2021-Q2,ET,Ethiopia,39133
+2021-Q3,ET,Ethiopia,43175
+2021-Q4,ET,Ethiopia,46902
+2022-Q1,ET,Ethiopia,55274
+2022-Q2,ET,Ethiopia,63891
+2022-Q3,ET,Ethiopia,73199
+2022-Q4,ET,Ethiopia,79983
+2023-Q1,ET,Ethiopia,85868
+2023-Q2,ET,Ethiopia,83920
+2023-Q3,ET,Ethiopia,93735
+2023-Q4,ET,Ethiopia,104714
+2024-Q1,ET,Ethiopia,115757
+2024-Q2,ET,Ethiopia,126466
+2024-Q3,ET,Ethiopia,137035
+2024-Q4,ET,Ethiopia,150898
+2025-Q1,ET,Ethiopia,164402
+2025-Q2,ET,Ethiopia,178436
+2025-Q3,ET,Ethiopia,200648
+2025-Q4,ET,Ethiopia,227715
+2026-Q1,ET,Ethiopia,251351
+2026-Q2,ET,Ethiopia,281930
+2020-Q1,EU,European Union,6983489
+2020-Q2,EU,European Union,7553818
+2020-Q3,EU,European Union,7994501
+2020-Q4,EU,European Union,8582973
+2021-Q1,EU,European Union,9161191
+2021-Q2,EU,European Union,9657304
+2021-Q3,EU,European Union,10099285
+2021-Q4,EU,European Union,10681529
+2022-Q1,EU,European Union,11454780
+2022-Q2,EU,European Union,12117799
+2022-Q3,EU,European Union,12665121
+2022-Q4,EU,European Union,13339629
+2023-Q1,EU,European Union,14086752
+2023-Q2,EU,European Union,14858245
+2023-Q3,EU,European Union,15528470
+2023-Q4,EU,European Union,16336752
+2024-Q1,EU,European Union,17281528
+2024-Q2,EU,European Union,17968168
+2024-Q3,EU,European Union,18657077
+2024-Q4,EU,European Union,19565717
+2025-Q1,EU,European Union,20716181
+2025-Q2,EU,European Union,21898485
+2025-Q3,EU,European Union,23225835
+2025-Q4,EU,European Union,24927137
+2026-Q1,EU,European Union,26953868
+2026-Q2,EU,European Union,29286791
+2026-Q2,FK,Falkland Islands (Malvinas),109
+2020-Q1,FO,Faroe Islands,796
+2020-Q2,FO,Faroe Islands,864
+2020-Q3,FO,Faroe Islands,942
+2020-Q4,FO,Faroe Islands,969
+2021-Q1,FO,Faroe Islands,1055
+2021-Q2,FO,Faroe Islands,1118
+2021-Q3,FO,Faroe Islands,1162
+2021-Q4,FO,Faroe Islands,1189
+2022-Q1,FO,Faroe Islands,1274
+2022-Q2,FO,Faroe Islands,1298
+2022-Q3,FO,Faroe Islands,1370
+2022-Q4,FO,Faroe Islands,1400
+2023-Q1,FO,Faroe Islands,1459
+2023-Q2,FO,Faroe Islands,1510
+2023-Q3,FO,Faroe Islands,1587
+2023-Q4,FO,Faroe Islands,1650
+2024-Q1,FO,Faroe Islands,1738
+2024-Q2,FO,Faroe Islands,1772
+2024-Q3,FO,Faroe Islands,1845
+2024-Q4,FO,Faroe Islands,1916
+2025-Q1,FO,Faroe Islands,2023
+2025-Q2,FO,Faroe Islands,2110
+2025-Q3,FO,Faroe Islands,2229
+2025-Q4,FO,Faroe Islands,2350
+2026-Q1,FO,Faroe Islands,2508
+2026-Q2,FO,Faroe Islands,2664
+2020-Q1,FJ,Fiji,1813
+2020-Q2,FJ,Fiji,2016
+2020-Q3,FJ,Fiji,2246
+2020-Q4,FJ,Fiji,2398
+2021-Q1,FJ,Fiji,2521
+2021-Q2,FJ,Fiji,2726
+2021-Q3,FJ,Fiji,2991
+2021-Q4,FJ,Fiji,3178
+2022-Q1,FJ,Fiji,3360
+2022-Q2,FJ,Fiji,3619
+2022-Q3,FJ,Fiji,3964
+2022-Q4,FJ,Fiji,4252
+2023-Q1,FJ,Fiji,4557
+2023-Q2,FJ,Fiji,4926
+2023-Q3,FJ,Fiji,5305
+2023-Q4,FJ,Fiji,5555
+2024-Q1,FJ,Fiji,5925
+2024-Q2,FJ,Fiji,6231
+2024-Q3,FJ,Fiji,6587
+2024-Q4,FJ,Fiji,6953
+2025-Q1,FJ,Fiji,7637
+2025-Q2,FJ,Fiji,8096
+2025-Q3,FJ,Fiji,9052
+2025-Q4,FJ,Fiji,9826
+2026-Q1,FJ,Fiji,10906
+2026-Q2,FJ,Fiji,12216
+2020-Q1,FI,Finland,145464
+2020-Q2,FI,Finland,154161
+2020-Q3,FI,Finland,162910
+2020-Q4,FI,Finland,172901
+2021-Q1,FI,Finland,183288
+2021-Q2,FI,Finland,191775
+2021-Q3,FI,Finland,200264
+2021-Q4,FI,Finland,210319
+2022-Q1,FI,Finland,225454
+2022-Q2,FI,Finland,237619
+2022-Q3,FI,Finland,247938
+2022-Q4,FI,Finland,261156
+2023-Q1,FI,Finland,276673
+2023-Q2,FI,Finland,291618
+2023-Q3,FI,Finland,304883
+2023-Q4,FI,Finland,319853
+2024-Q1,FI,Finland,338521
+2024-Q2,FI,Finland,351130
+2024-Q3,FI,Finland,364222
+2024-Q4,FI,Finland,383819
+2025-Q1,FI,Finland,408980
+2025-Q2,FI,Finland,430829
+2025-Q3,FI,Finland,458053
+2025-Q4,FI,Finland,492059
+2026-Q1,FI,Finland,538218
+2026-Q2,FI,Finland,589053
+2020-Q1,FR,France,1067323
+2020-Q2,FR,France,1154301
+2020-Q3,FR,France,1217848
+2020-Q4,FR,France,1310873
+2021-Q1,FR,France,1400063
+2021-Q2,FR,France,1475345
+2021-Q3,FR,France,1540101
+2021-Q4,FR,France,1630862
+2022-Q1,FR,France,1760940
+2022-Q2,FR,France,1860335
+2022-Q3,FR,France,1936463
+2022-Q4,FR,France,2037520
+2023-Q1,FR,France,2156516
+2023-Q2,FR,France,2271129
+2023-Q3,FR,France,2372522
+2023-Q4,FR,France,2501700
+2024-Q1,FR,France,2644936
+2024-Q2,FR,France,2730260
+2024-Q3,FR,France,2837148
+2024-Q4,FR,France,2978496
+2025-Q1,FR,France,3153280
+2025-Q2,FR,France,3327893
+2025-Q3,FR,France,3505211
+2025-Q4,FR,France,3756972
+2026-Q1,FR,France,4034001
+2026-Q2,FR,France,4380952
+2020-Q1,GF,French Guiana,753
+2020-Q2,GF,French Guiana,867
+2020-Q3,GF,French Guiana,932
+2020-Q4,GF,French Guiana,965
+2021-Q1,GF,French Guiana,1057
+2021-Q2,GF,French Guiana,1145
+2021-Q3,GF,French Guiana,1210
+2021-Q4,GF,French Guiana,1275
+2022-Q1,GF,French Guiana,1346
+2022-Q2,GF,French Guiana,1515
+2022-Q3,GF,French Guiana,1620
+2022-Q4,GF,French Guiana,1677
+2023-Q1,GF,French Guiana,1790
+2023-Q2,GF,French Guiana,1908
+2023-Q3,GF,French Guiana,1989
+2023-Q4,GF,French Guiana,2115
+2024-Q1,GF,French Guiana,2272
+2024-Q2,GF,French Guiana,2342
+2024-Q3,GF,French Guiana,2470
+2024-Q4,GF,French Guiana,2645
+2025-Q1,GF,French Guiana,2990
+2025-Q2,GF,French Guiana,3158
+2025-Q3,GF,French Guiana,3318
+2025-Q4,GF,French Guiana,3600
+2026-Q1,GF,French Guiana,3915
+2026-Q2,GF,French Guiana,4540
+2020-Q1,PF,French Polynesia,1407
+2020-Q2,PF,French Polynesia,1529
+2020-Q3,PF,French Polynesia,1632
+2020-Q4,PF,French Polynesia,1818
+2021-Q1,PF,French Polynesia,1931
+2021-Q2,PF,French Polynesia,2085
+2021-Q3,PF,French Polynesia,2207
+2021-Q4,PF,French Polynesia,2317
+2022-Q1,PF,French Polynesia,2468
+2022-Q2,PF,French Polynesia,2591
+2022-Q3,PF,French Polynesia,2730
+2022-Q4,PF,French Polynesia,2840
+2023-Q1,PF,French Polynesia,3009
+2023-Q2,PF,French Polynesia,3183
+2023-Q3,PF,French Polynesia,3344
+2023-Q4,PF,French Polynesia,3456
+2024-Q1,PF,French Polynesia,3652
+2024-Q2,PF,French Polynesia,3817
+2024-Q3,PF,French Polynesia,4020
+2024-Q4,PF,French Polynesia,4233
+2025-Q1,PF,French Polynesia,4500
+2025-Q2,PF,French Polynesia,4903
+2025-Q3,PF,French Polynesia,5187
+2025-Q4,PF,French Polynesia,5623
+2026-Q1,PF,French Polynesia,6057
+2026-Q2,PF,French Polynesia,6858
+2020-Q1,GA,Gabon,1514
+2020-Q2,GA,Gabon,1664
+2020-Q3,GA,Gabon,1809
+2020-Q4,GA,Gabon,1966
+2021-Q1,GA,Gabon,2129
+2021-Q2,GA,Gabon,2322
+2021-Q3,GA,Gabon,2552
+2021-Q4,GA,Gabon,2782
+2022-Q1,GA,Gabon,3030
+2022-Q2,GA,Gabon,3321
+2022-Q3,GA,Gabon,3597
+2022-Q4,GA,Gabon,3919
+2023-Q1,GA,Gabon,4292
+2023-Q2,GA,Gabon,4766
+2023-Q3,GA,Gabon,5189
+2023-Q4,GA,Gabon,5575
+2024-Q1,GA,Gabon,6041
+2024-Q2,GA,Gabon,6656
+2024-Q3,GA,Gabon,7234
+2024-Q4,GA,Gabon,7871
+2025-Q1,GA,Gabon,10331
+2025-Q2,GA,Gabon,10275
+2025-Q3,GA,Gabon,12148
+2025-Q4,GA,Gabon,14202
+2026-Q1,GA,Gabon,16223
+2026-Q2,GA,Gabon,16720
+2020-Q1,GM,Gambia,1440
+2020-Q2,GM,Gambia,1608
+2020-Q3,GM,Gambia,1740
+2020-Q4,GM,Gambia,1859
+2021-Q1,GM,Gambia,1999
+2021-Q2,GM,Gambia,2139
+2021-Q3,GM,Gambia,2272
+2021-Q4,GM,Gambia,2451
+2022-Q1,GM,Gambia,2617
+2022-Q2,GM,Gambia,2872
+2022-Q3,GM,Gambia,3073
+2022-Q4,GM,Gambia,3314
+2023-Q1,GM,Gambia,3513
+2023-Q2,GM,Gambia,3695
+2023-Q3,GM,Gambia,3912
+2023-Q4,GM,Gambia,4102
+2024-Q1,GM,Gambia,4802
+2024-Q2,GM,Gambia,4983
+2024-Q3,GM,Gambia,5178
+2024-Q4,GM,Gambia,5412
+2025-Q1,GM,Gambia,5940
+2025-Q2,GM,Gambia,6351
+2025-Q3,GM,Gambia,7065
+2025-Q4,GM,Gambia,7784
+2026-Q1,GM,Gambia,8554
+2026-Q2,GM,Gambia,9641
+2020-Q1,GE,Georgia,29777
+2020-Q2,GE,Georgia,33381
+2020-Q3,GE,Georgia,36217
+2020-Q4,GE,Georgia,39813
+2021-Q1,GE,Georgia,43214
+2021-Q2,GE,Georgia,46342
+2021-Q3,GE,Georgia,49759
+2021-Q4,GE,Georgia,53984
+2022-Q1,GE,Georgia,59732
+2022-Q2,GE,Georgia,73610
+2022-Q3,GE,Georgia,79896
+2022-Q4,GE,Georgia,92758
+2023-Q1,GE,Georgia,103337
+2023-Q2,GE,Georgia,110827
+2023-Q3,GE,Georgia,116440
+2023-Q4,GE,Georgia,122527
+2024-Q1,GE,Georgia,129930
+2024-Q2,GE,Georgia,135694
+2024-Q3,GE,Georgia,140644
+2024-Q4,GE,Georgia,147127
+2025-Q1,GE,Georgia,155082
+2025-Q2,GE,Georgia,161237
+2025-Q3,GE,Georgia,171024
+2025-Q4,GE,Georgia,183911
+2026-Q1,GE,Georgia,198539
+2026-Q2,GE,Georgia,214738
+2020-Q1,DE,Germany,1319588
+2020-Q2,DE,Germany,1432550
+2020-Q3,DE,Germany,1519080
+2020-Q4,DE,Germany,1631022
+2021-Q1,DE,Germany,1741361
+2021-Q2,DE,Germany,1846894
+2021-Q3,DE,Germany,1930582
+2021-Q4,DE,Germany,2038582
+2022-Q1,DE,Germany,2180029
+2022-Q2,DE,Germany,2313149
+2022-Q3,DE,Germany,2417044
+2022-Q4,DE,Germany,2538291
+2023-Q1,DE,Germany,2676735
+2023-Q2,DE,Germany,2834959
+2023-Q3,DE,Germany,2972917
+2023-Q4,DE,Germany,3134538
+2024-Q1,DE,Germany,3316461
+2024-Q2,DE,Germany,3453380
+2024-Q3,DE,Germany,3594869
+2024-Q4,DE,Germany,3782196
+2025-Q1,DE,Germany,4006483
+2025-Q2,DE,Germany,4277766
+2025-Q3,DE,Germany,4530745
+2025-Q4,DE,Germany,4858805
+2026-Q1,DE,Germany,5255625
+2026-Q2,DE,Germany,5749724
+2020-Q1,GH,Ghana,42569
+2020-Q2,GH,Ghana,49033
+2020-Q3,GH,Ghana,55278
+2020-Q4,GH,Ghana,59738
+2021-Q1,GH,Ghana,64799
+2021-Q2,GH,Ghana,70575
+2021-Q3,GH,Ghana,76245
+2021-Q4,GH,Ghana,82027
+2022-Q1,GH,Ghana,90202
+2022-Q2,GH,Ghana,98686
+2022-Q3,GH,Ghana,108077
+2022-Q4,GH,Ghana,115790
+2023-Q1,GH,Ghana,130935
+2023-Q2,GH,Ghana,143402
+2023-Q3,GH,Ghana,153191
+2023-Q4,GH,Ghana,160756
+2024-Q1,GH,Ghana,171415
+2024-Q2,GH,Ghana,182458
+2024-Q3,GH,Ghana,193179
+2024-Q4,GH,Ghana,205106
+2025-Q1,GH,Ghana,223235
+2025-Q2,GH,Ghana,244370
+2025-Q3,GH,Ghana,273163
+2025-Q4,GH,Ghana,297331
+2026-Q1,GH,Ghana,328387
+2026-Q2,GH,Ghana,367218
+2020-Q1,GI,Gibraltar,813
+2020-Q2,GI,Gibraltar,855
+2020-Q3,GI,Gibraltar,871
+2020-Q4,GI,Gibraltar,903
+2021-Q1,GI,Gibraltar,934
+2021-Q2,GI,Gibraltar,997
+2021-Q3,GI,Gibraltar,1042
+2021-Q4,GI,Gibraltar,1099
+2022-Q1,GI,Gibraltar,1160
+2022-Q2,GI,Gibraltar,1218
+2022-Q3,GI,Gibraltar,1277
+2022-Q4,GI,Gibraltar,1337
+2023-Q1,GI,Gibraltar,1365
+2023-Q2,GI,Gibraltar,1430
+2023-Q3,GI,Gibraltar,1493
+2023-Q4,GI,Gibraltar,1600
+2024-Q1,GI,Gibraltar,1655
+2024-Q2,GI,Gibraltar,1754
+2024-Q3,GI,Gibraltar,1906
+2024-Q4,GI,Gibraltar,2097
+2025-Q1,GI,Gibraltar,2580
+2025-Q2,GI,Gibraltar,2815
+2025-Q3,GI,Gibraltar,2745
+2025-Q4,GI,Gibraltar,2891
+2026-Q1,GI,Gibraltar,3007
+2026-Q2,GI,Gibraltar,3200
+2020-Q1,GR,Greece,114553
+2020-Q2,GR,Greece,124884
+2020-Q3,GR,Greece,132636
+2020-Q4,GR,Greece,144381
+2021-Q1,GR,Greece,154874
+2021-Q2,GR,Greece,162866
+2021-Q3,GR,Greece,170670
+2021-Q4,GR,Greece,178668
+2022-Q1,GR,Greece,189845
+2022-Q2,GR,Greece,198779
+2022-Q3,GR,Greece,207257
+2022-Q4,GR,Greece,216055
+2023-Q1,GR,Greece,225160
+2023-Q2,GR,Greece,235213
+2023-Q3,GR,Greece,244973
+2023-Q4,GR,Greece,255187
+2024-Q1,GR,Greece,267659
+2024-Q2,GR,Greece,277889
+2024-Q3,GR,Greece,288763
+2024-Q4,GR,Greece,299578
+2025-Q1,GR,Greece,316219
+2025-Q2,GR,Greece,328863
+2025-Q3,GR,Greece,347926
+2025-Q4,GR,Greece,369884
+2026-Q1,GR,Greece,394067
+2026-Q2,GR,Greece,420322
+2020-Q1,GL,Greenland,346
+2020-Q2,GL,Greenland,386
+2020-Q3,GL,Greenland,431
+2020-Q4,GL,Greenland,471
+2021-Q1,GL,Greenland,511
+2021-Q2,GL,Greenland,579
+2021-Q3,GL,Greenland,617
+2021-Q4,GL,Greenland,658
+2022-Q1,GL,Greenland,718
+2022-Q2,GL,Greenland,783
+2022-Q3,GL,Greenland,811
+2022-Q4,GL,Greenland,857
+2023-Q1,GL,Greenland,915
+2023-Q2,GL,Greenland,993
+2023-Q3,GL,Greenland,1048
+2023-Q4,GL,Greenland,1113
+2024-Q1,GL,Greenland,1163
+2024-Q2,GL,Greenland,1169
+2024-Q3,GL,Greenland,1222
+2024-Q4,GL,Greenland,1410
+2025-Q1,GL,Greenland,1404
+2025-Q2,GL,Greenland,1395
+2025-Q3,GL,Greenland,1446
+2025-Q4,GL,Greenland,1545
+2026-Q1,GL,Greenland,1682
+2026-Q2,GL,Greenland,1791
+2020-Q1,GD,Grenada,614
+2020-Q2,GD,Grenada,702
+2020-Q3,GD,Grenada,774
+2020-Q4,GD,Grenada,844
+2021-Q1,GD,Grenada,904
+2021-Q2,GD,Grenada,953
+2021-Q3,GD,Grenada,1058
+2021-Q4,GD,Grenada,1156
+2022-Q1,GD,Grenada,1258
+2022-Q2,GD,Grenada,1331
+2022-Q3,GD,Grenada,1397
+2022-Q4,GD,Grenada,1482
+2023-Q1,GD,Grenada,1599
+2023-Q2,GD,Grenada,1686
+2023-Q3,GD,Grenada,1778
+2023-Q4,GD,Grenada,1840
+2024-Q1,GD,Grenada,1909
+2024-Q2,GD,Grenada,2018
+2024-Q3,GD,Grenada,2073
+2024-Q4,GD,Grenada,2171
+2025-Q1,GD,Grenada,2440
+2025-Q2,GD,Grenada,3133
+2025-Q3,GD,Grenada,2659
+2025-Q4,GD,Grenada,2892
+2026-Q1,GD,Grenada,3085
+2026-Q2,GD,Grenada,3328
+2020-Q1,GP,Guadeloupe,2054
+2020-Q2,GP,Guadeloupe,2307
+2020-Q3,GP,Guadeloupe,2484
+2020-Q4,GP,Guadeloupe,2703
+2021-Q1,GP,Guadeloupe,2934
+2021-Q2,GP,Guadeloupe,3131
+2021-Q3,GP,Guadeloupe,3328
+2021-Q4,GP,Guadeloupe,3500
+2022-Q1,GP,Guadeloupe,3686
+2022-Q2,GP,Guadeloupe,3848
+2022-Q3,GP,Guadeloupe,3992
+2022-Q4,GP,Guadeloupe,4136
+2023-Q1,GP,Guadeloupe,4326
+2023-Q2,GP,Guadeloupe,4614
+2023-Q3,GP,Guadeloupe,4832
+2023-Q4,GP,Guadeloupe,5067
+2024-Q1,GP,Guadeloupe,5416
+2024-Q2,GP,Guadeloupe,5682
+2024-Q3,GP,Guadeloupe,5941
+2024-Q4,GP,Guadeloupe,6196
+2025-Q1,GP,Guadeloupe,6750
+2025-Q2,GP,Guadeloupe,7298
+2025-Q3,GP,Guadeloupe,7847
+2025-Q4,GP,Guadeloupe,8619
+2026-Q1,GP,Guadeloupe,9550
+2026-Q2,GP,Guadeloupe,11073
+2020-Q1,GU,Guam,1555
+2020-Q2,GU,Guam,1726
+2020-Q3,GU,Guam,1922
+2020-Q4,GU,Guam,2089
+2021-Q1,GU,Guam,2228
+2021-Q2,GU,Guam,2389
+2021-Q3,GU,Guam,2528
+2021-Q4,GU,Guam,2640
+2022-Q1,GU,Guam,2832
+2022-Q2,GU,Guam,2928
+2022-Q3,GU,Guam,3058
+2022-Q4,GU,Guam,3185
+2023-Q1,GU,Guam,3343
+2023-Q2,GU,Guam,3479
+2023-Q3,GU,Guam,3654
+2023-Q4,GU,Guam,3817
+2024-Q1,GU,Guam,4596
+2024-Q2,GU,Guam,4599
+2024-Q3,GU,Guam,4579
+2024-Q4,GU,Guam,4800
+2025-Q1,GU,Guam,5078
+2025-Q2,GU,Guam,5261
+2025-Q3,GU,Guam,5398
+2025-Q4,GU,Guam,5679
+2026-Q1,GU,Guam,6030
+2026-Q2,GU,Guam,6376
+2020-Q1,GT,Guatemala,34807
+2020-Q2,GT,Guatemala,38947
+2020-Q3,GT,Guatemala,44331
+2020-Q4,GT,Guatemala,47283
+2021-Q1,GT,Guatemala,51587
+2021-Q2,GT,Guatemala,55889
+2021-Q3,GT,Guatemala,60656
+2021-Q4,GT,Guatemala,63803
+2022-Q1,GT,Guatemala,69353
+2022-Q2,GT,Guatemala,74106
+2022-Q3,GT,Guatemala,79653
+2022-Q4,GT,Guatemala,83574
+2023-Q1,GT,Guatemala,89310
+2023-Q2,GT,Guatemala,95788
+2023-Q3,GT,Guatemala,102359
+2023-Q4,GT,Guatemala,107349
+2024-Q1,GT,Guatemala,114891
+2024-Q2,GT,Guatemala,121096
+2024-Q3,GT,Guatemala,127520
+2024-Q4,GT,Guatemala,132681
+2025-Q1,GT,Guatemala,142624
+2025-Q2,GT,Guatemala,149980
+2025-Q3,GT,Guatemala,164505
+2025-Q4,GT,Guatemala,178072
+2026-Q1,GT,Guatemala,195658
+2026-Q2,GT,Guatemala,214594
+2020-Q1,GG,Guernsey,813
+2020-Q2,GG,Guernsey,853
+2020-Q3,GG,Guernsey,883
+2020-Q4,GG,Guernsey,909
+2021-Q1,GG,Guernsey,1052
+2021-Q2,GG,Guernsey,1099
+2021-Q3,GG,Guernsey,1163
+2021-Q4,GG,Guernsey,1180
+2022-Q1,GG,Guernsey,1252
+2022-Q2,GG,Guernsey,1298
+2022-Q3,GG,Guernsey,1369
+2022-Q4,GG,Guernsey,1430
+2023-Q1,GG,Guernsey,1469
+2023-Q2,GG,Guernsey,1549
+2023-Q3,GG,Guernsey,1633
+2023-Q4,GG,Guernsey,1675
+2024-Q1,GG,Guernsey,1752
+2024-Q2,GG,Guernsey,1794
+2024-Q3,GG,Guernsey,1873
+2024-Q4,GG,Guernsey,1939
+2025-Q1,GG,Guernsey,2024
+2025-Q2,GG,Guernsey,2367
+2025-Q3,GG,Guernsey,2350
+2025-Q4,GG,Guernsey,2477
+2026-Q1,GG,Guernsey,2691
+2026-Q2,GG,Guernsey,2895
+2020-Q1,GN,Guinea,1430
+2020-Q2,GN,Guinea,1609
+2020-Q3,GN,Guinea,1799
+2020-Q4,GN,Guinea,1953
+2021-Q1,GN,Guinea,2123
+2021-Q2,GN,Guinea,2349
+2021-Q3,GN,Guinea,2563
+2021-Q4,GN,Guinea,2834
+2022-Q1,GN,Guinea,3136
+2022-Q2,GN,Guinea,3442
+2022-Q3,GN,Guinea,3824
+2022-Q4,GN,Guinea,4161
+2023-Q1,GN,Guinea,4643
+2023-Q2,GN,Guinea,5019
+2023-Q3,GN,Guinea,5516
+2023-Q4,GN,Guinea,5970
+2024-Q1,GN,Guinea,6205
+2024-Q2,GN,Guinea,6733
+2024-Q3,GN,Guinea,7236
+2024-Q4,GN,Guinea,7844
+2025-Q1,GN,Guinea,8939
+2025-Q2,GN,Guinea,10136
+2025-Q3,GN,Guinea,11925
+2025-Q4,GN,Guinea,13611
+2026-Q1,GN,Guinea,15644
+2026-Q2,GN,Guinea,18460
+2020-Q2,GW,Guinea-Bissau,106
+2020-Q3,GW,Guinea-Bissau,118
+2020-Q4,GW,Guinea-Bissau,134
+2021-Q1,GW,Guinea-Bissau,156
+2021-Q2,GW,Guinea-Bissau,165
+2021-Q3,GW,Guinea-Bissau,185
+2021-Q4,GW,Guinea-Bissau,201
+2022-Q1,GW,Guinea-Bissau,210
+2022-Q2,GW,Guinea-Bissau,213
+2022-Q3,GW,Guinea-Bissau,223
+2022-Q4,GW,Guinea-Bissau,233
+2023-Q1,GW,Guinea-Bissau,289
+2023-Q2,GW,Guinea-Bissau,343
+2023-Q3,GW,Guinea-Bissau,397
+2023-Q4,GW,Guinea-Bissau,433
+2024-Q1,GW,Guinea-Bissau,489
+2024-Q2,GW,Guinea-Bissau,532
+2024-Q3,GW,Guinea-Bissau,593
+2024-Q4,GW,Guinea-Bissau,635
+2025-Q1,GW,Guinea-Bissau,825
+2025-Q2,GW,Guinea-Bissau,833
+2025-Q3,GW,Guinea-Bissau,1003
+2025-Q4,GW,Guinea-Bissau,1216
+2026-Q1,GW,Guinea-Bissau,1521
+2026-Q2,GW,Guinea-Bissau,1818
+2020-Q1,GY,Guyana,1746
+2020-Q2,GY,Guyana,2020
+2020-Q3,GY,Guyana,2269
+2020-Q4,GY,Guyana,2491
+2021-Q1,GY,Guyana,2714
+2021-Q2,GY,Guyana,2975
+2021-Q3,GY,Guyana,3195
+2021-Q4,GY,Guyana,3422
+2022-Q1,GY,Guyana,3735
+2022-Q2,GY,Guyana,4019
+2022-Q3,GY,Guyana,4276
+2022-Q4,GY,Guyana,4526
+2023-Q1,GY,Guyana,4793
+2023-Q2,GY,Guyana,5117
+2023-Q3,GY,Guyana,5423
+2023-Q4,GY,Guyana,5682
+2024-Q1,GY,Guyana,6027
+2024-Q2,GY,Guyana,6295
+2024-Q3,GY,Guyana,6564
+2024-Q4,GY,Guyana,6865
+2025-Q1,GY,Guyana,8595
+2025-Q2,GY,Guyana,8090
+2025-Q3,GY,Guyana,8923
+2025-Q4,GY,Guyana,10103
+2026-Q1,GY,Guyana,11193
+2026-Q2,GY,Guyana,12475
+2020-Q1,HT,Haiti,4347
+2020-Q2,HT,Haiti,4767
+2020-Q3,HT,Haiti,5160
+2020-Q4,HT,Haiti,5609
+2021-Q1,HT,Haiti,6056
+2021-Q2,HT,Haiti,6621
+2021-Q3,HT,Haiti,7087
+2021-Q4,HT,Haiti,7813
+2022-Q1,HT,Haiti,8322
+2022-Q2,HT,Haiti,8861
+2022-Q3,HT,Haiti,9374
+2022-Q4,HT,Haiti,9903
+2023-Q1,HT,Haiti,10464
+2023-Q2,HT,Haiti,11070
+2023-Q3,HT,Haiti,11666
+2023-Q4,HT,Haiti,12350
+2024-Q1,HT,Haiti,13034
+2024-Q2,HT,Haiti,13750
+2024-Q3,HT,Haiti,14803
+2024-Q4,HT,Haiti,16949
+2025-Q1,HT,Haiti,18800
+2025-Q2,HT,Haiti,20423
+2025-Q3,HT,Haiti,23300
+2025-Q4,HT,Haiti,26621
+2026-Q1,HT,Haiti,29835
+2026-Q2,HT,Haiti,33960
+2023-Q2,VA,Holy See (Vatican City State),123
+2023-Q3,VA,Holy See (Vatican City State),157
+2023-Q4,VA,Holy See (Vatican City State),146
+2024-Q1,VA,Holy See (Vatican City State),152
+2024-Q2,VA,Holy See (Vatican City State),165
+2024-Q3,VA,Holy See (Vatican City State),195
+2024-Q4,VA,Holy See (Vatican City State),166
+2025-Q1,VA,Holy See (Vatican City State),165
+2025-Q2,VA,Holy See (Vatican City State),170
+2025-Q3,VA,Holy See (Vatican City State),183
+2025-Q4,VA,Holy See (Vatican City State),181
+2026-Q1,VA,Holy See (Vatican City State),180
+2026-Q2,VA,Holy See (Vatican City State),188
+2020-Q1,HN,Honduras,16225
+2020-Q2,HN,Honduras,18125
+2020-Q3,HN,Honduras,20582
+2020-Q4,HN,Honduras,22496
+2021-Q1,HN,Honduras,24618
+2021-Q2,HN,Honduras,26774
+2021-Q3,HN,Honduras,29291
+2021-Q4,HN,Honduras,31202
+2022-Q1,HN,Honduras,33918
+2022-Q2,HN,Honduras,36111
+2022-Q3,HN,Honduras,38936
+2022-Q4,HN,Honduras,41176
+2023-Q1,HN,Honduras,44012
+2023-Q2,HN,Honduras,47382
+2023-Q3,HN,Honduras,50640
+2023-Q4,HN,Honduras,53188
+2024-Q1,HN,Honduras,56748
+2024-Q2,HN,Honduras,59907
+2024-Q3,HN,Honduras,63561
+2024-Q4,HN,Honduras,66778
+2025-Q1,HN,Honduras,72187
+2025-Q2,HN,Honduras,75521
+2025-Q3,HN,Honduras,84471
+2025-Q4,HN,Honduras,93071
+2026-Q1,HN,Honduras,103171
+2026-Q2,HN,Honduras,113831
+2020-Q1,HK,Hong Kong,401680
+2020-Q2,HK,Hong Kong,463352
+2020-Q3,HK,Hong Kong,520962
+2020-Q4,HK,Hong Kong,566027
+2021-Q1,HK,Hong Kong,628664
+2021-Q2,HK,Hong Kong,731760
+2021-Q3,HK,Hong Kong,820433
+2021-Q4,HK,Hong Kong,896584
+2022-Q1,HK,Hong Kong,1023342
+2022-Q2,HK,Hong Kong,1188477
+2022-Q3,HK,Hong Kong,1284351
+2022-Q4,HK,Hong Kong,1361757
+2023-Q1,HK,Hong Kong,1470028
+2023-Q2,HK,Hong Kong,1561463
+2023-Q3,HK,Hong Kong,1697072
+2023-Q4,HK,Hong Kong,1827597
+2024-Q1,HK,Hong Kong,1977504
+2024-Q2,HK,Hong Kong,2078964
+2024-Q3,HK,Hong Kong,2212019
+2024-Q4,HK,Hong Kong,2379648
+2025-Q1,HK,Hong Kong,2561230
+2025-Q2,HK,Hong Kong,2780776
+2025-Q3,HK,Hong Kong,3026820
+2025-Q4,HK,Hong Kong,3262120
+2026-Q1,HK,Hong Kong,3485551
+2026-Q2,HK,Hong Kong,3680934
+2020-Q1,HU,Hungary,134568
+2020-Q2,HU,Hungary,151979
+2020-Q3,HU,Hungary,165000
+2020-Q4,HU,Hungary,175475
+2021-Q1,HU,Hungary,186751
+2021-Q2,HU,Hungary,194862
+2021-Q3,HU,Hungary,205811
+2021-Q4,HU,Hungary,215996
+2022-Q1,HU,Hungary,229715
+2022-Q2,HU,Hungary,242331
+2022-Q3,HU,Hungary,252304
+2022-Q4,HU,Hungary,262982
+2023-Q1,HU,Hungary,276022
+2023-Q2,HU,Hungary,287709
+2023-Q3,HU,Hungary,298937
+2023-Q4,HU,Hungary,310935
+2024-Q1,HU,Hungary,324720
+2024-Q2,HU,Hungary,334749
+2024-Q3,HU,Hungary,345326
+2024-Q4,HU,Hungary,358575
+2025-Q1,HU,Hungary,376897
+2025-Q2,HU,Hungary,392190
+2025-Q3,HU,Hungary,411715
+2025-Q4,HU,Hungary,435919
+2026-Q1,HU,Hungary,464901
+2026-Q2,HU,Hungary,493182
+2020-Q1,IS,Iceland,15189
+2020-Q2,IS,Iceland,15950
+2020-Q3,IS,Iceland,17138
+2020-Q4,IS,Iceland,17910
+2021-Q1,IS,Iceland,18849
+2021-Q2,IS,Iceland,19480
+2021-Q3,IS,Iceland,20448
+2021-Q4,IS,Iceland,21139
+2022-Q1,IS,Iceland,22258
+2022-Q2,IS,Iceland,22908
+2022-Q3,IS,Iceland,24065
+2022-Q4,IS,Iceland,24793
+2023-Q1,IS,Iceland,25991
+2023-Q2,IS,Iceland,27107
+2023-Q3,IS,Iceland,28383
+2023-Q4,IS,Iceland,29326
+2024-Q1,IS,Iceland,30894
+2024-Q2,IS,Iceland,31929
+2024-Q3,IS,Iceland,32737
+2024-Q4,IS,Iceland,33924
+2025-Q1,IS,Iceland,35655
+2025-Q2,IS,Iceland,36652
+2025-Q3,IS,Iceland,38210
+2025-Q4,IS,Iceland,39956
+2026-Q1,IS,Iceland,42927
+2026-Q2,IS,Iceland,45664
+2020-Q1,IN,India,4194257
+2020-Q2,IN,India,4684375
+2020-Q3,IN,India,5206926
+2020-Q4,IN,India,5653924
+2021-Q1,IN,India,6083067
+2021-Q2,IN,India,6652622
+2021-Q3,IN,India,7243683
+2021-Q4,IN,India,7790683
+2022-Q1,IN,India,8463763
+2022-Q2,IN,India,9071304
+2022-Q3,IN,India,9796437
+2022-Q4,IN,India,10567593
+2023-Q1,IN,India,11443487
+2023-Q2,IN,India,12258702
+2023-Q3,IN,India,13326416
+2023-Q4,IN,India,14211676
+2024-Q1,IN,India,15209709
+2024-Q2,IN,India,16049909
+2024-Q3,IN,India,17114921
+2024-Q4,IN,India,18062761
+2025-Q1,IN,India,19257589
+2025-Q2,IN,India,20532032
+2025-Q3,IN,India,22682855
+2025-Q4,IN,India,24576236
+2026-Q1,IN,India,26727004
+2026-Q2,IN,India,29013416
+2020-Q1,ID,Indonesia,880038
+2020-Q2,ID,Indonesia,978184
+2020-Q3,ID,Indonesia,1091831
+2020-Q4,ID,Indonesia,1234657
+2021-Q1,ID,Indonesia,1365576
+2021-Q2,ID,Indonesia,1483474
+2021-Q3,ID,Indonesia,1641667
+2021-Q4,ID,Indonesia,1795600
+2022-Q1,ID,Indonesia,1943182
+2022-Q2,ID,Indonesia,2071045
+2022-Q3,ID,Indonesia,2224991
+2022-Q4,ID,Indonesia,2379999
+2023-Q1,ID,Indonesia,2518881
+2023-Q2,ID,Indonesia,2712048
+2023-Q3,ID,Indonesia,2938205
+2023-Q4,ID,Indonesia,3119277
+2024-Q1,ID,Indonesia,3321239
+2024-Q2,ID,Indonesia,3448732
+2024-Q3,ID,Indonesia,3602191
+2024-Q4,ID,Indonesia,3791126
+2025-Q1,ID,Indonesia,3980276
+2025-Q2,ID,Indonesia,4184779
+2025-Q3,ID,Indonesia,4504346
+2025-Q4,ID,Indonesia,4896524
+2026-Q1,ID,Indonesia,5270032
+2026-Q2,ID,Indonesia,5752869
+2020-Q1,IR,"Iran, Islamic Republic of",210145
+2020-Q2,IR,"Iran, Islamic Republic of",230216
+2020-Q3,IR,"Iran, Islamic Republic of",249142
+2020-Q4,IR,"Iran, Islamic Republic of",271203
+2021-Q1,IR,"Iran, Islamic Republic of",291772
+2021-Q2,IR,"Iran, Islamic Republic of",311413
+2021-Q3,IR,"Iran, Islamic Republic of",332689
+2021-Q4,IR,"Iran, Islamic Republic of",358613
+2022-Q1,IR,"Iran, Islamic Republic of",380170
+2022-Q2,IR,"Iran, Islamic Republic of",402480
+2022-Q3,IR,"Iran, Islamic Republic of",430640
+2022-Q4,IR,"Iran, Islamic Republic of",452334
+2023-Q1,IR,"Iran, Islamic Republic of",488928
+2023-Q2,IR,"Iran, Islamic Republic of",524447
+2023-Q3,IR,"Iran, Islamic Republic of",565825
+2023-Q4,IR,"Iran, Islamic Republic of",598531
+2024-Q1,IR,"Iran, Islamic Republic of",636347
+2024-Q2,IR,"Iran, Islamic Republic of",663945
+2024-Q3,IR,"Iran, Islamic Republic of",686606
+2024-Q4,IR,"Iran, Islamic Republic of",715452
+2025-Q1,IR,"Iran, Islamic Republic of",750295
+2025-Q2,IR,"Iran, Islamic Republic of",781401
+2025-Q3,IR,"Iran, Islamic Republic of",834119
+2025-Q4,IR,"Iran, Islamic Republic of",889642
+2026-Q1,IR,"Iran, Islamic Republic of",898557
+2026-Q2,IR,"Iran, Islamic Republic of",958180
+2020-Q1,IQ,Iraq,51669
+2020-Q2,IQ,Iraq,60447
+2020-Q3,IQ,Iraq,69901
+2020-Q4,IQ,Iraq,78815
+2021-Q1,IQ,Iraq,89485
+2021-Q2,IQ,Iraq,99350
+2021-Q3,IQ,Iraq,109878
+2021-Q4,IQ,Iraq,120522
+2022-Q1,IQ,Iraq,136487
+2022-Q2,IQ,Iraq,148725
+2022-Q3,IQ,Iraq,158885
+2022-Q4,IQ,Iraq,170772
+2023-Q1,IQ,Iraq,181131
+2023-Q2,IQ,Iraq,193560
+2023-Q3,IQ,Iraq,202936
+2023-Q4,IQ,Iraq,211049
+2024-Q1,IQ,Iraq,223854
+2024-Q2,IQ,Iraq,234388
+2024-Q3,IQ,Iraq,245565
+2024-Q4,IQ,Iraq,258981
+2025-Q1,IQ,Iraq,277446
+2025-Q2,IQ,Iraq,297405
+2025-Q3,IQ,Iraq,347113
+2025-Q4,IQ,Iraq,401159
+2026-Q1,IQ,Iraq,454373
+2026-Q2,IQ,Iraq,505765
+2020-Q1,IE,Ireland,145859
+2020-Q2,IE,Ireland,156763
+2020-Q3,IE,Ireland,165544
+2020-Q4,IE,Ireland,175999
+2021-Q1,IE,Ireland,187690
+2021-Q2,IE,Ireland,196617
+2021-Q3,IE,Ireland,204898
+2021-Q4,IE,Ireland,215097
+2022-Q1,IE,Ireland,228094
+2022-Q2,IE,Ireland,239057
+2022-Q3,IE,Ireland,249892
+2022-Q4,IE,Ireland,261778
+2023-Q1,IE,Ireland,275288
+2023-Q2,IE,Ireland,288412
+2023-Q3,IE,Ireland,299801
+2023-Q4,IE,Ireland,314276
+2024-Q1,IE,Ireland,330765
+2024-Q2,IE,Ireland,343418
+2024-Q3,IE,Ireland,356095
+2024-Q4,IE,Ireland,371670
+2025-Q1,IE,Ireland,391998
+2025-Q2,IE,Ireland,410351
+2025-Q3,IE,Ireland,431886
+2025-Q4,IE,Ireland,455142
+2026-Q1,IE,Ireland,487502
+2026-Q2,IE,Ireland,522640
+2020-Q1,IM,Isle of Man,1702
+2020-Q2,IM,Isle of Man,1923
+2020-Q3,IM,Isle of Man,2055
+2020-Q4,IM,Isle of Man,2169
+2021-Q1,IM,Isle of Man,2382
+2021-Q2,IM,Isle of Man,2495
+2021-Q3,IM,Isle of Man,2640
+2021-Q4,IM,Isle of Man,2750
+2022-Q1,IM,Isle of Man,2922
+2022-Q2,IM,Isle of Man,2984
+2022-Q3,IM,Isle of Man,3080
+2022-Q4,IM,Isle of Man,3195
+2023-Q1,IM,Isle of Man,3361
+2023-Q2,IM,Isle of Man,3568
+2023-Q3,IM,Isle of Man,3746
+2023-Q4,IM,Isle of Man,3943
+2024-Q1,IM,Isle of Man,4161
+2024-Q2,IM,Isle of Man,4026
+2024-Q3,IM,Isle of Man,4138
+2024-Q4,IM,Isle of Man,4397
+2025-Q1,IM,Isle of Man,4607
+2025-Q2,IM,Isle of Man,4690
+2025-Q3,IM,Isle of Man,4921
+2025-Q4,IM,Isle of Man,5180
+2026-Q1,IM,Isle of Man,5564
+2026-Q2,IM,Isle of Man,5836
+2020-Q1,IL,Israel,252164
+2020-Q2,IL,Israel,272006
+2020-Q3,IL,Israel,289058
+2020-Q4,IL,Israel,311392
+2021-Q1,IL,Israel,330976
+2021-Q2,IL,Israel,349215
+2021-Q3,IL,Israel,368148
+2021-Q4,IL,Israel,392151
+2022-Q1,IL,Israel,418028
+2022-Q2,IL,Israel,442036
+2022-Q3,IL,Israel,463178
+2022-Q4,IL,Israel,486392
+2023-Q1,IL,Israel,511035
+2023-Q2,IL,Israel,537831
+2023-Q3,IL,Israel,561204
+2023-Q4,IL,Israel,579645
+2024-Q1,IL,Israel,609261
+2024-Q2,IL,Israel,631756
+2024-Q3,IL,Israel,654843
+2024-Q4,IL,Israel,685593
+2025-Q1,IL,Israel,720587
+2025-Q2,IL,Israel,758265
+2025-Q3,IL,Israel,809104
+2025-Q4,IL,Israel,861265
+2026-Q1,IL,Israel,935953
+2026-Q2,IL,Israel,1017083
+2020-Q1,IT,Italy,468484
+2020-Q2,IT,Italy,521524
+2020-Q3,IT,Italy,553803
+2020-Q4,IT,Italy,600518
+2021-Q1,IT,Italy,647818
+2021-Q2,IT,Italy,689401
+2021-Q3,IT,Italy,721920
+2021-Q4,IT,Italy,765847
+2022-Q1,IT,Italy,822968
+2022-Q2,IT,Italy,868759
+2022-Q3,IT,Italy,906492
+2022-Q4,IT,Italy,952924
+2023-Q1,IT,Italy,1009526
+2023-Q2,IT,Italy,1065048
+2023-Q3,IT,Italy,1112253
+2023-Q4,IT,Italy,1176773
+2024-Q1,IT,Italy,1260832
+2024-Q2,IT,Italy,1304444
+2024-Q3,IT,Italy,1371508
+2024-Q4,IT,Italy,1430971
+2025-Q1,IT,Italy,1508146
+2025-Q2,IT,Italy,1595946
+2025-Q3,IT,Italy,1697430
+2025-Q4,IT,Italy,1829959
+2026-Q1,IT,Italy,1989642
+2026-Q2,IT,Italy,2168830
+2020-Q1,JM,Jamaica,11149
+2020-Q2,JM,Jamaica,12534
+2020-Q3,JM,Jamaica,13920
+2020-Q4,JM,Jamaica,15398
+2021-Q1,JM,Jamaica,16810
+2021-Q2,JM,Jamaica,18168
+2021-Q3,JM,Jamaica,19555
+2021-Q4,JM,Jamaica,21219
+2022-Q1,JM,Jamaica,23131
+2022-Q2,JM,Jamaica,24700
+2022-Q3,JM,Jamaica,26200
+2022-Q4,JM,Jamaica,27652
+2023-Q1,JM,Jamaica,29349
+2023-Q2,JM,Jamaica,31028
+2023-Q3,JM,Jamaica,32489
+2023-Q4,JM,Jamaica,34067
+2024-Q1,JM,Jamaica,35988
+2024-Q2,JM,Jamaica,37516
+2024-Q3,JM,Jamaica,39040
+2024-Q4,JM,Jamaica,40658
+2025-Q1,JM,Jamaica,44013
+2025-Q2,JM,Jamaica,46028
+2025-Q3,JM,Jamaica,49885
+2025-Q4,JM,Jamaica,53762
+2026-Q1,JM,Jamaica,58587
+2026-Q2,JM,Jamaica,64272
+2020-Q1,JP,Japan,1128302
+2020-Q2,JP,Japan,1241923
+2020-Q3,JP,Japan,1338905
+2020-Q4,JP,Japan,1429144
+2021-Q1,JP,Japan,1520892
+2021-Q2,JP,Japan,1640191
+2021-Q3,JP,Japan,1738658
+2021-Q4,JP,Japan,1841051
+2022-Q1,JP,Japan,1954146
+2022-Q2,JP,Japan,2098356
+2022-Q3,JP,Japan,2211070
+2022-Q4,JP,Japan,2324953
+2023-Q1,JP,Japan,2471377
+2023-Q2,JP,Japan,2697353
+2023-Q3,JP,Japan,2886350
+2023-Q4,JP,Japan,3053019
+2024-Q1,JP,Japan,3221378
+2024-Q2,JP,Japan,3381033
+2024-Q3,JP,Japan,3547125
+2024-Q4,JP,Japan,3759833
+2025-Q1,JP,Japan,3979812
+2025-Q2,JP,Japan,4281405
+2025-Q3,JP,Japan,4593480
+2025-Q4,JP,Japan,4973908
+2026-Q1,JP,Japan,5433912
+2026-Q2,JP,Japan,6235551
+2020-Q1,JE,Jersey,1606
+2020-Q2,JE,Jersey,1794
+2020-Q3,JE,Jersey,1897
+2020-Q4,JE,Jersey,2011
+2021-Q1,JE,Jersey,2153
+2021-Q2,JE,Jersey,2245
+2021-Q3,JE,Jersey,2363
+2021-Q4,JE,Jersey,2420
+2022-Q1,JE,Jersey,2503
+2022-Q2,JE,Jersey,2587
+2022-Q3,JE,Jersey,2659
+2022-Q4,JE,Jersey,2730
+2023-Q1,JE,Jersey,2869
+2023-Q2,JE,Jersey,2966
+2023-Q3,JE,Jersey,3118
+2023-Q4,JE,Jersey,3278
+2024-Q1,JE,Jersey,3379
+2024-Q2,JE,Jersey,3550
+2024-Q3,JE,Jersey,3634
+2024-Q4,JE,Jersey,3842
+2025-Q1,JE,Jersey,3984
+2025-Q2,JE,Jersey,4420
+2025-Q3,JE,Jersey,4478
+2025-Q4,JE,Jersey,4776
+2026-Q1,JE,Jersey,5168
+2026-Q2,JE,Jersey,5457
+2020-Q1,JO,Jordan,37209
+2020-Q2,JO,Jordan,41852
+2020-Q3,JO,Jordan,45968
+2020-Q4,JO,Jordan,50685
+2021-Q1,JO,Jordan,55693
+2021-Q2,JO,Jordan,60702
+2021-Q3,JO,Jordan,65406
+2021-Q4,JO,Jordan,70583
+2022-Q1,JO,Jordan,76508
+2022-Q2,JO,Jordan,81846
+2022-Q3,JO,Jordan,87506
+2022-Q4,JO,Jordan,93109
+2023-Q1,JO,Jordan,99483
+2023-Q2,JO,Jordan,107162
+2023-Q3,JO,Jordan,115294
+2023-Q4,JO,Jordan,122306
+2024-Q1,JO,Jordan,130434
+2024-Q2,JO,Jordan,137119
+2024-Q3,JO,Jordan,143730
+2024-Q4,JO,Jordan,151408
+2025-Q1,JO,Jordan,163016
+2025-Q2,JO,Jordan,174739
+2025-Q3,JO,Jordan,194245
+2025-Q4,JO,Jordan,219362
+2026-Q1,JO,Jordan,242986
+2026-Q2,JO,Jordan,271015
+2020-Q1,KZ,Kazakhstan,69649
+2020-Q2,KZ,Kazakhstan,77896
+2020-Q3,KZ,Kazakhstan,86405
+2020-Q4,KZ,Kazakhstan,96315
+2021-Q1,KZ,Kazakhstan,105194
+2021-Q2,KZ,Kazakhstan,111914
+2021-Q3,KZ,Kazakhstan,118926
+2021-Q4,KZ,Kazakhstan,127541
+2022-Q1,KZ,Kazakhstan,138754
+2022-Q2,KZ,Kazakhstan,151391
+2022-Q3,KZ,Kazakhstan,161282
+2022-Q4,KZ,Kazakhstan,183020
+2023-Q1,KZ,Kazakhstan,196682
+2023-Q2,KZ,Kazakhstan,213149
+2023-Q3,KZ,Kazakhstan,225654
+2023-Q4,KZ,Kazakhstan,239638
+2024-Q1,KZ,Kazakhstan,258121
+2024-Q2,KZ,Kazakhstan,269710
+2024-Q3,KZ,Kazakhstan,279835
+2024-Q4,KZ,Kazakhstan,296446
+2025-Q1,KZ,Kazakhstan,318468
+2025-Q2,KZ,Kazakhstan,338631
+2025-Q3,KZ,Kazakhstan,368641
+2025-Q4,KZ,Kazakhstan,413225
+2026-Q1,KZ,Kazakhstan,463403
+2026-Q2,KZ,Kazakhstan,516221
+2020-Q1,KE,Kenya,90770
+2020-Q2,KE,Kenya,100837
+2020-Q3,KE,Kenya,110279
+2020-Q4,KE,Kenya,118828
+2021-Q1,KE,Kenya,127932
+2021-Q2,KE,Kenya,138374
+2021-Q3,KE,Kenya,149157
+2021-Q4,KE,Kenya,160129
+2022-Q1,KE,Kenya,177396
+2022-Q2,KE,Kenya,193410
+2022-Q3,KE,Kenya,211103
+2022-Q4,KE,Kenya,226754
+2023-Q1,KE,Kenya,254108
+2023-Q2,KE,Kenya,276380
+2023-Q3,KE,Kenya,297581
+2023-Q4,KE,Kenya,317073
+2024-Q1,KE,Kenya,345178
+2024-Q2,KE,Kenya,370363
+2024-Q3,KE,Kenya,395210
+2024-Q4,KE,Kenya,424346
+2025-Q1,KE,Kenya,463595
+2025-Q2,KE,Kenya,504143
+2025-Q3,KE,Kenya,562773
+2025-Q4,KE,Kenya,616490
+2026-Q1,KE,Kenya,678197
+2026-Q2,KE,Kenya,753325
+2021-Q2,KI,Kiribati,134
+2021-Q3,KI,Kiribati,108
+2021-Q4,KI,Kiribati,110
+2022-Q1,KI,Kiribati,126
+2022-Q2,KI,Kiribati,132
+2022-Q3,KI,Kiribati,144
+2022-Q4,KI,Kiribati,148
+2023-Q1,KI,Kiribati,160
+2023-Q2,KI,Kiribati,179
+2023-Q3,KI,Kiribati,190
+2023-Q4,KI,Kiribati,194
+2024-Q1,KI,Kiribati,197
+2024-Q2,KI,Kiribati,195
+2024-Q3,KI,Kiribati,190
+2024-Q4,KI,Kiribati,186
+2025-Q1,KI,Kiribati,189
+2025-Q2,KI,Kiribati,252
+2025-Q3,KI,Kiribati,324
+2025-Q4,KI,Kiribati,433
+2026-Q1,KI,Kiribati,520
+2026-Q2,KI,Kiribati,620
+2020-Q1,KR,"Korea, Republic of",761690
+2020-Q2,KR,"Korea, Republic of",833824
+2020-Q3,KR,"Korea, Republic of",910910
+2020-Q4,KR,"Korea, Republic of",985950
+2021-Q1,KR,"Korea, Republic of",1075499
+2021-Q2,KR,"Korea, Republic of",1158902
+2021-Q3,KR,"Korea, Republic of",1240831
+2021-Q4,KR,"Korea, Republic of",1310102
+2022-Q1,KR,"Korea, Republic of",1394160
+2022-Q2,KR,"Korea, Republic of",1475424
+2022-Q3,KR,"Korea, Republic of",1555925
+2022-Q4,KR,"Korea, Republic of",1629354
+2023-Q1,KR,"Korea, Republic of",1725705
+2023-Q2,KR,"Korea, Republic of",1824580
+2023-Q3,KR,"Korea, Republic of",1907931
+2023-Q4,KR,"Korea, Republic of",1983247
+2024-Q1,KR,"Korea, Republic of",2088024
+2024-Q2,KR,"Korea, Republic of",2172022
+2024-Q3,KR,"Korea, Republic of",2253387
+2024-Q4,KR,"Korea, Republic of",2330502
+2025-Q1,KR,"Korea, Republic of",2434485
+2025-Q2,KR,"Korea, Republic of",2562056
+2025-Q3,KR,"Korea, Republic of",2728331
+2025-Q4,KR,"Korea, Republic of",2900539
+2026-Q1,KR,"Korea, Republic of",3145730
+2026-Q2,KR,"Korea, Republic of",3500099
+2021-Q4,XK,Kosovo,236
+2022-Q1,XK,Kosovo,3418
+2022-Q2,XK,Kosovo,4248
+2022-Q3,XK,Kosovo,5103
+2022-Q4,XK,Kosovo,7238
+2023-Q1,XK,Kosovo,12125
+2023-Q2,XK,Kosovo,15179
+2023-Q3,XK,Kosovo,15643
+2023-Q4,XK,Kosovo,20037
+2024-Q1,XK,Kosovo,22808
+2024-Q2,XK,Kosovo,25171
+2024-Q3,XK,Kosovo,27331
+2024-Q4,XK,Kosovo,30260
+2025-Q1,XK,Kosovo,33618
+2025-Q2,XK,Kosovo,35914
+2025-Q3,XK,Kosovo,39260
+2025-Q4,XK,Kosovo,44202
+2026-Q1,XK,Kosovo,48832
+2026-Q2,XK,Kosovo,53031
+2020-Q1,KW,Kuwait,21059
+2020-Q2,KW,Kuwait,24819
+2020-Q3,KW,Kuwait,28134
+2020-Q4,KW,Kuwait,30888
+2021-Q1,KW,Kuwait,33379
+2021-Q2,KW,Kuwait,35979
+2021-Q3,KW,Kuwait,38064
+2021-Q4,KW,Kuwait,40249
+2022-Q1,KW,Kuwait,43114
+2022-Q2,KW,Kuwait,45328
+2022-Q3,KW,Kuwait,48078
+2022-Q4,KW,Kuwait,50387
+2023-Q1,KW,Kuwait,53431
+2023-Q2,KW,Kuwait,56922
+2023-Q3,KW,Kuwait,60449
+2023-Q4,KW,Kuwait,63137
+2024-Q1,KW,Kuwait,66489
+2024-Q2,KW,Kuwait,69284
+2024-Q3,KW,Kuwait,72179
+2024-Q4,KW,Kuwait,75259
+2025-Q1,KW,Kuwait,80767
+2025-Q2,KW,Kuwait,84862
+2025-Q3,KW,Kuwait,92742
+2025-Q4,KW,Kuwait,102249
+2026-Q1,KW,Kuwait,112085
+2026-Q2,KW,Kuwait,125001
+2020-Q1,KG,Kyrgyzstan,14440
+2020-Q2,KG,Kyrgyzstan,16352
+2020-Q3,KG,Kyrgyzstan,18460
+2020-Q4,KG,Kyrgyzstan,21070
+2021-Q1,KG,Kyrgyzstan,23528
+2021-Q2,KG,Kyrgyzstan,25943
+2021-Q3,KG,Kyrgyzstan,28386
+2021-Q4,KG,Kyrgyzstan,31582
+2022-Q1,KG,Kyrgyzstan,35320
+2022-Q2,KG,Kyrgyzstan,39263
+2022-Q3,KG,Kyrgyzstan,42634
+2022-Q4,KG,Kyrgyzstan,49379
+2023-Q1,KG,Kyrgyzstan,53864
+2023-Q2,KG,Kyrgyzstan,58073
+2023-Q3,KG,Kyrgyzstan,61929
+2023-Q4,KG,Kyrgyzstan,66306
+2024-Q1,KG,Kyrgyzstan,70967
+2024-Q2,KG,Kyrgyzstan,74123
+2024-Q3,KG,Kyrgyzstan,77040
+2024-Q4,KG,Kyrgyzstan,81227
+2025-Q1,KG,Kyrgyzstan,86732
+2025-Q2,KG,Kyrgyzstan,90112
+2025-Q3,KG,Kyrgyzstan,97891
+2025-Q4,KG,Kyrgyzstan,109802
+2026-Q1,KG,Kyrgyzstan,121507
+2026-Q2,KG,Kyrgyzstan,132545
+2020-Q1,LA,Lao People's Democratic Republic,5787
+2020-Q2,LA,Lao People's Democratic Republic,6432
+2020-Q3,LA,Lao People's Democratic Republic,7180
+2020-Q4,LA,Lao People's Democratic Republic,7909
+2021-Q1,LA,Lao People's Democratic Republic,8529
+2021-Q2,LA,Lao People's Democratic Republic,9289
+2021-Q3,LA,Lao People's Democratic Republic,10108
+2021-Q4,LA,Lao People's Democratic Republic,11085
+2022-Q1,LA,Lao People's Democratic Republic,12090
+2022-Q2,LA,Lao People's Democratic Republic,12968
+2022-Q3,LA,Lao People's Democratic Republic,13830
+2022-Q4,LA,Lao People's Democratic Republic,14671
+2023-Q1,LA,Lao People's Democratic Republic,15529
+2023-Q2,LA,Lao People's Democratic Republic,16739
+2023-Q3,LA,Lao People's Democratic Republic,18248
+2023-Q4,LA,Lao People's Democratic Republic,19945
+2024-Q1,LA,Lao People's Democratic Republic,23509
+2024-Q2,LA,Lao People's Democratic Republic,22041
+2024-Q3,LA,Lao People's Democratic Republic,23246
+2024-Q4,LA,Lao People's Democratic Republic,24628
+2025-Q1,LA,Lao People's Democratic Republic,26680
+2025-Q2,LA,Lao People's Democratic Republic,28080
+2025-Q3,LA,Lao People's Democratic Republic,31851
+2025-Q4,LA,Lao People's Democratic Republic,36490
+2026-Q1,LA,Lao People's Democratic Republic,40818
+2026-Q2,LA,Lao People's Democratic Republic,46105
+2020-Q1,LV,Latvia,36586
+2020-Q2,LV,Latvia,39704
+2020-Q3,LV,Latvia,43039
+2020-Q4,LV,Latvia,46479
+2021-Q1,LV,Latvia,50471
+2021-Q2,LV,Latvia,53481
+2021-Q3,LV,Latvia,56675
+2021-Q4,LV,Latvia,60085
+2022-Q1,LV,Latvia,65977
+2022-Q2,LV,Latvia,70579
+2022-Q3,LV,Latvia,74992
+2022-Q4,LV,Latvia,79775
+2023-Q1,LV,Latvia,85233
+2023-Q2,LV,Latvia,90206
+2023-Q3,LV,Latvia,95951
+2023-Q4,LV,Latvia,101035
+2024-Q1,LV,Latvia,108873
+2024-Q2,LV,Latvia,113073
+2024-Q3,LV,Latvia,115893
+2024-Q4,LV,Latvia,122208
+2025-Q1,LV,Latvia,131351
+2025-Q2,LV,Latvia,139683
+2025-Q3,LV,Latvia,148898
+2025-Q4,LV,Latvia,164021
+2026-Q1,LV,Latvia,190889
+2026-Q2,LV,Latvia,216634
+2020-Q1,LB,Lebanon,30963
+2020-Q2,LB,Lebanon,35233
+2020-Q3,LB,Lebanon,38797
+2020-Q4,LB,Lebanon,42727
+2021-Q1,LB,Lebanon,47635
+2021-Q2,LB,Lebanon,51539
+2021-Q3,LB,Lebanon,54887
+2021-Q4,LB,Lebanon,58179
+2022-Q1,LB,Lebanon,62982
+2022-Q2,LB,Lebanon,66722
+2022-Q3,LB,Lebanon,70836
+2022-Q4,LB,Lebanon,74394
+2023-Q1,LB,Lebanon,79421
+2023-Q2,LB,Lebanon,85077
+2023-Q3,LB,Lebanon,90981
+2023-Q4,LB,Lebanon,95832
+2024-Q1,LB,Lebanon,101383
+2024-Q2,LB,Lebanon,106250
+2024-Q3,LB,Lebanon,111040
+2024-Q4,LB,Lebanon,114833
+2025-Q1,LB,Lebanon,122971
+2025-Q2,LB,Lebanon,129701
+2025-Q3,LB,Lebanon,140796
+2025-Q4,LB,Lebanon,152902
+2026-Q1,LB,Lebanon,165282
+2026-Q2,LB,Lebanon,179345
+2020-Q1,LS,Lesotho,1264
+2020-Q2,LS,Lesotho,1406
+2020-Q3,LS,Lesotho,1573
+2020-Q4,LS,Lesotho,1710
+2021-Q1,LS,Lesotho,1840
+2021-Q2,LS,Lesotho,2038
+2021-Q3,LS,Lesotho,2247
+2021-Q4,LS,Lesotho,2439
+2022-Q1,LS,Lesotho,2628
+2022-Q2,LS,Lesotho,2983
+2022-Q3,LS,Lesotho,3182
+2022-Q4,LS,Lesotho,3462
+2023-Q1,LS,Lesotho,3708
+2023-Q2,LS,Lesotho,3950
+2023-Q3,LS,Lesotho,4226
+2023-Q4,LS,Lesotho,4538
+2024-Q1,LS,Lesotho,4814
+2024-Q2,LS,Lesotho,5131
+2024-Q3,LS,Lesotho,5514
+2024-Q4,LS,Lesotho,6075
+2025-Q1,LS,Lesotho,6715
+2025-Q2,LS,Lesotho,7268
+2025-Q3,LS,Lesotho,8398
+2025-Q4,LS,Lesotho,9340
+2026-Q1,LS,Lesotho,10459
+2026-Q2,LS,Lesotho,11480
+2020-Q1,LR,Liberia,1328
+2020-Q2,LR,Liberia,1496
+2020-Q3,LR,Liberia,1719
+2020-Q4,LR,Liberia,1966
+2021-Q1,LR,Liberia,2122
+2021-Q2,LR,Liberia,2476
+2021-Q3,LR,Liberia,2674
+2021-Q4,LR,Liberia,3019
+2022-Q1,LR,Liberia,3274
+2022-Q2,LR,Liberia,3600
+2022-Q3,LR,Liberia,3917
+2022-Q4,LR,Liberia,4489
+2023-Q1,LR,Liberia,4797
+2023-Q2,LR,Liberia,5165
+2023-Q3,LR,Liberia,5471
+2023-Q4,LR,Liberia,5663
+2024-Q1,LR,Liberia,5945
+2024-Q2,LR,Liberia,6257
+2024-Q3,LR,Liberia,6534
+2024-Q4,LR,Liberia,6963
+2025-Q1,LR,Liberia,7540
+2025-Q2,LR,Liberia,8229
+2025-Q3,LR,Liberia,9583
+2025-Q4,LR,Liberia,10813
+2026-Q1,LR,Liberia,11954
+2026-Q2,LR,Liberia,13446
+2020-Q1,LY,Libya,9125
+2020-Q2,LY,Libya,10314
+2020-Q3,LY,Libya,11219
+2020-Q4,LY,Libya,12457
+2021-Q1,LY,Libya,13714
+2021-Q2,LY,Libya,14906
+2021-Q3,LY,Libya,16125
+2021-Q4,LY,Libya,17489
+2022-Q1,LY,Libya,19088
+2022-Q2,LY,Libya,20496
+2022-Q3,LY,Libya,22176
+2022-Q4,LY,Libya,24029
+2023-Q1,LY,Libya,25817
+2023-Q2,LY,Libya,28208
+2023-Q3,LY,Libya,30522
+2023-Q4,LY,Libya,31688
+2024-Q1,LY,Libya,33502
+2024-Q2,LY,Libya,35642
+2024-Q3,LY,Libya,38022
+2024-Q4,LY,Libya,41196
+2025-Q1,LY,Libya,44636
+2025-Q2,LY,Libya,49072
+2025-Q3,LY,Libya,56877
+2025-Q4,LY,Libya,66426
+2026-Q1,LY,Libya,73665
+2026-Q2,LY,Libya,83763
+2020-Q1,LI,Liechtenstein,736
+2020-Q2,LI,Liechtenstein,771
+2020-Q3,LI,Liechtenstein,844
+2020-Q4,LI,Liechtenstein,878
+2021-Q1,LI,Liechtenstein,952
+2021-Q2,LI,Liechtenstein,1014
+2021-Q3,LI,Liechtenstein,1050
+2021-Q4,LI,Liechtenstein,1088
+2022-Q1,LI,Liechtenstein,1184
+2022-Q2,LI,Liechtenstein,1276
+2022-Q3,LI,Liechtenstein,1330
+2022-Q4,LI,Liechtenstein,1400
+2023-Q1,LI,Liechtenstein,1470
+2023-Q2,LI,Liechtenstein,1575
+2023-Q3,LI,Liechtenstein,1634
+2023-Q4,LI,Liechtenstein,1700
+2024-Q1,LI,Liechtenstein,1838
+2024-Q2,LI,Liechtenstein,1842
+2024-Q3,LI,Liechtenstein,1901
+2024-Q4,LI,Liechtenstein,2114
+2025-Q1,LI,Liechtenstein,2124
+2025-Q2,LI,Liechtenstein,2318
+2025-Q3,LI,Liechtenstein,2439
+2025-Q4,LI,Liechtenstein,2688
+2026-Q1,LI,Liechtenstein,3056
+2026-Q2,LI,Liechtenstein,3285
+2020-Q1,LT,Lithuania,56617
+2020-Q2,LT,Lithuania,60955
+2020-Q3,LT,Lithuania,65189
+2020-Q4,LT,Lithuania,69846
+2021-Q1,LT,Lithuania,74882
+2021-Q2,LT,Lithuania,78982
+2021-Q3,LT,Lithuania,83147
+2021-Q4,LT,Lithuania,87536
+2022-Q1,LT,Lithuania,94663
+2022-Q2,LT,Lithuania,100893
+2022-Q3,LT,Lithuania,106594
+2022-Q4,LT,Lithuania,112323
+2023-Q1,LT,Lithuania,118765
+2023-Q2,LT,Lithuania,125343
+2023-Q3,LT,Lithuania,131440
+2023-Q4,LT,Lithuania,137505
+2024-Q1,LT,Lithuania,150464
+2024-Q2,LT,Lithuania,155264
+2024-Q3,LT,Lithuania,158130
+2024-Q4,LT,Lithuania,166184
+2025-Q1,LT,Lithuania,175248
+2025-Q2,LT,Lithuania,184558
+2025-Q3,LT,Lithuania,194617
+2025-Q4,LT,Lithuania,208505
+2026-Q1,LT,Lithuania,227028
+2026-Q2,LT,Lithuania,251052
+2020-Q1,LU,Luxembourg,15981
+2020-Q2,LU,Luxembourg,16530
+2020-Q3,LU,Luxembourg,17500
+2020-Q4,LU,Luxembourg,18497
+2021-Q1,LU,Luxembourg,19677
+2021-Q2,LU,Luxembourg,20775
+2021-Q3,LU,Luxembourg,22195
+2021-Q4,LU,Luxembourg,23649
+2022-Q1,LU,Luxembourg,25107
+2022-Q2,LU,Luxembourg,26972
+2022-Q3,LU,Luxembourg,28675
+2022-Q4,LU,Luxembourg,30071
+2023-Q1,LU,Luxembourg,32377
+2023-Q2,LU,Luxembourg,35012
+2023-Q3,LU,Luxembourg,37132
+2023-Q4,LU,Luxembourg,39150
+2024-Q1,LU,Luxembourg,41482
+2024-Q2,LU,Luxembourg,42621
+2024-Q3,LU,Luxembourg,44152
+2024-Q4,LU,Luxembourg,46797
+2025-Q1,LU,Luxembourg,49165
+2025-Q2,LU,Luxembourg,51646
+2025-Q3,LU,Luxembourg,54073
+2025-Q4,LU,Luxembourg,57359
+2026-Q1,LU,Luxembourg,61847
+2026-Q2,LU,Luxembourg,68076
+2020-Q1,MO,Macao,8400
+2020-Q2,MO,Macao,8842
+2020-Q3,MO,Macao,9730
+2020-Q4,MO,Macao,10716
+2021-Q1,MO,Macao,11353
+2021-Q2,MO,Macao,11957
+2021-Q3,MO,Macao,12461
+2021-Q4,MO,Macao,13383
+2022-Q1,MO,Macao,14310
+2022-Q2,MO,Macao,15107
+2022-Q3,MO,Macao,15762
+2022-Q4,MO,Macao,16912
+2023-Q1,MO,Macao,18327
+2023-Q2,MO,Macao,19432
+2023-Q3,MO,Macao,20650
+2023-Q4,MO,Macao,22199
+2024-Q1,MO,Macao,23633
+2024-Q2,MO,Macao,24619
+2024-Q3,MO,Macao,25484
+2024-Q4,MO,Macao,27494
+2025-Q1,MO,Macao,30806
+2025-Q2,MO,Macao,33053
+2025-Q3,MO,Macao,34732
+2025-Q4,MO,Macao,37660
+2026-Q1,MO,Macao,40701
+2026-Q2,MO,Macao,44206
+2020-Q1,MG,Madagascar,10105
+2020-Q2,MG,Madagascar,10980
+2020-Q3,MG,Madagascar,12067
+2020-Q4,MG,Madagascar,13197
+2021-Q1,MG,Madagascar,14426
+2021-Q2,MG,Madagascar,15713
+2021-Q3,MG,Madagascar,17147
+2021-Q4,MG,Madagascar,18346
+2022-Q1,MG,Madagascar,20292
+2022-Q2,MG,Madagascar,22037
+2022-Q3,MG,Madagascar,23776
+2022-Q4,MG,Madagascar,25500
+2023-Q1,MG,Madagascar,27740
+2023-Q2,MG,Madagascar,30105
+2023-Q3,MG,Madagascar,32474
+2023-Q4,MG,Madagascar,34796
+2024-Q1,MG,Madagascar,37915
+2024-Q2,MG,Madagascar,40871
+2024-Q3,MG,Madagascar,43703
+2024-Q4,MG,Madagascar,47114
+2025-Q1,MG,Madagascar,51949
+2025-Q2,MG,Madagascar,57315
+2025-Q3,MG,Madagascar,64798
+2025-Q4,MG,Madagascar,72187
+2026-Q1,MG,Madagascar,81275
+2026-Q2,MG,Madagascar,91897
+2020-Q1,MW,Malawi,3510
+2020-Q2,MW,Malawi,3902
+2020-Q3,MW,Malawi,4281
+2020-Q4,MW,Malawi,4660
+2021-Q1,MW,Malawi,4976
+2021-Q2,MW,Malawi,5428
+2021-Q3,MW,Malawi,5972
+2021-Q4,MW,Malawi,6658
+2022-Q1,MW,Malawi,7286
+2022-Q2,MW,Malawi,8083
+2022-Q3,MW,Malawi,9038
+2022-Q4,MW,Malawi,9754
+2023-Q1,MW,Malawi,10958
+2023-Q2,MW,Malawi,12064
+2023-Q3,MW,Malawi,13058
+2023-Q4,MW,Malawi,13922
+2024-Q1,MW,Malawi,15698
+2024-Q2,MW,Malawi,17100
+2024-Q3,MW,Malawi,18621
+2024-Q4,MW,Malawi,19954
+2025-Q1,MW,Malawi,21961
+2025-Q2,MW,Malawi,23826
+2025-Q3,MW,Malawi,27549
+2025-Q4,MW,Malawi,31019
+2026-Q1,MW,Malawi,35746
+2026-Q2,MW,Malawi,40720
+2020-Q1,MY,Malaysia,230371
+2020-Q2,MY,Malaysia,257191
+2020-Q3,MY,Malaysia,280133
+2020-Q4,MY,Malaysia,306282
+2021-Q1,MY,Malaysia,330302
+2021-Q2,MY,Malaysia,358033
+2021-Q3,MY,Malaysia,389910
+2021-Q4,MY,Malaysia,421744
+2022-Q1,MY,Malaysia,452665
+2022-Q2,MY,Malaysia,481625
+2022-Q3,MY,Malaysia,505696
+2022-Q4,MY,Malaysia,531869
+2023-Q1,MY,Malaysia,562878
+2023-Q2,MY,Malaysia,603511
+2023-Q3,MY,Malaysia,636916
+2023-Q4,MY,Malaysia,679803
+2024-Q1,MY,Malaysia,727457
+2024-Q2,MY,Malaysia,746628
+2024-Q3,MY,Malaysia,775713
+2024-Q4,MY,Malaysia,815620
+2025-Q1,MY,Malaysia,861302
+2025-Q2,MY,Malaysia,913274
+2025-Q3,MY,Malaysia,977950
+2025-Q4,MY,Malaysia,1058378
+2026-Q1,MY,Malaysia,1139033
+2026-Q2,MY,Malaysia,1257073
+2020-Q1,MV,Maldives,3770
+2020-Q2,MV,Maldives,4333
+2020-Q3,MV,Maldives,4861
+2020-Q4,MV,Maldives,5406
+2021-Q1,MV,Maldives,5950
+2021-Q2,MV,Maldives,6548
+2021-Q3,MV,Maldives,7110
+2021-Q4,MV,Maldives,7701
+2022-Q1,MV,Maldives,8324
+2022-Q2,MV,Maldives,8798
+2022-Q3,MV,Maldives,9363
+2022-Q4,MV,Maldives,9933
+2023-Q1,MV,Maldives,10664
+2023-Q2,MV,Maldives,11501
+2023-Q3,MV,Maldives,12131
+2023-Q4,MV,Maldives,12777
+2024-Q1,MV,Maldives,13461
+2024-Q2,MV,Maldives,14062
+2024-Q3,MV,Maldives,14763
+2024-Q4,MV,Maldives,15540
+2025-Q1,MV,Maldives,16643
+2025-Q2,MV,Maldives,17988
+2025-Q3,MV,Maldives,19367
+2025-Q4,MV,Maldives,21032
+2026-Q1,MV,Maldives,22798
+2026-Q2,MV,Maldives,25212
+2020-Q1,ML,Mali,2024
+2020-Q2,ML,Mali,2296
+2020-Q3,ML,Mali,2630
+2020-Q4,ML,Mali,2930
+2021-Q1,ML,Mali,3232
+2021-Q2,ML,Mali,3589
+2021-Q3,ML,Mali,4050
+2021-Q4,ML,Mali,4432
+2022-Q1,ML,Mali,4963
+2022-Q2,ML,Mali,5489
+2022-Q3,ML,Mali,6082
+2022-Q4,ML,Mali,6747
+2023-Q1,ML,Mali,7485
+2023-Q2,ML,Mali,8109
+2023-Q3,ML,Mali,8740
+2023-Q4,ML,Mali,9363
+2024-Q1,ML,Mali,10049
+2024-Q2,ML,Mali,10543
+2024-Q3,ML,Mali,11268
+2024-Q4,ML,Mali,12066
+2025-Q1,ML,Mali,14424
+2025-Q2,ML,Mali,14507
+2025-Q3,ML,Mali,22761
+2025-Q4,ML,Mali,19094
+2026-Q1,ML,Mali,21292
+2026-Q2,ML,Mali,24057
+2020-Q1,MT,Malta,12791
+2020-Q2,MT,Malta,13594
+2020-Q3,MT,Malta,14242
+2020-Q4,MT,Malta,15210
+2021-Q1,MT,Malta,16034
+2021-Q2,MT,Malta,16874
+2021-Q3,MT,Malta,17532
+2021-Q4,MT,Malta,18402
+2022-Q1,MT,Malta,19682
+2022-Q2,MT,Malta,20993
+2022-Q3,MT,Malta,21820
+2022-Q4,MT,Malta,22996
+2023-Q1,MT,Malta,24084
+2023-Q2,MT,Malta,25615
+2023-Q3,MT,Malta,26551
+2023-Q4,MT,Malta,27912
+2024-Q1,MT,Malta,29282
+2024-Q2,MT,Malta,30118
+2024-Q3,MT,Malta,31172
+2024-Q4,MT,Malta,32707
+2025-Q1,MT,Malta,34703
+2025-Q2,MT,Malta,36364
+2025-Q3,MT,Malta,38256
+2025-Q4,MT,Malta,40546
+2026-Q1,MT,Malta,43600
+2026-Q2,MT,Malta,47677
+2020-Q2,MH,Marshall Islands,111
+2020-Q3,MH,Marshall Islands,115
+2020-Q4,MH,Marshall Islands,121
+2021-Q1,MH,Marshall Islands,124
+2021-Q2,MH,Marshall Islands,131
+2021-Q3,MH,Marshall Islands,134
+2021-Q4,MH,Marshall Islands,135
+2022-Q1,MH,Marshall Islands,149
+2022-Q2,MH,Marshall Islands,154
+2022-Q3,MH,Marshall Islands,159
+2022-Q4,MH,Marshall Islands,162
+2023-Q1,MH,Marshall Islands,172
+2023-Q2,MH,Marshall Islands,179
+2023-Q3,MH,Marshall Islands,186
+2023-Q4,MH,Marshall Islands,187
+2024-Q1,MH,Marshall Islands,201
+2024-Q2,MH,Marshall Islands,211
+2024-Q3,MH,Marshall Islands,212
+2024-Q4,MH,Marshall Islands,236
+2025-Q1,MH,Marshall Islands,244
+2025-Q2,MH,Marshall Islands,252
+2025-Q3,MH,Marshall Islands,289
+2025-Q4,MH,Marshall Islands,310
+2026-Q1,MH,Marshall Islands,340
+2026-Q2,MH,Marshall Islands,380
+2020-Q1,MQ,Martinique,1546
+2020-Q2,MQ,Martinique,1742
+2020-Q3,MQ,Martinique,1884
+2020-Q4,MQ,Martinique,2025
+2021-Q1,MQ,Martinique,2215
+2021-Q2,MQ,Martinique,2352
+2021-Q3,MQ,Martinique,2498
+2021-Q4,MQ,Martinique,2621
+2022-Q1,MQ,Martinique,2841
+2022-Q2,MQ,Martinique,2993
+2022-Q3,MQ,Martinique,3167
+2022-Q4,MQ,Martinique,3286
+2023-Q1,MQ,Martinique,3498
+2023-Q2,MQ,Martinique,3720
+2023-Q3,MQ,Martinique,3906
+2023-Q4,MQ,Martinique,4086
+2024-Q1,MQ,Martinique,4360
+2024-Q2,MQ,Martinique,4618
+2024-Q3,MQ,Martinique,4807
+2024-Q4,MQ,Martinique,5021
+2025-Q1,MQ,Martinique,5469
+2025-Q2,MQ,Martinique,5967
+2025-Q3,MQ,Martinique,6373
+2025-Q4,MQ,Martinique,6943
+2026-Q1,MQ,Martinique,7814
+2026-Q2,MQ,Martinique,9004
+2020-Q1,MR,Mauritania,1519
+2020-Q2,MR,Mauritania,1808
+2020-Q3,MR,Mauritania,2004
+2020-Q4,MR,Mauritania,2166
+2021-Q1,MR,Mauritania,2407
+2021-Q2,MR,Mauritania,2661
+2021-Q3,MR,Mauritania,2910
+2021-Q4,MR,Mauritania,3116
+2022-Q1,MR,Mauritania,3515
+2022-Q2,MR,Mauritania,3826
+2022-Q3,MR,Mauritania,4158
+2022-Q4,MR,Mauritania,4452
+2023-Q1,MR,Mauritania,4880
+2023-Q2,MR,Mauritania,5399
+2023-Q3,MR,Mauritania,5907
+2023-Q4,MR,Mauritania,6348
+2024-Q1,MR,Mauritania,6994
+2024-Q2,MR,Mauritania,7560
+2024-Q3,MR,Mauritania,8013
+2024-Q4,MR,Mauritania,8694
+2025-Q1,MR,Mauritania,9801
+2025-Q2,MR,Mauritania,10906
+2025-Q3,MR,Mauritania,12463
+2025-Q4,MR,Mauritania,14250
+2026-Q1,MR,Mauritania,16255
+2026-Q2,MR,Mauritania,18594
+2020-Q1,MU,Mauritius,10812
+2020-Q2,MU,Mauritius,11946
+2020-Q3,MU,Mauritius,12663
+2020-Q4,MU,Mauritius,13753
+2021-Q1,MU,Mauritius,14686
+2021-Q2,MU,Mauritius,15767
+2021-Q3,MU,Mauritius,16411
+2021-Q4,MU,Mauritius,17571
+2022-Q1,MU,Mauritius,20938
+2022-Q2,MU,Mauritius,22962
+2022-Q3,MU,Mauritius,22815
+2022-Q4,MU,Mauritius,23280
+2023-Q1,MU,Mauritius,24546
+2023-Q2,MU,Mauritius,26021
+2023-Q3,MU,Mauritius,27044
+2023-Q4,MU,Mauritius,28228
+2024-Q1,MU,Mauritius,29765
+2024-Q2,MU,Mauritius,30952
+2024-Q3,MU,Mauritius,32198
+2024-Q4,MU,Mauritius,33624
+2025-Q1,MU,Mauritius,37290
+2025-Q2,MU,Mauritius,39183
+2025-Q3,MU,Mauritius,41768
+2025-Q4,MU,Mauritius,45903
+2026-Q1,MU,Mauritius,50296
+2026-Q2,MU,Mauritius,53083
+2020-Q1,YT,Mayotte,347
+2020-Q2,YT,Mayotte,382
+2020-Q3,YT,Mayotte,410
+2020-Q4,YT,Mayotte,432
+2021-Q1,YT,Mayotte,449
+2021-Q2,YT,Mayotte,470
+2021-Q3,YT,Mayotte,494
+2021-Q4,YT,Mayotte,525
+2022-Q1,YT,Mayotte,575
+2022-Q2,YT,Mayotte,625
+2022-Q3,YT,Mayotte,667
+2022-Q4,YT,Mayotte,704
+2023-Q1,YT,Mayotte,742
+2023-Q2,YT,Mayotte,803
+2023-Q3,YT,Mayotte,874
+2023-Q4,YT,Mayotte,914
+2024-Q1,YT,Mayotte,984
+2024-Q2,YT,Mayotte,1019
+2024-Q3,YT,Mayotte,1086
+2024-Q4,YT,Mayotte,1114
+2025-Q1,YT,Mayotte,1203
+2025-Q2,YT,Mayotte,1287
+2025-Q3,YT,Mayotte,1433
+2025-Q4,YT,Mayotte,1588
+2026-Q1,YT,Mayotte,1746
+2026-Q2,YT,Mayotte,1946
+2020-Q1,MX,Mexico,537945
+2020-Q2,MX,Mexico,595987
+2020-Q3,MX,Mexico,666919
+2020-Q4,MX,Mexico,735164
+2021-Q1,MX,Mexico,827563
+2021-Q2,MX,Mexico,896220
+2021-Q3,MX,Mexico,980147
+2021-Q4,MX,Mexico,1047463
+2022-Q1,MX,Mexico,1129550
+2022-Q2,MX,Mexico,1200917
+2022-Q3,MX,Mexico,1274130
+2022-Q4,MX,Mexico,1339349
+2023-Q1,MX,Mexico,1418639
+2023-Q2,MX,Mexico,1504115
+2023-Q3,MX,Mexico,1588610
+2023-Q4,MX,Mexico,1672397
+2024-Q1,MX,Mexico,1785060
+2024-Q2,MX,Mexico,1852119
+2024-Q3,MX,Mexico,1931434
+2024-Q4,MX,Mexico,2009830
+2025-Q1,MX,Mexico,2121070
+2025-Q2,MX,Mexico,2237748
+2025-Q3,MX,Mexico,2426573
+2025-Q4,MX,Mexico,2637576
+2026-Q1,MX,Mexico,2865151
+2026-Q2,MX,Mexico,3122763
+2020-Q1,FM,"Micronesia, Federated States of",121
+2020-Q2,FM,"Micronesia, Federated States of",129
+2020-Q3,FM,"Micronesia, Federated States of",135
+2020-Q4,FM,"Micronesia, Federated States of",138
+2021-Q1,FM,"Micronesia, Federated States of",154
+2021-Q2,FM,"Micronesia, Federated States of",159
+2021-Q3,FM,"Micronesia, Federated States of",170
+2021-Q4,FM,"Micronesia, Federated States of",177
+2022-Q1,FM,"Micronesia, Federated States of",181
+2022-Q2,FM,"Micronesia, Federated States of",182
+2022-Q3,FM,"Micronesia, Federated States of",191
+2022-Q4,FM,"Micronesia, Federated States of",203
+2023-Q1,FM,"Micronesia, Federated States of",215
+2023-Q2,FM,"Micronesia, Federated States of",231
+2023-Q3,FM,"Micronesia, Federated States of",238
+2023-Q4,FM,"Micronesia, Federated States of",248
+2024-Q1,FM,"Micronesia, Federated States of",282
+2024-Q2,FM,"Micronesia, Federated States of",297
+2024-Q3,FM,"Micronesia, Federated States of",335
+2024-Q4,FM,"Micronesia, Federated States of",348
+2025-Q1,FM,"Micronesia, Federated States of",382
+2025-Q2,FM,"Micronesia, Federated States of",478
+2025-Q3,FM,"Micronesia, Federated States of",477
+2025-Q4,FM,"Micronesia, Federated States of",523
+2026-Q1,FM,"Micronesia, Federated States of",570
+2026-Q2,FM,"Micronesia, Federated States of",608
+2020-Q1,MD,"Moldova, Republic of",27810
+2020-Q2,MD,"Moldova, Republic of",30541
+2020-Q3,MD,"Moldova, Republic of",33494
+2020-Q4,MD,"Moldova, Republic of",36114
+2021-Q1,MD,"Moldova, Republic of",38908
+2021-Q2,MD,"Moldova, Republic of",41360
+2021-Q3,MD,"Moldova, Republic of",44012
+2021-Q4,MD,"Moldova, Republic of",46410
+2022-Q1,MD,"Moldova, Republic of",50309
+2022-Q2,MD,"Moldova, Republic of",53706
+2022-Q3,MD,"Moldova, Republic of",57060
+2022-Q4,MD,"Moldova, Republic of",59824
+2023-Q1,MD,"Moldova, Republic of",63551
+2023-Q2,MD,"Moldova, Republic of",68424
+2023-Q3,MD,"Moldova, Republic of",72401
+2023-Q4,MD,"Moldova, Republic of",76570
+2024-Q1,MD,"Moldova, Republic of",81565
+2024-Q2,MD,"Moldova, Republic of",86583
+2024-Q3,MD,"Moldova, Republic of",90299
+2024-Q4,MD,"Moldova, Republic of",92841
+2025-Q1,MD,"Moldova, Republic of",98549
+2025-Q2,MD,"Moldova, Republic of",103307
+2025-Q3,MD,"Moldova, Republic of",111206
+2025-Q4,MD,"Moldova, Republic of",122400
+2026-Q1,MD,"Moldova, Republic of",140751
+2026-Q2,MD,"Moldova, Republic of",155344
+2020-Q1,MC,Monaco,767
+2020-Q2,MC,Monaco,757
+2020-Q3,MC,Monaco,820
+2020-Q4,MC,Monaco,884
+2021-Q1,MC,Monaco,934
+2021-Q2,MC,Monaco,958
+2021-Q3,MC,Monaco,1020
+2021-Q4,MC,Monaco,1065
+2022-Q1,MC,Monaco,1111
+2022-Q2,MC,Monaco,1222
+2022-Q3,MC,Monaco,1275
+2022-Q4,MC,Monaco,1363
+2023-Q1,MC,Monaco,1497
+2023-Q2,MC,Monaco,1661
+2023-Q3,MC,Monaco,1697
+2023-Q4,MC,Monaco,1803
+2024-Q1,MC,Monaco,2006
+2024-Q2,MC,Monaco,2041
+2024-Q3,MC,Monaco,2069
+2024-Q4,MC,Monaco,2350
+2025-Q1,MC,Monaco,2390
+2025-Q2,MC,Monaco,2574
+2025-Q3,MC,Monaco,2802
+2025-Q4,MC,Monaco,2941
+2026-Q1,MC,Monaco,3256
+2026-Q2,MC,Monaco,3659
+2020-Q1,MN,Mongolia,14085
+2020-Q2,MN,Mongolia,15661
+2020-Q3,MN,Mongolia,16783
+2020-Q4,MN,Mongolia,18774
+2021-Q1,MN,Mongolia,20975
+2021-Q2,MN,Mongolia,22932
+2021-Q3,MN,Mongolia,24417
+2021-Q4,MN,Mongolia,26261
+2022-Q1,MN,Mongolia,28674
+2022-Q2,MN,Mongolia,30465
+2022-Q3,MN,Mongolia,32416
+2022-Q4,MN,Mongolia,34816
+2023-Q1,MN,Mongolia,37356
+2023-Q2,MN,Mongolia,39974
+2023-Q3,MN,Mongolia,44701
+2023-Q4,MN,Mongolia,47717
+2024-Q1,MN,Mongolia,51603
+2024-Q2,MN,Mongolia,54134
+2024-Q3,MN,Mongolia,55960
+2024-Q4,MN,Mongolia,58876
+2025-Q1,MN,Mongolia,63542
+2025-Q2,MN,Mongolia,66663
+2025-Q3,MN,Mongolia,72201
+2025-Q4,MN,Mongolia,80716
+2026-Q1,MN,Mongolia,89495
+2026-Q2,MN,Mongolia,100051
+2020-Q1,ME,Montenegro,4978
+2020-Q2,ME,Montenegro,5768
+2020-Q3,ME,Montenegro,6277
+2020-Q4,ME,Montenegro,6656
+2021-Q1,ME,Montenegro,7087
+2021-Q2,ME,Montenegro,7499
+2021-Q3,ME,Montenegro,8214
+2021-Q4,ME,Montenegro,8519
+2022-Q1,ME,Montenegro,9084
+2022-Q2,ME,Montenegro,10779
+2022-Q3,ME,Montenegro,12157
+2022-Q4,ME,Montenegro,13750
+2023-Q1,ME,Montenegro,15603
+2023-Q2,ME,Montenegro,17482
+2023-Q3,ME,Montenegro,18660
+2023-Q4,ME,Montenegro,19519
+2024-Q1,ME,Montenegro,20366
+2024-Q2,ME,Montenegro,21077
+2024-Q3,ME,Montenegro,21942
+2024-Q4,ME,Montenegro,22597
+2025-Q1,ME,Montenegro,23628
+2025-Q2,ME,Montenegro,24598
+2025-Q3,ME,Montenegro,25929
+2025-Q4,ME,Montenegro,27514
+2026-Q1,ME,Montenegro,29425
+2026-Q2,ME,Montenegro,31368
+2025-Q2,MS,Montserrat,228
+2025-Q3,MS,Montserrat,117
+2025-Q4,MS,Montserrat,120
+2026-Q1,MS,Montserrat,124
+2026-Q2,MS,Montserrat,128
+2020-Q1,MA,Morocco,142405
+2020-Q2,MA,Morocco,161134
+2020-Q3,MA,Morocco,174167
+2020-Q4,MA,Morocco,192213
+2021-Q1,MA,Morocco,211693
+2021-Q2,MA,Morocco,230292
+2021-Q3,MA,Morocco,247624
+2021-Q4,MA,Morocco,266861
+2022-Q1,MA,Morocco,289130
+2022-Q2,MA,Morocco,309248
+2022-Q3,MA,Morocco,329732
+2022-Q4,MA,Morocco,352152
+2023-Q1,MA,Morocco,387675
+2023-Q2,MA,Morocco,421084
+2023-Q3,MA,Morocco,448194
+2023-Q4,MA,Morocco,478096
+2024-Q1,MA,Morocco,514125
+2024-Q2,MA,Morocco,539045
+2024-Q3,MA,Morocco,560210
+2024-Q4,MA,Morocco,593273
+2025-Q1,MA,Morocco,632885
+2025-Q2,MA,Morocco,673894
+2025-Q3,MA,Morocco,730638
+2025-Q4,MA,Morocco,822452
+2026-Q1,MA,Morocco,906406
+2026-Q2,MA,Morocco,996646
+2020-Q1,MZ,Mozambique,5748
+2020-Q2,MZ,Mozambique,6616
+2020-Q3,MZ,Mozambique,7439
+2020-Q4,MZ,Mozambique,8057
+2021-Q1,MZ,Mozambique,8672
+2021-Q2,MZ,Mozambique,9439
+2021-Q3,MZ,Mozambique,10248
+2021-Q4,MZ,Mozambique,10886
+2022-Q1,MZ,Mozambique,11594
+2022-Q2,MZ,Mozambique,12397
+2022-Q3,MZ,Mozambique,13304
+2022-Q4,MZ,Mozambique,14099
+2023-Q1,MZ,Mozambique,15224
+2023-Q2,MZ,Mozambique,16488
+2023-Q3,MZ,Mozambique,18020
+2023-Q4,MZ,Mozambique,19302
+2024-Q1,MZ,Mozambique,20691
+2024-Q2,MZ,Mozambique,22126
+2024-Q3,MZ,Mozambique,23664
+2024-Q4,MZ,Mozambique,25173
+2025-Q1,MZ,Mozambique,27571
+2025-Q2,MZ,Mozambique,31294
+2025-Q3,MZ,Mozambique,37308
+2025-Q4,MZ,Mozambique,42814
+2026-Q1,MZ,Mozambique,48751
+2026-Q2,MZ,Mozambique,54939
+2020-Q1,MM,Myanmar,46306
+2020-Q2,MM,Myanmar,53678
+2020-Q3,MM,Myanmar,62501
+2020-Q4,MM,Myanmar,70722
+2021-Q1,MM,Myanmar,74063
+2021-Q2,MM,Myanmar,75240
+2021-Q3,MM,Myanmar,78678
+2021-Q4,MM,Myanmar,82771
+2022-Q1,MM,Myanmar,87675
+2022-Q2,MM,Myanmar,92419
+2022-Q3,MM,Myanmar,97806
+2022-Q4,MM,Myanmar,103504
+2023-Q1,MM,Myanmar,110984
+2023-Q2,MM,Myanmar,117984
+2023-Q3,MM,Myanmar,126024
+2023-Q4,MM,Myanmar,132700
+2024-Q1,MM,Myanmar,141212
+2024-Q2,MM,Myanmar,144771
+2024-Q3,MM,Myanmar,146205
+2024-Q4,MM,Myanmar,147800
+2025-Q1,MM,Myanmar,150194
+2025-Q2,MM,Myanmar,153832
+2025-Q3,MM,Myanmar,168803
+2025-Q4,MM,Myanmar,182911
+2026-Q1,MM,Myanmar,199199
+2026-Q2,MM,Myanmar,217415
+2020-Q1,NA,Namibia,1870
+2020-Q2,NA,Namibia,2549
+2020-Q3,NA,Namibia,3126
+2020-Q4,NA,Namibia,3687
+2021-Q1,NA,Namibia,4078
+2021-Q2,NA,Namibia,4886
+2021-Q3,NA,Namibia,5388
+2021-Q4,NA,Namibia,5797
+2022-Q1,NA,Namibia,6269
+2022-Q2,NA,Namibia,6826
+2022-Q3,NA,Namibia,7483
+2022-Q4,NA,Namibia,8057
+2023-Q1,NA,Namibia,8625
+2023-Q2,NA,Namibia,9315
+2023-Q3,NA,Namibia,10175
+2023-Q4,NA,Namibia,10664
+2024-Q1,NA,Namibia,11434
+2024-Q2,NA,Namibia,12138
+2024-Q3,NA,Namibia,13064
+2024-Q4,NA,Namibia,14035
+2025-Q1,NA,Namibia,15240
+2025-Q2,NA,Namibia,16530
+2025-Q3,NA,Namibia,18302
+2025-Q4,NA,Namibia,19761
+2026-Q1,NA,Namibia,22072
+2026-Q2,NA,Namibia,24798
+2026-Q1,NR,Nauru,110
+2026-Q2,NR,Nauru,121
+2020-Q1,NP,Nepal,69284
+2020-Q2,NP,Nepal,78400
+2020-Q3,NP,Nepal,88216
+2020-Q4,NP,Nepal,95260
+2021-Q1,NP,Nepal,102252
+2021-Q2,NP,Nepal,114335
+2021-Q3,NP,Nepal,124669
+2021-Q4,NP,Nepal,132549
+2022-Q1,NP,Nepal,145742
+2022-Q2,NP,Nepal,158461
+2022-Q3,NP,Nepal,170909
+2022-Q4,NP,Nepal,185998
+2023-Q1,NP,Nepal,201873
+2023-Q2,NP,Nepal,218220
+2023-Q3,NP,Nepal,236298
+2023-Q4,NP,Nepal,251049
+2024-Q1,NP,Nepal,270316
+2024-Q2,NP,Nepal,287484
+2024-Q3,NP,Nepal,304290
+2024-Q4,NP,Nepal,321316
+2025-Q1,NP,Nepal,345782
+2025-Q2,NP,Nepal,367938
+2025-Q3,NP,Nepal,404480
+2025-Q4,NP,Nepal,443160
+2026-Q1,NP,Nepal,486967
+2026-Q2,NP,Nepal,535201
+2020-Q1,NL,Netherlands,565841
+2020-Q2,NL,Netherlands,601586
+2020-Q3,NL,Netherlands,635475
+2020-Q4,NL,Netherlands,674883
+2021-Q1,NL,Netherlands,713316
+2021-Q2,NL,Netherlands,749861
+2021-Q3,NL,Netherlands,784623
+2021-Q4,NL,Netherlands,829753
+2022-Q1,NL,Netherlands,882733
+2022-Q2,NL,Netherlands,935479
+2022-Q3,NL,Netherlands,980925
+2022-Q4,NL,Netherlands,1030070
+2023-Q1,NL,Netherlands,1084341
+2023-Q2,NL,Netherlands,1152279
+2023-Q3,NL,Netherlands,1207142
+2023-Q4,NL,Netherlands,1260576
+2024-Q1,NL,Netherlands,1323066
+2024-Q2,NL,Netherlands,1379494
+2024-Q3,NL,Netherlands,1433577
+2024-Q4,NL,Netherlands,1507247
+2025-Q1,NL,Netherlands,1598457
+2025-Q2,NL,Netherlands,1709343
+2025-Q3,NL,Netherlands,1848978
+2025-Q4,NL,Netherlands,2004425
+2026-Q1,NL,Netherlands,2185318
+2026-Q2,NL,Netherlands,2397171
+2020-Q1,NC,New Caledonia,1477
+2020-Q2,NC,New Caledonia,1602
+2020-Q3,NC,New Caledonia,1767
+2020-Q4,NC,New Caledonia,1822
+2021-Q1,NC,New Caledonia,1952
+2021-Q2,NC,New Caledonia,2062
+2021-Q3,NC,New Caledonia,2178
+2021-Q4,NC,New Caledonia,2291
+2022-Q1,NC,New Caledonia,2398
+2022-Q2,NC,New Caledonia,2531
+2022-Q3,NC,New Caledonia,2637
+2022-Q4,NC,New Caledonia,2747
+2023-Q1,NC,New Caledonia,2913
+2023-Q2,NC,New Caledonia,3064
+2023-Q3,NC,New Caledonia,3231
+2023-Q4,NC,New Caledonia,3343
+2024-Q1,NC,New Caledonia,3567
+2024-Q2,NC,New Caledonia,3709
+2024-Q3,NC,New Caledonia,3889
+2024-Q4,NC,New Caledonia,4026
+2025-Q1,NC,New Caledonia,4296
+2025-Q2,NC,New Caledonia,4461
+2025-Q3,NC,New Caledonia,4771
+2025-Q4,NC,New Caledonia,4966
+2026-Q1,NC,New Caledonia,5328
+2026-Q2,NC,New Caledonia,5919
+2020-Q1,NZ,New Zealand,139125
+2020-Q2,NZ,New Zealand,150778
+2020-Q3,NZ,New Zealand,160545
+2020-Q4,NZ,New Zealand,167579
+2021-Q1,NZ,New Zealand,176605
+2021-Q2,NZ,New Zealand,185402
+2021-Q3,NZ,New Zealand,195666
+2021-Q4,NZ,New Zealand,203717
+2022-Q1,NZ,New Zealand,215504
+2022-Q2,NZ,New Zealand,225527
+2022-Q3,NZ,New Zealand,235232
+2022-Q4,NZ,New Zealand,243497
+2023-Q1,NZ,New Zealand,255673
+2023-Q2,NZ,New Zealand,269741
+2023-Q3,NZ,New Zealand,281586
+2023-Q4,NZ,New Zealand,291133
+2024-Q1,NZ,New Zealand,306155
+2024-Q2,NZ,New Zealand,318804
+2024-Q3,NZ,New Zealand,331038
+2024-Q4,NZ,New Zealand,341002
+2025-Q1,NZ,New Zealand,356968
+2025-Q2,NZ,New Zealand,374208
+2025-Q3,NZ,New Zealand,396195
+2025-Q4,NZ,New Zealand,414762
+2026-Q1,NZ,New Zealand,441201
+2026-Q2,NZ,New Zealand,476332
+2020-Q1,NI,Nicaragua,11994
+2020-Q2,NI,Nicaragua,13027
+2020-Q3,NI,Nicaragua,14199
+2020-Q4,NI,Nicaragua,15418
+2021-Q1,NI,Nicaragua,16599
+2021-Q2,NI,Nicaragua,17777
+2021-Q3,NI,Nicaragua,19173
+2021-Q4,NI,Nicaragua,20521
+2022-Q1,NI,Nicaragua,22070
+2022-Q2,NI,Nicaragua,23648
+2022-Q3,NI,Nicaragua,25623
+2022-Q4,NI,Nicaragua,27257
+2023-Q1,NI,Nicaragua,29185
+2023-Q2,NI,Nicaragua,31654
+2023-Q3,NI,Nicaragua,34532
+2023-Q4,NI,Nicaragua,36414
+2024-Q1,NI,Nicaragua,38687
+2024-Q2,NI,Nicaragua,40757
+2024-Q3,NI,Nicaragua,42781
+2024-Q4,NI,Nicaragua,45088
+2025-Q1,NI,Nicaragua,48568
+2025-Q2,NI,Nicaragua,51062
+2025-Q3,NI,Nicaragua,56988
+2025-Q4,NI,Nicaragua,63669
+2026-Q1,NI,Nicaragua,69807
+2026-Q2,NI,Nicaragua,77183
+2020-Q1,NE,Niger,1116
+2020-Q2,NE,Niger,1217
+2020-Q3,NE,Niger,1362
+2020-Q4,NE,Niger,1501
+2021-Q1,NE,Niger,1607
+2021-Q2,NE,Niger,1721
+2021-Q3,NE,Niger,1909
+2021-Q4,NE,Niger,2103
+2022-Q1,NE,Niger,2381
+2022-Q2,NE,Niger,2654
+2022-Q3,NE,Niger,2905
+2022-Q4,NE,Niger,3158
+2023-Q1,NE,Niger,3626
+2023-Q2,NE,Niger,3922
+2023-Q3,NE,Niger,4119
+2023-Q4,NE,Niger,4301
+2024-Q1,NE,Niger,4493
+2024-Q2,NE,Niger,4668
+2024-Q3,NE,Niger,4896
+2024-Q4,NE,Niger,5166
+2025-Q1,NE,Niger,5580
+2025-Q2,NE,Niger,6335
+2025-Q3,NE,Niger,7195
+2025-Q4,NE,Niger,8341
+2026-Q1,NE,Niger,9598
+2026-Q2,NE,Niger,11165
+2020-Q1,NG,Nigeria,173641
+2020-Q2,NG,Nigeria,203064
+2020-Q3,NG,Nigeria,232444
+2020-Q4,NG,Nigeria,255132
+2021-Q1,NG,Nigeria,287828
+2021-Q2,NG,Nigeria,322655
+2021-Q3,NG,Nigeria,354801
+2021-Q4,NG,Nigeria,395367
+2022-Q1,NG,Nigeria,453264
+2022-Q2,NG,Nigeria,520136
+2022-Q3,NG,Nigeria,598921
+2022-Q4,NG,Nigeria,663996
+2023-Q1,NG,Nigeria,730873
+2023-Q2,NG,Nigeria,796375
+2023-Q3,NG,Nigeria,872162
+2023-Q4,NG,Nigeria,924403
+2024-Q1,NG,Nigeria,995455
+2024-Q2,NG,Nigeria,1053896
+2024-Q3,NG,Nigeria,1120266
+2024-Q4,NG,Nigeria,1199622
+2025-Q1,NG,Nigeria,1321070
+2025-Q2,NG,Nigeria,1426988
+2025-Q3,NG,Nigeria,1566257
+2025-Q4,NG,Nigeria,1675852
+2026-Q1,NG,Nigeria,1794519
+2026-Q2,NG,Nigeria,1958524
+2020-Q1,MK,North Macedonia,22923
+2020-Q2,MK,North Macedonia,25191
+2020-Q3,MK,North Macedonia,27034
+2020-Q4,MK,North Macedonia,29392
+2021-Q1,MK,North Macedonia,31511
+2021-Q2,MK,North Macedonia,33379
+2021-Q3,MK,North Macedonia,35044
+2021-Q4,MK,North Macedonia,37158
+2022-Q1,MK,North Macedonia,39859
+2022-Q2,MK,North Macedonia,41972
+2022-Q3,MK,North Macedonia,43757
+2022-Q4,MK,North Macedonia,46137
+2023-Q1,MK,North Macedonia,48678
+2023-Q2,MK,North Macedonia,51170
+2023-Q3,MK,North Macedonia,52990
+2023-Q4,MK,North Macedonia,55647
+2024-Q1,MK,North Macedonia,58511
+2024-Q2,MK,North Macedonia,60396
+2024-Q3,MK,North Macedonia,61937
+2024-Q4,MK,North Macedonia,64206
+2025-Q1,MK,North Macedonia,67975
+2025-Q2,MK,North Macedonia,69445
+2025-Q3,MK,North Macedonia,72580
+2025-Q4,MK,North Macedonia,76972
+2026-Q1,MK,North Macedonia,81773
+2026-Q2,MK,North Macedonia,86550
+2020-Q1,MP,Northern Mariana Islands,280
+2020-Q2,MP,Northern Mariana Islands,311
+2020-Q3,MP,Northern Mariana Islands,350
+2020-Q4,MP,Northern Mariana Islands,387
+2021-Q1,MP,Northern Mariana Islands,422
+2021-Q2,MP,Northern Mariana Islands,457
+2021-Q3,MP,Northern Mariana Islands,486
+2021-Q4,MP,Northern Mariana Islands,512
+2022-Q1,MP,Northern Mariana Islands,554
+2022-Q2,MP,Northern Mariana Islands,581
+2022-Q3,MP,Northern Mariana Islands,635
+2022-Q4,MP,Northern Mariana Islands,653
+2023-Q1,MP,Northern Mariana Islands,693
+2023-Q2,MP,Northern Mariana Islands,742
+2023-Q3,MP,Northern Mariana Islands,820
+2023-Q4,MP,Northern Mariana Islands,844
+2024-Q1,MP,Northern Mariana Islands,887
+2024-Q2,MP,Northern Mariana Islands,931
+2024-Q3,MP,Northern Mariana Islands,978
+2024-Q4,MP,Northern Mariana Islands,1066
+2025-Q1,MP,Northern Mariana Islands,1108
+2025-Q2,MP,Northern Mariana Islands,1182
+2025-Q3,MP,Northern Mariana Islands,1290
+2025-Q4,MP,Northern Mariana Islands,1312
+2026-Q1,MP,Northern Mariana Islands,1371
+2026-Q2,MP,Northern Mariana Islands,1418
+2020-Q1,NO,Norway,158784
+2020-Q2,NO,Norway,167930
+2020-Q3,NO,Norway,177872
+2020-Q4,NO,Norway,188746
+2021-Q1,NO,Norway,199720
+2021-Q2,NO,Norway,208052
+2021-Q3,NO,Norway,217917
+2021-Q4,NO,Norway,229242
+2022-Q1,NO,Norway,243764
+2022-Q2,NO,Norway,254031
+2022-Q3,NO,Norway,265848
+2022-Q4,NO,Norway,277634
+2023-Q1,NO,Norway,291346
+2023-Q2,NO,Norway,303269
+2023-Q3,NO,Norway,316860
+2023-Q4,NO,Norway,329673
+2024-Q1,NO,Norway,345184
+2024-Q2,NO,Norway,356682
+2024-Q3,NO,Norway,368192
+2024-Q4,NO,Norway,382286
+2025-Q1,NO,Norway,400613
+2025-Q2,NO,Norway,418244
+2025-Q3,NO,Norway,444728
+2025-Q4,NO,Norway,473076
+2026-Q1,NO,Norway,510054
+2026-Q2,NO,Norway,547499
+2020-Q1,OM,Oman,13043
+2020-Q2,OM,Oman,15458
+2020-Q3,OM,Oman,17532
+2020-Q4,OM,Oman,19465
+2021-Q1,OM,Oman,21397
+2021-Q2,OM,Oman,23511
+2021-Q3,OM,Oman,25082
+2021-Q4,OM,Oman,26662
+2022-Q1,OM,Oman,28667
+2022-Q2,OM,Oman,30292
+2022-Q3,OM,Oman,31897
+2022-Q4,OM,Oman,33934
+2023-Q1,OM,Oman,36836
+2023-Q2,OM,Oman,40126
+2023-Q3,OM,Oman,43371
+2023-Q4,OM,Oman,46735
+2024-Q1,OM,Oman,49545
+2024-Q2,OM,Oman,52137
+2024-Q3,OM,Oman,54569
+2024-Q4,OM,Oman,57824
+2025-Q1,OM,Oman,63246
+2025-Q2,OM,Oman,67269
+2025-Q3,OM,Oman,75011
+2025-Q4,OM,Oman,85833
+2026-Q1,OM,Oman,95170
+2026-Q2,OM,Oman,107815
+2020-Q1,PK,Pakistan,317224
+2020-Q2,PK,Pakistan,354073
+2020-Q3,PK,Pakistan,388897
+2020-Q4,PK,Pakistan,428915
+2021-Q1,PK,Pakistan,470394
+2021-Q2,PK,Pakistan,510612
+2021-Q3,PK,Pakistan,553975
+2021-Q4,PK,Pakistan,600696
+2022-Q1,PK,Pakistan,656514
+2022-Q2,PK,Pakistan,708296
+2022-Q3,PK,Pakistan,775221
+2022-Q4,PK,Pakistan,844030
+2023-Q1,PK,Pakistan,924871
+2023-Q2,PK,Pakistan,1004140
+2023-Q3,PK,Pakistan,1105725
+2023-Q4,PK,Pakistan,1192511
+2024-Q1,PK,Pakistan,1303816
+2024-Q2,PK,Pakistan,1382291
+2024-Q3,PK,Pakistan,1476999
+2024-Q4,PK,Pakistan,1586524
+2025-Q1,PK,Pakistan,1718562
+2025-Q2,PK,Pakistan,1836325
+2025-Q3,PK,Pakistan,2053465
+2025-Q4,PK,Pakistan,2281650
+2026-Q1,PK,Pakistan,2497496
+2026-Q2,PK,Pakistan,2786507
+2020-Q2,PW,Palau,106
+2020-Q3,PW,Palau,109
+2020-Q4,PW,Palau,120
+2021-Q1,PW,Palau,127
+2021-Q2,PW,Palau,134
+2021-Q3,PW,Palau,141
+2021-Q4,PW,Palau,145
+2022-Q1,PW,Palau,153
+2022-Q2,PW,Palau,161
+2022-Q3,PW,Palau,179
+2022-Q4,PW,Palau,184
+2023-Q1,PW,Palau,188
+2023-Q2,PW,Palau,203
+2023-Q3,PW,Palau,222
+2023-Q4,PW,Palau,238
+2024-Q1,PW,Palau,257
+2024-Q2,PW,Palau,266
+2024-Q3,PW,Palau,291
+2024-Q4,PW,Palau,286
+2025-Q1,PW,Palau,318
+2025-Q2,PW,Palau,376
+2025-Q3,PW,Palau,334
+2025-Q4,PW,Palau,367
+2026-Q1,PW,Palau,397
+2026-Q2,PW,Palau,428
+2020-Q1,PS,"Palestine, State of",26794
+2020-Q2,PS,"Palestine, State of",28952
+2020-Q3,PS,"Palestine, State of",31018
+2020-Q4,PS,"Palestine, State of",33695
+2021-Q1,PS,"Palestine, State of",36469
+2021-Q2,PS,"Palestine, State of",38870
+2021-Q3,PS,"Palestine, State of",41627
+2021-Q4,PS,"Palestine, State of",45008
+2022-Q1,PS,"Palestine, State of",47974
+2022-Q2,PS,"Palestine, State of",51154
+2022-Q3,PS,"Palestine, State of",54233
+2022-Q4,PS,"Palestine, State of",57692
+2023-Q1,PS,"Palestine, State of",61158
+2023-Q2,PS,"Palestine, State of",65493
+2023-Q3,PS,"Palestine, State of",70097
+2023-Q4,PS,"Palestine, State of",72323
+2024-Q1,PS,"Palestine, State of",74416
+2024-Q2,PS,"Palestine, State of",75862
+2024-Q3,PS,"Palestine, State of",77821
+2024-Q4,PS,"Palestine, State of",81151
+2025-Q1,PS,"Palestine, State of",85493
+2025-Q2,PS,"Palestine, State of",89136
+2025-Q3,PS,"Palestine, State of",95772
+2025-Q4,PS,"Palestine, State of",103770
+2026-Q1,PS,"Palestine, State of",112567
+2026-Q2,PS,"Palestine, State of",122905
+2020-Q1,PA,Panama,16613
+2020-Q2,PA,Panama,19281
+2020-Q3,PA,Panama,21989
+2020-Q4,PA,Panama,23850
+2021-Q1,PA,Panama,25660
+2021-Q2,PA,Panama,27748
+2021-Q3,PA,Panama,30008
+2021-Q4,PA,Panama,31984
+2022-Q1,PA,Panama,33874
+2022-Q2,PA,Panama,36336
+2022-Q3,PA,Panama,38726
+2022-Q4,PA,Panama,40732
+2023-Q1,PA,Panama,42862
+2023-Q2,PA,Panama,46390
+2023-Q3,PA,Panama,49409
+2023-Q4,PA,Panama,52219
+2024-Q1,PA,Panama,55324
+2024-Q2,PA,Panama,58267
+2024-Q3,PA,Panama,61514
+2024-Q4,PA,Panama,64561
+2025-Q1,PA,Panama,69171
+2025-Q2,PA,Panama,72784
+2025-Q3,PA,Panama,80383
+2025-Q4,PA,Panama,88105
+2026-Q1,PA,Panama,96375
+2026-Q2,PA,Panama,109895
+2020-Q1,PG,Papua New Guinea,1576
+2020-Q2,PG,Papua New Guinea,1809
+2020-Q3,PG,Papua New Guinea,2095
+2020-Q4,PG,Papua New Guinea,2320
+2021-Q1,PG,Papua New Guinea,2539
+2021-Q2,PG,Papua New Guinea,2789
+2021-Q3,PG,Papua New Guinea,3141
+2021-Q4,PG,Papua New Guinea,3325
+2022-Q1,PG,Papua New Guinea,3599
+2022-Q2,PG,Papua New Guinea,3880
+2022-Q3,PG,Papua New Guinea,4240
+2022-Q4,PG,Papua New Guinea,4521
+2023-Q1,PG,Papua New Guinea,5020
+2023-Q2,PG,Papua New Guinea,5667
+2023-Q3,PG,Papua New Guinea,6276
+2023-Q4,PG,Papua New Guinea,6785
+2024-Q1,PG,Papua New Guinea,7547
+2024-Q2,PG,Papua New Guinea,8108
+2024-Q3,PG,Papua New Guinea,8694
+2024-Q4,PG,Papua New Guinea,9451
+2025-Q1,PG,Papua New Guinea,10220
+2025-Q2,PG,Papua New Guinea,11288
+2025-Q3,PG,Papua New Guinea,13309
+2025-Q4,PG,Papua New Guinea,14835
+2026-Q1,PG,Papua New Guinea,16631
+2026-Q2,PG,Papua New Guinea,18730
+2020-Q1,PY,Paraguay,14587
+2020-Q2,PY,Paraguay,16423
+2020-Q3,PY,Paraguay,18266
+2020-Q4,PY,Paraguay,19601
+2021-Q1,PY,Paraguay,20979
+2021-Q2,PY,Paraguay,22533
+2021-Q3,PY,Paraguay,24419
+2021-Q4,PY,Paraguay,25813
+2022-Q1,PY,Paraguay,27600
+2022-Q2,PY,Paraguay,29716
+2022-Q3,PY,Paraguay,32080
+2022-Q4,PY,Paraguay,34260
+2023-Q1,PY,Paraguay,36625
+2023-Q2,PY,Paraguay,40241
+2023-Q3,PY,Paraguay,43591
+2023-Q4,PY,Paraguay,46377
+2024-Q1,PY,Paraguay,49909
+2024-Q2,PY,Paraguay,53251
+2024-Q3,PY,Paraguay,56626
+2024-Q4,PY,Paraguay,59782
+2025-Q1,PY,Paraguay,64639
+2025-Q2,PY,Paraguay,68412
+2025-Q3,PY,Paraguay,76499
+2025-Q4,PY,Paraguay,84731
+2026-Q1,PY,Paraguay,93779
+2026-Q2,PY,Paraguay,105913
+2020-Q1,PE,Peru,150672
+2020-Q2,PE,Peru,171657
+2020-Q3,PE,Peru,192328
+2020-Q4,PE,Peru,209451
+2021-Q1,PE,Peru,224138
+2021-Q2,PE,Peru,245458
+2021-Q3,PE,Peru,265611
+2021-Q4,PE,Peru,282780
+2022-Q1,PE,Peru,300996
+2022-Q2,PE,Peru,324822
+2022-Q3,PE,Peru,347955
+2022-Q4,PE,Peru,370239
+2023-Q1,PE,Peru,392486
+2023-Q2,PE,Peru,425595
+2023-Q3,PE,Peru,458398
+2023-Q4,PE,Peru,487039
+2024-Q1,PE,Peru,516812
+2024-Q2,PE,Peru,551801
+2024-Q3,PE,Peru,584288
+2024-Q4,PE,Peru,616208
+2025-Q1,PE,Peru,649794
+2025-Q2,PE,Peru,696140
+2025-Q3,PE,Peru,768686
+2025-Q4,PE,Peru,841962
+2026-Q1,PE,Peru,907052
+2026-Q2,PE,Peru,1006100
+2020-Q1,PH,Philippines,413692
+2020-Q2,PH,Philippines,454544
+2020-Q3,PH,Philippines,510670
+2020-Q4,PH,Philippines,563189
+2021-Q1,PH,Philippines,609581
+2021-Q2,PH,Philippines,661165
+2021-Q3,PH,Philippines,741349
+2021-Q4,PH,Philippines,812769
+2022-Q1,PH,Philippines,888133
+2022-Q2,PH,Philippines,958242
+2022-Q3,PH,Philippines,1037647
+2022-Q4,PH,Philippines,1110917
+2023-Q1,PH,Philippines,1186364
+2023-Q2,PH,Philippines,1271474
+2023-Q3,PH,Philippines,1361430
+2023-Q4,PH,Philippines,1451713
+2024-Q1,PH,Philippines,1569839
+2024-Q2,PH,Philippines,1662514
+2024-Q3,PH,Philippines,1753811
+2024-Q4,PH,Philippines,1860101
+2025-Q1,PH,Philippines,1992946
+2025-Q2,PH,Philippines,2114431
+2025-Q3,PH,Philippines,2325301
+2025-Q4,PH,Philippines,2560029
+2026-Q1,PH,Philippines,2815527
+2026-Q2,PH,Philippines,3062326
+2020-Q1,PL,Poland,531465
+2020-Q2,PL,Poland,571515
+2020-Q3,PL,Poland,600202
+2020-Q4,PL,Poland,645840
+2021-Q1,PL,Poland,687888
+2021-Q2,PL,Poland,724435
+2021-Q3,PL,Poland,756585
+2021-Q4,PL,Poland,804421
+2022-Q1,PL,Poland,873922
+2022-Q2,PL,Poland,935738
+2022-Q3,PL,Poland,981895
+2022-Q4,PL,Poland,1048914
+2023-Q1,PL,Poland,1109622
+2023-Q2,PL,Poland,1171106
+2023-Q3,PL,Poland,1219463
+2023-Q4,PL,Poland,1283028
+2024-Q1,PL,Poland,1355588
+2024-Q2,PL,Poland,1412356
+2024-Q3,PL,Poland,1458937
+2024-Q4,PL,Poland,1526119
+2025-Q1,PL,Poland,1609020
+2025-Q2,PL,Poland,1712812
+2025-Q3,PL,Poland,1810496
+2025-Q4,PL,Poland,1934464
+2026-Q1,PL,Poland,2074728
+2026-Q2,PL,Poland,2228032
+2020-Q1,PT,Portugal,170627
+2020-Q2,PT,Portugal,186497
+2020-Q3,PT,Portugal,196981
+2020-Q4,PT,Portugal,212849
+2021-Q1,PT,Portugal,230441
+2021-Q2,PT,Portugal,244058
+2021-Q3,PT,Portugal,255721
+2021-Q4,PT,Portugal,272555
+2022-Q1,PT,Portugal,294153
+2022-Q2,PT,Portugal,313220
+2022-Q3,PT,Portugal,328969
+2022-Q4,PT,Portugal,349169
+2023-Q1,PT,Portugal,369878
+2023-Q2,PT,Portugal,391499
+2023-Q3,PT,Portugal,410464
+2023-Q4,PT,Portugal,432749
+2024-Q1,PT,Portugal,459891
+2024-Q2,PT,Portugal,481092
+2024-Q3,PT,Portugal,500309
+2024-Q4,PT,Portugal,525350
+2025-Q1,PT,Portugal,557653
+2025-Q2,PT,Portugal,590499
+2025-Q3,PT,Portugal,629537
+2025-Q4,PT,Portugal,680323
+2026-Q1,PT,Portugal,740488
+2026-Q2,PT,Portugal,804546
+2020-Q1,PR,Puerto Rico,18720
+2020-Q2,PR,Puerto Rico,20855
+2020-Q3,PR,Puerto Rico,23145
+2020-Q4,PR,Puerto Rico,24702
+2021-Q1,PR,Puerto Rico,26420
+2021-Q2,PR,Puerto Rico,27729
+2021-Q3,PR,Puerto Rico,29095
+2021-Q4,PR,Puerto Rico,30381
+2022-Q1,PR,Puerto Rico,32410
+2022-Q2,PR,Puerto Rico,33975
+2022-Q3,PR,Puerto Rico,35288
+2022-Q4,PR,Puerto Rico,36573
+2023-Q1,PR,Puerto Rico,38743
+2023-Q2,PR,Puerto Rico,40949
+2023-Q3,PR,Puerto Rico,43090
+2023-Q4,PR,Puerto Rico,44967
+2024-Q1,PR,Puerto Rico,48028
+2024-Q2,PR,Puerto Rico,50147
+2024-Q3,PR,Puerto Rico,52208
+2024-Q4,PR,Puerto Rico,54818
+2025-Q1,PR,Puerto Rico,58757
+2025-Q2,PR,Puerto Rico,60784
+2025-Q3,PR,Puerto Rico,65125
+2025-Q4,PR,Puerto Rico,70124
+2026-Q1,PR,Puerto Rico,76405
+2026-Q2,PR,Puerto Rico,83306
+2020-Q1,QA,Qatar,18205
+2020-Q2,QA,Qatar,20945
+2020-Q3,QA,Qatar,23459
+2020-Q4,QA,Qatar,25563
+2021-Q1,QA,Qatar,27575
+2021-Q2,QA,Qatar,29582
+2021-Q3,QA,Qatar,31276
+2021-Q4,QA,Qatar,33126
+2022-Q1,QA,Qatar,35774
+2022-Q2,QA,Qatar,37690
+2022-Q3,QA,Qatar,39829
+2022-Q4,QA,Qatar,42448
+2023-Q1,QA,Qatar,45922
+2023-Q2,QA,Qatar,49462
+2023-Q3,QA,Qatar,52895
+2023-Q4,QA,Qatar,56207
+2024-Q1,QA,Qatar,60116
+2024-Q2,QA,Qatar,63027
+2024-Q3,QA,Qatar,66102
+2024-Q4,QA,Qatar,69705
+2025-Q1,QA,Qatar,76150
+2025-Q2,QA,Qatar,80175
+2025-Q3,QA,Qatar,88461
+2025-Q4,QA,Qatar,98357
+2026-Q1,QA,Qatar,109057
+2026-Q2,QA,Qatar,121584
+2020-Q1,RO,Romania,216516
+2020-Q2,RO,Romania,235652
+2020-Q3,RO,Romania,249973
+2020-Q4,RO,Romania,270853
+2021-Q1,RO,Romania,291342
+2021-Q2,RO,Romania,307215
+2021-Q3,RO,Romania,321946
+2021-Q4,RO,Romania,341462
+2022-Q1,RO,Romania,366434
+2022-Q2,RO,Romania,387083
+2022-Q3,RO,Romania,404462
+2022-Q4,RO,Romania,425122
+2023-Q1,RO,Romania,444800
+2023-Q2,RO,Romania,465336
+2023-Q3,RO,Romania,481867
+2023-Q4,RO,Romania,502831
+2024-Q1,RO,Romania,530143
+2024-Q2,RO,Romania,548585
+2024-Q3,RO,Romania,565410
+2024-Q4,RO,Romania,589523
+2025-Q1,RO,Romania,623074
+2025-Q2,RO,Romania,650398
+2025-Q3,RO,Romania,686205
+2025-Q4,RO,Romania,734669
+2026-Q1,RO,Romania,795527
+2026-Q2,RO,Romania,867978
+2020-Q1,RU,Russian Federation,1283298
+2020-Q2,RU,Russian Federation,1402697
+2020-Q3,RU,Russian Federation,1518924
+2020-Q4,RU,Russian Federation,1647055
+2021-Q1,RU,Russian Federation,1762587
+2021-Q2,RU,Russian Federation,1867985
+2021-Q3,RU,Russian Federation,1986086
+2021-Q4,RU,Russian Federation,2130228
+2022-Q1,RU,Russian Federation,2312304
+2022-Q2,RU,Russian Federation,2427801
+2022-Q3,RU,Russian Federation,2542465
+2022-Q4,RU,Russian Federation,2653716
+2023-Q1,RU,Russian Federation,2790032
+2023-Q2,RU,Russian Federation,2926677
+2023-Q3,RU,Russian Federation,3060711
+2023-Q4,RU,Russian Federation,3209599
+2024-Q1,RU,Russian Federation,3404378
+2024-Q2,RU,Russian Federation,3546635
+2024-Q3,RU,Russian Federation,3664948
+2024-Q4,RU,Russian Federation,3819579
+2025-Q1,RU,Russian Federation,3962314
+2025-Q2,RU,Russian Federation,4097212
+2025-Q3,RU,Russian Federation,4273520
+2025-Q4,RU,Russian Federation,4490870
+2026-Q1,RU,Russian Federation,4627668
+2026-Q2,RU,Russian Federation,4896508
+2020-Q1,RW,Rwanda,9848
+2020-Q2,RW,Rwanda,10680
+2020-Q3,RW,Rwanda,11636
+2020-Q4,RW,Rwanda,12597
+2021-Q1,RW,Rwanda,13414
+2021-Q2,RW,Rwanda,14468
+2021-Q3,RW,Rwanda,15679
+2021-Q4,RW,Rwanda,16831
+2022-Q1,RW,Rwanda,18261
+2022-Q2,RW,Rwanda,20011
+2022-Q3,RW,Rwanda,21625
+2022-Q4,RW,Rwanda,23360
+2023-Q1,RW,Rwanda,26313
+2023-Q2,RW,Rwanda,29619
+2023-Q3,RW,Rwanda,31819
+2023-Q4,RW,Rwanda,34422
+2024-Q1,RW,Rwanda,39128
+2024-Q2,RW,Rwanda,42631
+2024-Q3,RW,Rwanda,45978
+2024-Q4,RW,Rwanda,50032
+2025-Q1,RW,Rwanda,55098
+2025-Q2,RW,Rwanda,61638
+2025-Q3,RW,Rwanda,69137
+2025-Q4,RW,Rwanda,78206
+2026-Q1,RW,Rwanda,87857
+2026-Q2,RW,Rwanda,99748
+2020-Q1,RE,Réunion,5871
+2020-Q2,RE,Réunion,6499
+2020-Q3,RE,Réunion,7139
+2020-Q4,RE,Réunion,7596
+2021-Q1,RE,Réunion,8239
+2021-Q2,RE,Réunion,8772
+2021-Q3,RE,Réunion,9345
+2021-Q4,RE,Réunion,9640
+2022-Q1,RE,Réunion,10267
+2022-Q2,RE,Réunion,10757
+2022-Q3,RE,Réunion,11194
+2022-Q4,RE,Réunion,11670
+2023-Q1,RE,Réunion,12283
+2023-Q2,RE,Réunion,12977
+2023-Q3,RE,Réunion,13570
+2023-Q4,RE,Réunion,14214
+2024-Q1,RE,Réunion,15190
+2024-Q2,RE,Réunion,15796
+2024-Q3,RE,Réunion,16506
+2024-Q4,RE,Réunion,17117
+2025-Q1,RE,Réunion,18192
+2025-Q2,RE,Réunion,19262
+2025-Q3,RE,Réunion,20702
+2025-Q4,RE,Réunion,22269
+2026-Q1,RE,Réunion,24175
+2026-Q2,RE,Réunion,27165
+2020-Q1,KN,Saint Kitts and Nevis,293
+2020-Q2,KN,Saint Kitts and Nevis,345
+2020-Q3,KN,Saint Kitts and Nevis,383
+2020-Q4,KN,Saint Kitts and Nevis,420
+2021-Q1,KN,Saint Kitts and Nevis,461
+2021-Q2,KN,Saint Kitts and Nevis,495
+2021-Q3,KN,Saint Kitts and Nevis,541
+2021-Q4,KN,Saint Kitts and Nevis,565
+2022-Q1,KN,Saint Kitts and Nevis,598
+2022-Q2,KN,Saint Kitts and Nevis,635
+2022-Q3,KN,Saint Kitts and Nevis,664
+2022-Q4,KN,Saint Kitts and Nevis,677
+2023-Q1,KN,Saint Kitts and Nevis,741
+2023-Q2,KN,Saint Kitts and Nevis,781
+2023-Q3,KN,Saint Kitts and Nevis,831
+2023-Q4,KN,Saint Kitts and Nevis,866
+2024-Q1,KN,Saint Kitts and Nevis,913
+2024-Q2,KN,Saint Kitts and Nevis,984
+2024-Q3,KN,Saint Kitts and Nevis,1110
+2024-Q4,KN,Saint Kitts and Nevis,1135
+2025-Q1,KN,Saint Kitts and Nevis,1192
+2025-Q2,KN,Saint Kitts and Nevis,1359
+2025-Q3,KN,Saint Kitts and Nevis,1511
+2025-Q4,KN,Saint Kitts and Nevis,1633
+2026-Q1,KN,Saint Kitts and Nevis,1741
+2026-Q2,KN,Saint Kitts and Nevis,1908
+2020-Q1,LC,Saint Lucia,920
+2020-Q2,LC,Saint Lucia,1068
+2020-Q3,LC,Saint Lucia,1180
+2020-Q4,LC,Saint Lucia,1296
+2021-Q1,LC,Saint Lucia,1405
+2021-Q2,LC,Saint Lucia,1481
+2021-Q3,LC,Saint Lucia,1580
+2021-Q4,LC,Saint Lucia,1723
+2022-Q1,LC,Saint Lucia,1831
+2022-Q2,LC,Saint Lucia,1958
+2022-Q3,LC,Saint Lucia,2063
+2022-Q4,LC,Saint Lucia,2158
+2023-Q1,LC,Saint Lucia,2261
+2023-Q2,LC,Saint Lucia,2406
+2023-Q3,LC,Saint Lucia,2527
+2023-Q4,LC,Saint Lucia,2627
+2024-Q1,LC,Saint Lucia,2770
+2024-Q2,LC,Saint Lucia,2870
+2024-Q3,LC,Saint Lucia,2960
+2024-Q4,LC,Saint Lucia,3070
+2025-Q1,LC,Saint Lucia,3303
+2025-Q2,LC,Saint Lucia,3652
+2025-Q3,LC,Saint Lucia,3682
+2025-Q4,LC,Saint Lucia,3960
+2026-Q1,LC,Saint Lucia,4283
+2026-Q2,LC,Saint Lucia,4671
+2022-Q1,MF,Saint Martin (French part),125
+2022-Q2,MF,Saint Martin (French part),147
+2022-Q3,MF,Saint Martin (French part),156
+2022-Q4,MF,Saint Martin (French part),174
+2023-Q1,MF,Saint Martin (French part),204
+2023-Q2,MF,Saint Martin (French part),216
+2023-Q3,MF,Saint Martin (French part),219
+2023-Q4,MF,Saint Martin (French part),226
+2024-Q1,MF,Saint Martin (French part),244
+2024-Q2,MF,Saint Martin (French part),257
+2024-Q3,MF,Saint Martin (French part),279
+2024-Q4,MF,Saint Martin (French part),301
+2025-Q1,MF,Saint Martin (French part),315
+2025-Q2,MF,Saint Martin (French part),381
+2025-Q3,MF,Saint Martin (French part),332
+2025-Q4,MF,Saint Martin (French part),339
+2026-Q1,MF,Saint Martin (French part),375
+2026-Q2,MF,Saint Martin (French part),446
+2021-Q2,PM,Saint Pierre and Miquelon,122
+2021-Q3,PM,Saint Pierre and Miquelon,102
+2021-Q4,PM,Saint Pierre and Miquelon,107
+2022-Q1,PM,Saint Pierre and Miquelon,114
+2022-Q2,PM,Saint Pierre and Miquelon,116
+2022-Q3,PM,Saint Pierre and Miquelon,122
+2022-Q4,PM,Saint Pierre and Miquelon,130
+2023-Q1,PM,Saint Pierre and Miquelon,136
+2023-Q2,PM,Saint Pierre and Miquelon,140
+2023-Q3,PM,Saint Pierre and Miquelon,140
+2023-Q4,PM,Saint Pierre and Miquelon,145
+2024-Q1,PM,Saint Pierre and Miquelon,158
+2024-Q2,PM,Saint Pierre and Miquelon,160
+2024-Q3,PM,Saint Pierre and Miquelon,173
+2024-Q4,PM,Saint Pierre and Miquelon,184
+2025-Q1,PM,Saint Pierre and Miquelon,191
+2025-Q2,PM,Saint Pierre and Miquelon,199
+2025-Q3,PM,Saint Pierre and Miquelon,206
+2025-Q4,PM,Saint Pierre and Miquelon,218
+2026-Q1,PM,Saint Pierre and Miquelon,225
+2026-Q2,PM,Saint Pierre and Miquelon,245
+2020-Q1,VC,Saint Vincent and the Grenadines,431
+2020-Q2,VC,Saint Vincent and the Grenadines,518
+2020-Q3,VC,Saint Vincent and the Grenadines,569
+2020-Q4,VC,Saint Vincent and the Grenadines,613
+2021-Q1,VC,Saint Vincent and the Grenadines,665
+2021-Q2,VC,Saint Vincent and the Grenadines,715
+2021-Q3,VC,Saint Vincent and the Grenadines,745
+2021-Q4,VC,Saint Vincent and the Grenadines,781
+2022-Q1,VC,Saint Vincent and the Grenadines,833
+2022-Q2,VC,Saint Vincent and the Grenadines,877
+2022-Q3,VC,Saint Vincent and the Grenadines,950
+2022-Q4,VC,Saint Vincent and the Grenadines,1006
+2023-Q1,VC,Saint Vincent and the Grenadines,1075
+2023-Q2,VC,Saint Vincent and the Grenadines,1133
+2023-Q3,VC,Saint Vincent and the Grenadines,1218
+2023-Q4,VC,Saint Vincent and the Grenadines,1260
+2024-Q1,VC,Saint Vincent and the Grenadines,1298
+2024-Q2,VC,Saint Vincent and the Grenadines,1358
+2024-Q3,VC,Saint Vincent and the Grenadines,1402
+2024-Q4,VC,Saint Vincent and the Grenadines,1453
+2025-Q1,VC,Saint Vincent and the Grenadines,1748
+2025-Q2,VC,Saint Vincent and the Grenadines,1801
+2025-Q3,VC,Saint Vincent and the Grenadines,1895
+2025-Q4,VC,Saint Vincent and the Grenadines,2039
+2026-Q1,VC,Saint Vincent and the Grenadines,2176
+2026-Q2,VC,Saint Vincent and the Grenadines,2391
+2020-Q1,WS,Samoa,138
+2020-Q2,WS,Samoa,158
+2020-Q3,WS,Samoa,166
+2020-Q4,WS,Samoa,178
+2021-Q1,WS,Samoa,198
+2021-Q2,WS,Samoa,215
+2021-Q3,WS,Samoa,241
+2021-Q4,WS,Samoa,262
+2022-Q1,WS,Samoa,289
+2022-Q2,WS,Samoa,317
+2022-Q3,WS,Samoa,338
+2022-Q4,WS,Samoa,366
+2023-Q1,WS,Samoa,390
+2023-Q2,WS,Samoa,423
+2023-Q3,WS,Samoa,466
+2023-Q4,WS,Samoa,495
+2024-Q1,WS,Samoa,535
+2024-Q2,WS,Samoa,558
+2024-Q3,WS,Samoa,586
+2024-Q4,WS,Samoa,623
+2025-Q1,WS,Samoa,659
+2025-Q2,WS,Samoa,733
+2025-Q3,WS,Samoa,817
+2025-Q4,WS,Samoa,893
+2026-Q1,WS,Samoa,979
+2026-Q2,WS,Samoa,1119
+2020-Q1,SM,San Marino,349
+2020-Q2,SM,San Marino,393
+2020-Q3,SM,San Marino,439
+2020-Q4,SM,San Marino,466
+2021-Q1,SM,San Marino,495
+2021-Q2,SM,San Marino,538
+2021-Q3,SM,San Marino,555
+2021-Q4,SM,San Marino,578
+2022-Q1,SM,San Marino,612
+2022-Q2,SM,San Marino,621
+2022-Q3,SM,San Marino,641
+2022-Q4,SM,San Marino,665
+2023-Q1,SM,San Marino,693
+2023-Q2,SM,San Marino,744
+2023-Q3,SM,San Marino,776
+2023-Q4,SM,San Marino,793
+2024-Q1,SM,San Marino,837
+2024-Q2,SM,San Marino,879
+2024-Q3,SM,San Marino,917
+2024-Q4,SM,San Marino,962
+2025-Q1,SM,San Marino,1019
+2025-Q2,SM,San Marino,1119
+2025-Q3,SM,San Marino,1178
+2025-Q4,SM,San Marino,1297
+2026-Q1,SM,San Marino,1381
+2026-Q2,SM,San Marino,1508
+2020-Q1,ST,Sao Tome and Principe,132
+2020-Q2,ST,Sao Tome and Principe,145
+2020-Q3,ST,Sao Tome and Principe,154
+2020-Q4,ST,Sao Tome and Principe,170
+2021-Q1,ST,Sao Tome and Principe,178
+2021-Q2,ST,Sao Tome and Principe,189
+2021-Q3,ST,Sao Tome and Principe,192
+2021-Q4,ST,Sao Tome and Principe,193
+2022-Q1,ST,Sao Tome and Principe,182
+2022-Q2,ST,Sao Tome and Principe,202
+2022-Q3,ST,Sao Tome and Principe,219
+2022-Q4,ST,Sao Tome and Principe,247
+2023-Q1,ST,Sao Tome and Principe,254
+2023-Q2,ST,Sao Tome and Principe,280
+2023-Q3,ST,Sao Tome and Principe,299
+2023-Q4,ST,Sao Tome and Principe,313
+2024-Q1,ST,Sao Tome and Principe,333
+2024-Q2,ST,Sao Tome and Principe,382
+2024-Q3,ST,Sao Tome and Principe,394
+2024-Q4,ST,Sao Tome and Principe,423
+2025-Q1,ST,Sao Tome and Principe,495
+2025-Q2,ST,Sao Tome and Principe,586
+2025-Q3,ST,Sao Tome and Principe,612
+2025-Q4,ST,Sao Tome and Principe,753
+2026-Q1,ST,Sao Tome and Principe,859
+2026-Q2,ST,Sao Tome and Principe,978
+2020-Q1,SA,Saudi Arabia,166866
+2020-Q2,SA,Saudi Arabia,191828
+2020-Q3,SA,Saudi Arabia,213878
+2020-Q4,SA,Saudi Arabia,234329
+2021-Q1,SA,Saudi Arabia,255614
+2021-Q2,SA,Saudi Arabia,273934
+2021-Q3,SA,Saudi Arabia,294430
+2021-Q4,SA,Saudi Arabia,314763
+2022-Q1,SA,Saudi Arabia,336367
+2022-Q2,SA,Saudi Arabia,356148
+2022-Q3,SA,Saudi Arabia,378763
+2022-Q4,SA,Saudi Arabia,400801
+2023-Q1,SA,Saudi Arabia,426067
+2023-Q2,SA,Saudi Arabia,452266
+2023-Q3,SA,Saudi Arabia,481930
+2023-Q4,SA,Saudi Arabia,510284
+2024-Q1,SA,Saudi Arabia,546224
+2024-Q2,SA,Saudi Arabia,569919
+2024-Q3,SA,Saudi Arabia,596230
+2024-Q4,SA,Saudi Arabia,630310
+2025-Q1,SA,Saudi Arabia,671395
+2025-Q2,SA,Saudi Arabia,721658
+2025-Q3,SA,Saudi Arabia,803391
+2025-Q4,SA,Saudi Arabia,901427
+2026-Q1,SA,Saudi Arabia,988061
+2026-Q2,SA,Saudi Arabia,1101603
+2020-Q1,SN,Senegal,13736
+2020-Q2,SN,Senegal,15320
+2020-Q3,SN,Senegal,16619
+2020-Q4,SN,Senegal,17895
+2021-Q1,SN,Senegal,20184
+2021-Q2,SN,Senegal,22120
+2021-Q3,SN,Senegal,23610
+2021-Q4,SN,Senegal,25249
+2022-Q1,SN,Senegal,27345
+2022-Q2,SN,Senegal,29338
+2022-Q3,SN,Senegal,31016
+2022-Q4,SN,Senegal,33067
+2023-Q1,SN,Senegal,35984
+2023-Q2,SN,Senegal,38223
+2023-Q3,SN,Senegal,40195
+2023-Q4,SN,Senegal,42700
+2024-Q1,SN,Senegal,45896
+2024-Q2,SN,Senegal,48703
+2024-Q3,SN,Senegal,51413
+2024-Q4,SN,Senegal,54914
+2025-Q1,SN,Senegal,61855
+2025-Q2,SN,Senegal,66599
+2025-Q3,SN,Senegal,74825
+2025-Q4,SN,Senegal,82190
+2026-Q1,SN,Senegal,91364
+2026-Q2,SN,Senegal,103917
+2020-Q1,RS,Serbia,96769
+2020-Q2,RS,Serbia,103646
+2020-Q3,RS,Serbia,109737
+2020-Q4,RS,Serbia,117828
+2021-Q1,RS,Serbia,125527
+2021-Q2,RS,Serbia,132378
+2021-Q3,RS,Serbia,139109
+2021-Q4,RS,Serbia,148494
+2022-Q1,RS,Serbia,156374
+2022-Q2,RS,Serbia,164898
+2022-Q3,RS,Serbia,173622
+2022-Q4,RS,Serbia,185608
+2023-Q1,RS,Serbia,194954
+2023-Q2,RS,Serbia,205208
+2023-Q3,RS,Serbia,215144
+2023-Q4,RS,Serbia,224194
+2024-Q1,RS,Serbia,233915
+2024-Q2,RS,Serbia,242554
+2024-Q3,RS,Serbia,248951
+2024-Q4,RS,Serbia,256977
+2025-Q1,RS,Serbia,268158
+2025-Q2,RS,Serbia,277397
+2025-Q3,RS,Serbia,290242
+2025-Q4,RS,Serbia,306091
+2026-Q1,RS,Serbia,325368
+2026-Q2,RS,Serbia,345524
+2020-Q1,SC,Seychelles,831
+2020-Q2,SC,Seychelles,849
+2020-Q3,SC,Seychelles,885
+2020-Q4,SC,Seychelles,991
+2021-Q1,SC,Seychelles,1153
+2021-Q2,SC,Seychelles,1391
+2021-Q3,SC,Seychelles,1610
+2021-Q4,SC,Seychelles,1510
+2022-Q1,SC,Seychelles,2065
+2022-Q2,SC,Seychelles,2526
+2022-Q3,SC,Seychelles,3544
+2022-Q4,SC,Seychelles,4116
+2023-Q1,SC,Seychelles,4711
+2023-Q2,SC,Seychelles,7290
+2023-Q3,SC,Seychelles,7112
+2023-Q4,SC,Seychelles,6005
+2024-Q1,SC,Seychelles,6780
+2024-Q2,SC,Seychelles,7241
+2024-Q3,SC,Seychelles,7984
+2024-Q4,SC,Seychelles,8441
+2025-Q1,SC,Seychelles,9309
+2025-Q2,SC,Seychelles,9739
+2025-Q3,SC,Seychelles,15249
+2025-Q4,SC,Seychelles,21288
+2026-Q1,SC,Seychelles,26777
+2026-Q2,SC,Seychelles,35747
+2020-Q1,SL,Sierra Leone,1800
+2020-Q2,SL,Sierra Leone,2060
+2020-Q3,SL,Sierra Leone,2427
+2020-Q4,SL,Sierra Leone,2682
+2021-Q1,SL,Sierra Leone,2964
+2021-Q2,SL,Sierra Leone,3195
+2021-Q3,SL,Sierra Leone,3413
+2021-Q4,SL,Sierra Leone,3674
+2022-Q1,SL,Sierra Leone,4123
+2022-Q2,SL,Sierra Leone,4536
+2022-Q3,SL,Sierra Leone,4972
+2022-Q4,SL,Sierra Leone,5419
+2023-Q1,SL,Sierra Leone,5887
+2023-Q2,SL,Sierra Leone,6232
+2023-Q3,SL,Sierra Leone,6726
+2023-Q4,SL,Sierra Leone,7162
+2024-Q1,SL,Sierra Leone,7573
+2024-Q2,SL,Sierra Leone,8009
+2024-Q3,SL,Sierra Leone,8526
+2024-Q4,SL,Sierra Leone,9138
+2025-Q1,SL,Sierra Leone,10164
+2025-Q2,SL,Sierra Leone,11359
+2025-Q3,SL,Sierra Leone,13328
+2025-Q4,SL,Sierra Leone,15066
+2026-Q1,SL,Sierra Leone,16670
+2026-Q2,SL,Sierra Leone,19486
+2020-Q1,SG,Singapore,302591
+2020-Q2,SG,Singapore,330375
+2020-Q3,SG,Singapore,371132
+2020-Q4,SG,Singapore,402074
+2021-Q1,SG,Singapore,429261
+2021-Q2,SG,Singapore,477580
+2021-Q3,SG,Singapore,518833
+2021-Q4,SG,Singapore,562951
+2022-Q1,SG,Singapore,615939
+2022-Q2,SG,Singapore,672124
+2022-Q3,SG,Singapore,724785
+2022-Q4,SG,Singapore,774024
+2023-Q1,SG,Singapore,850023
+2023-Q2,SG,Singapore,943281
+2023-Q3,SG,Singapore,1020658
+2023-Q4,SG,Singapore,1091989
+2024-Q1,SG,Singapore,1180464
+2024-Q2,SG,Singapore,1235877
+2024-Q3,SG,Singapore,1311862
+2024-Q4,SG,Singapore,1398636
+2025-Q1,SG,Singapore,1524913
+2025-Q2,SG,Singapore,1629902
+2025-Q3,SG,Singapore,1794116
+2025-Q4,SG,Singapore,1944204
+2026-Q1,SG,Singapore,2170580
+2026-Q2,SG,Singapore,2527680
+2020-Q1,SX,Sint Maarten (Dutch part),268
+2020-Q2,SX,Sint Maarten (Dutch part),307
+2020-Q3,SX,Sint Maarten (Dutch part),339
+2020-Q4,SX,Sint Maarten (Dutch part),379
+2021-Q1,SX,Sint Maarten (Dutch part),422
+2021-Q2,SX,Sint Maarten (Dutch part),441
+2021-Q3,SX,Sint Maarten (Dutch part),467
+2021-Q4,SX,Sint Maarten (Dutch part),485
+2022-Q1,SX,Sint Maarten (Dutch part),518
+2022-Q2,SX,Sint Maarten (Dutch part),552
+2022-Q3,SX,Sint Maarten (Dutch part),588
+2022-Q4,SX,Sint Maarten (Dutch part),607
+2023-Q1,SX,Sint Maarten (Dutch part),645
+2023-Q2,SX,Sint Maarten (Dutch part),681
+2023-Q3,SX,Sint Maarten (Dutch part),726
+2023-Q4,SX,Sint Maarten (Dutch part),762
+2024-Q1,SX,Sint Maarten (Dutch part),812
+2024-Q2,SX,Sint Maarten (Dutch part),837
+2024-Q3,SX,Sint Maarten (Dutch part),855
+2024-Q4,SX,Sint Maarten (Dutch part),875
+2025-Q1,SX,Sint Maarten (Dutch part),950
+2025-Q2,SX,Sint Maarten (Dutch part),1037
+2025-Q3,SX,Sint Maarten (Dutch part),1073
+2025-Q4,SX,Sint Maarten (Dutch part),1153
+2026-Q1,SX,Sint Maarten (Dutch part),1299
+2026-Q2,SX,Sint Maarten (Dutch part),1470
+2020-Q1,SK,Slovakia,55554
+2020-Q2,SK,Slovakia,60596
+2020-Q3,SK,Slovakia,64339
+2020-Q4,SK,Slovakia,69384
+2021-Q1,SK,Slovakia,74875
+2021-Q2,SK,Slovakia,78489
+2021-Q3,SK,Slovakia,82378
+2021-Q4,SK,Slovakia,86324
+2022-Q1,SK,Slovakia,92645
+2022-Q2,SK,Slovakia,97625
+2022-Q3,SK,Slovakia,102527
+2022-Q4,SK,Slovakia,107129
+2023-Q1,SK,Slovakia,113578
+2023-Q2,SK,Slovakia,119251
+2023-Q3,SK,Slovakia,124732
+2023-Q4,SK,Slovakia,130512
+2024-Q1,SK,Slovakia,137731
+2024-Q2,SK,Slovakia,142443
+2024-Q3,SK,Slovakia,147801
+2024-Q4,SK,Slovakia,154214
+2025-Q1,SK,Slovakia,165103
+2025-Q2,SK,Slovakia,172001
+2025-Q3,SK,Slovakia,182138
+2025-Q4,SK,Slovakia,196050
+2026-Q1,SK,Slovakia,212894
+2026-Q2,SK,Slovakia,230069
+2020-Q1,SI,Slovenia,38214
+2020-Q2,SI,Slovenia,40710
+2020-Q3,SI,Slovenia,42549
+2020-Q4,SI,Slovenia,45506
+2021-Q1,SI,Slovenia,47992
+2021-Q2,SI,Slovenia,50093
+2021-Q3,SI,Slovenia,51881
+2021-Q4,SI,Slovenia,54561
+2022-Q1,SI,Slovenia,58230
+2022-Q2,SI,Slovenia,60983
+2022-Q3,SI,Slovenia,62948
+2022-Q4,SI,Slovenia,65814
+2023-Q1,SI,Slovenia,68774
+2023-Q2,SI,Slovenia,72020
+2023-Q3,SI,Slovenia,74300
+2023-Q4,SI,Slovenia,77396
+2024-Q1,SI,Slovenia,80949
+2024-Q2,SI,Slovenia,83423
+2024-Q3,SI,Slovenia,85725
+2024-Q4,SI,Slovenia,89466
+2025-Q1,SI,Slovenia,95306
+2025-Q2,SI,Slovenia,98155
+2025-Q3,SI,Slovenia,102504
+2025-Q4,SI,Slovenia,109273
+2026-Q1,SI,Slovenia,117306
+2026-Q2,SI,Slovenia,125231
+2020-Q1,SB,Solomon Islands,202
+2020-Q2,SB,Solomon Islands,229
+2020-Q3,SB,Solomon Islands,248
+2020-Q4,SB,Solomon Islands,294
+2021-Q1,SB,Solomon Islands,313
+2021-Q2,SB,Solomon Islands,330
+2021-Q3,SB,Solomon Islands,352
+2021-Q4,SB,Solomon Islands,379
+2022-Q1,SB,Solomon Islands,399
+2022-Q2,SB,Solomon Islands,433
+2022-Q3,SB,Solomon Islands,463
+2022-Q4,SB,Solomon Islands,490
+2023-Q1,SB,Solomon Islands,541
+2023-Q2,SB,Solomon Islands,589
+2023-Q3,SB,Solomon Islands,631
+2023-Q4,SB,Solomon Islands,657
+2024-Q1,SB,Solomon Islands,710
+2024-Q2,SB,Solomon Islands,751
+2024-Q3,SB,Solomon Islands,783
+2024-Q4,SB,Solomon Islands,816
+2025-Q1,SB,Solomon Islands,894
+2025-Q2,SB,Solomon Islands,1030
+2025-Q3,SB,Solomon Islands,1169
+2025-Q4,SB,Solomon Islands,1315
+2026-Q1,SB,Solomon Islands,1533
+2026-Q2,SB,Solomon Islands,1763
+2020-Q1,SO,Somalia,5156
+2020-Q2,SO,Somalia,5851
+2020-Q3,SO,Somalia,6727
+2020-Q4,SO,Somalia,7784
+2021-Q1,SO,Somalia,9412
+2021-Q2,SO,Somalia,10368
+2021-Q3,SO,Somalia,11417
+2021-Q4,SO,Somalia,12736
+2022-Q1,SO,Somalia,14424
+2022-Q2,SO,Somalia,15680
+2022-Q3,SO,Somalia,17145
+2022-Q4,SO,Somalia,18836
+2023-Q1,SO,Somalia,20479
+2023-Q2,SO,Somalia,21904
+2023-Q3,SO,Somalia,23560
+2023-Q4,SO,Somalia,29856
+2024-Q1,SO,Somalia,32447
+2024-Q2,SO,Somalia,34508
+2024-Q3,SO,Somalia,37522
+2024-Q4,SO,Somalia,40871
+2025-Q1,SO,Somalia,44356
+2025-Q2,SO,Somalia,48222
+2025-Q3,SO,Somalia,55069
+2025-Q4,SO,Somalia,64612
+2026-Q1,SO,Somalia,72309
+2026-Q2,SO,Somalia,81655
+2020-Q1,ZA,South Africa,202767
+2020-Q2,ZA,South Africa,225046
+2020-Q3,ZA,South Africa,246671
+2020-Q4,ZA,South Africa,261947
+2021-Q1,ZA,South Africa,280384
+2021-Q2,ZA,South Africa,299470
+2021-Q3,ZA,South Africa,319311
+2021-Q4,ZA,South Africa,337012
+2022-Q1,ZA,South Africa,362162
+2022-Q2,ZA,South Africa,387732
+2022-Q3,ZA,South Africa,412731
+2022-Q4,ZA,South Africa,432286
+2023-Q1,ZA,South Africa,469504
+2023-Q2,ZA,South Africa,509385
+2023-Q3,ZA,South Africa,540586
+2023-Q4,ZA,South Africa,564536
+2024-Q1,ZA,South Africa,602571
+2024-Q2,ZA,South Africa,634709
+2024-Q3,ZA,South Africa,665394
+2024-Q4,ZA,South Africa,694983
+2025-Q1,ZA,South Africa,741633
+2025-Q2,ZA,South Africa,808252
+2025-Q3,ZA,South Africa,889074
+2025-Q4,ZA,South Africa,962146
+2026-Q1,ZA,South Africa,1058997
+2026-Q2,ZA,South Africa,1167538
+2020-Q1,SS,South Sudan,235
+2020-Q2,SS,South Sudan,294
+2020-Q3,SS,South Sudan,366
+2020-Q4,SS,South Sudan,427
+2021-Q1,SS,South Sudan,494
+2021-Q2,SS,South Sudan,580
+2021-Q3,SS,South Sudan,680
+2021-Q4,SS,South Sudan,765
+2022-Q1,SS,South Sudan,855
+2022-Q2,SS,South Sudan,962
+2022-Q3,SS,South Sudan,1152
+2022-Q4,SS,South Sudan,1331
+2023-Q1,SS,South Sudan,1567
+2023-Q2,SS,South Sudan,1786
+2023-Q3,SS,South Sudan,2020
+2023-Q4,SS,South Sudan,2386
+2024-Q1,SS,South Sudan,2582
+2024-Q2,SS,South Sudan,2844
+2024-Q3,SS,South Sudan,3083
+2024-Q4,SS,South Sudan,3326
+2025-Q1,SS,South Sudan,3697
+2025-Q2,SS,South Sudan,4227
+2025-Q3,SS,South Sudan,5317
+2025-Q4,SS,South Sudan,6142
+2026-Q1,SS,South Sudan,7034
+2026-Q2,SS,South Sudan,8198
+2020-Q1,ES,Spain,650592
+2020-Q2,ES,Spain,711308
+2020-Q3,ES,Spain,753123
+2020-Q4,ES,Spain,812307
+2021-Q1,ES,Spain,869221
+2021-Q2,ES,Spain,917477
+2021-Q3,ES,Spain,960915
+2021-Q4,ES,Spain,1019602
+2022-Q1,ES,Spain,1094467
+2022-Q2,ES,Spain,1155246
+2022-Q3,ES,Spain,1210960
+2022-Q4,ES,Spain,1285942
+2023-Q1,ES,Spain,1370198
+2023-Q2,ES,Spain,1453100
+2023-Q3,ES,Spain,1521688
+2023-Q4,ES,Spain,1612713
+2024-Q1,ES,Spain,1720498
+2024-Q2,ES,Spain,1807052
+2024-Q3,ES,Spain,1882940
+2024-Q4,ES,Spain,1989867
+2025-Q1,ES,Spain,2116788
+2025-Q2,ES,Spain,2233283
+2025-Q3,ES,Spain,2380413
+2025-Q4,ES,Spain,2574611
+2026-Q1,ES,Spain,2802085
+2026-Q2,ES,Spain,3054326
+2020-Q1,LK,Sri Lanka,84292
+2020-Q2,LK,Sri Lanka,95516
+2020-Q3,LK,Sri Lanka,104093
+2020-Q4,LK,Sri Lanka,115313
+2021-Q1,LK,Sri Lanka,124223
+2021-Q2,LK,Sri Lanka,135679
+2021-Q3,LK,Sri Lanka,154117
+2021-Q4,LK,Sri Lanka,166992
+2022-Q1,LK,Sri Lanka,181002
+2022-Q2,LK,Sri Lanka,192232
+2022-Q3,LK,Sri Lanka,206980
+2022-Q4,LK,Sri Lanka,223564
+2023-Q1,LK,Sri Lanka,243299
+2023-Q2,LK,Sri Lanka,262954
+2023-Q3,LK,Sri Lanka,282588
+2023-Q4,LK,Sri Lanka,301030
+2024-Q1,LK,Sri Lanka,323028
+2024-Q2,LK,Sri Lanka,340783
+2024-Q3,LK,Sri Lanka,362247
+2024-Q4,LK,Sri Lanka,384783
+2025-Q1,LK,Sri Lanka,409518
+2025-Q2,LK,Sri Lanka,432098
+2025-Q3,LK,Sri Lanka,468278
+2025-Q4,LK,Sri Lanka,502346
+2026-Q1,LK,Sri Lanka,541411
+2026-Q2,LK,Sri Lanka,585759
+2020-Q1,SD,Sudan,11010
+2020-Q2,SD,Sudan,12353
+2020-Q3,SD,Sudan,13543
+2020-Q4,SD,Sudan,15434
+2021-Q1,SD,Sudan,16853
+2021-Q2,SD,Sudan,18265
+2021-Q3,SD,Sudan,19939
+2021-Q4,SD,Sudan,21177
+2022-Q1,SD,Sudan,22924
+2022-Q2,SD,Sudan,24321
+2022-Q3,SD,Sudan,26463
+2022-Q4,SD,Sudan,28745
+2023-Q1,SD,Sudan,30819
+2023-Q2,SD,Sudan,31327
+2023-Q3,SD,Sudan,32219
+2023-Q4,SD,Sudan,32549
+2024-Q1,SD,Sudan,32488
+2024-Q2,SD,Sudan,32501
+2024-Q3,SD,Sudan,32824
+2024-Q4,SD,Sudan,33450
+2025-Q1,SD,Sudan,34532
+2025-Q2,SD,Sudan,35794
+2025-Q3,SD,Sudan,39846
+2025-Q4,SD,Sudan,45023
+2026-Q1,SD,Sudan,49732
+2026-Q2,SD,Sudan,55190
+2020-Q1,SR,Suriname,1703
+2020-Q2,SR,Suriname,1916
+2020-Q3,SR,Suriname,2074
+2020-Q4,SR,Suriname,2234
+2021-Q1,SR,Suriname,2422
+2021-Q2,SR,Suriname,2598
+2021-Q3,SR,Suriname,2779
+2021-Q4,SR,Suriname,2939
+2022-Q1,SR,Suriname,3176
+2022-Q2,SR,Suriname,3386
+2022-Q3,SR,Suriname,3560
+2022-Q4,SR,Suriname,3723
+2023-Q1,SR,Suriname,4018
+2023-Q2,SR,Suriname,4330
+2023-Q3,SR,Suriname,4591
+2023-Q4,SR,Suriname,4847
+2024-Q1,SR,Suriname,5142
+2024-Q2,SR,Suriname,5439
+2024-Q3,SR,Suriname,5672
+2024-Q4,SR,Suriname,5962
+2025-Q1,SR,Suriname,6599
+2025-Q2,SR,Suriname,7140
+2025-Q3,SR,Suriname,7424
+2025-Q4,SR,Suriname,8082
+2026-Q1,SR,Suriname,8887
+2026-Q2,SR,Suriname,9946
+2020-Q1,SE,Sweden,321505
+2020-Q2,SE,Sweden,339616
+2020-Q3,SE,Sweden,358195
+2020-Q4,SE,Sweden,378992
+2021-Q1,SE,Sweden,398837
+2021-Q2,SE,Sweden,415782
+2021-Q3,SE,Sweden,433647
+2021-Q4,SE,Sweden,456674
+2022-Q1,SE,Sweden,485345
+2022-Q2,SE,Sweden,509831
+2022-Q3,SE,Sweden,532188
+2022-Q4,SE,Sweden,558592
+2023-Q1,SE,Sweden,585385
+2023-Q2,SE,Sweden,610668
+2023-Q3,SE,Sweden,636330
+2023-Q4,SE,Sweden,665114
+2024-Q1,SE,Sweden,699608
+2024-Q2,SE,Sweden,729456
+2024-Q3,SE,Sweden,752930
+2024-Q4,SE,Sweden,784016
+2025-Q1,SE,Sweden,822949
+2025-Q2,SE,Sweden,859715
+2025-Q3,SE,Sweden,906885
+2025-Q4,SE,Sweden,962139
+2026-Q1,SE,Sweden,1029024
+2026-Q2,SE,Sweden,1103095
+2020-Q1,CH,Switzerland,218096
+2020-Q2,CH,Switzerland,232183
+2020-Q3,CH,Switzerland,245643
+2020-Q4,CH,Switzerland,261426
+2021-Q1,CH,Switzerland,276209
+2021-Q2,CH,Switzerland,290158
+2021-Q3,CH,Switzerland,303277
+2021-Q4,CH,Switzerland,320661
+2022-Q1,CH,Switzerland,340839
+2022-Q2,CH,Switzerland,360201
+2022-Q3,CH,Switzerland,375796
+2022-Q4,CH,Switzerland,394402
+2023-Q1,CH,Switzerland,413957
+2023-Q2,CH,Switzerland,435394
+2023-Q3,CH,Switzerland,453622
+2023-Q4,CH,Switzerland,475424
+2024-Q1,CH,Switzerland,499736
+2024-Q2,CH,Switzerland,520443
+2024-Q3,CH,Switzerland,540768
+2024-Q4,CH,Switzerland,568066
+2025-Q1,CH,Switzerland,599880
+2025-Q2,CH,Switzerland,631763
+2025-Q3,CH,Switzerland,671374
+2025-Q4,CH,Switzerland,720134
+2026-Q1,CH,Switzerland,781300
+2026-Q2,CH,Switzerland,853115
+2020-Q1,SY,Syrian Arab Republic,14515
+2020-Q2,SY,Syrian Arab Republic,16155
+2020-Q3,SY,Syrian Arab Republic,17358
+2020-Q4,SY,Syrian Arab Republic,19037
+2021-Q1,SY,Syrian Arab Republic,20387
+2021-Q2,SY,Syrian Arab Republic,22617
+2021-Q3,SY,Syrian Arab Republic,24349
+2021-Q4,SY,Syrian Arab Republic,26127
+2022-Q1,SY,Syrian Arab Republic,27582
+2022-Q2,SY,Syrian Arab Republic,29534
+2022-Q3,SY,Syrian Arab Republic,31373
+2022-Q4,SY,Syrian Arab Republic,33197
+2023-Q1,SY,Syrian Arab Republic,34639
+2023-Q2,SY,Syrian Arab Republic,36906
+2023-Q3,SY,Syrian Arab Republic,39255
+2023-Q4,SY,Syrian Arab Republic,41622
+2024-Q1,SY,Syrian Arab Republic,43224
+2024-Q2,SY,Syrian Arab Republic,45044
+2024-Q3,SY,Syrian Arab Republic,46210
+2024-Q4,SY,Syrian Arab Republic,47480
+2025-Q1,SY,Syrian Arab Republic,49580
+2025-Q2,SY,Syrian Arab Republic,50892
+2025-Q3,SY,Syrian Arab Republic,54227
+2025-Q4,SY,Syrian Arab Republic,59799
+2026-Q1,SY,Syrian Arab Republic,67957
+2026-Q2,SY,Syrian Arab Republic,77767
+2020-Q1,TW,"Taiwan, Province of China",414767
+2020-Q2,TW,"Taiwan, Province of China",446342
+2020-Q3,TW,"Taiwan, Province of China",480230
+2020-Q4,TW,"Taiwan, Province of China",512233
+2021-Q1,TW,"Taiwan, Province of China",545832
+2021-Q2,TW,"Taiwan, Province of China",585430
+2021-Q3,TW,"Taiwan, Province of China",622391
+2021-Q4,TW,"Taiwan, Province of China",659942
+2022-Q1,TW,"Taiwan, Province of China",702084
+2022-Q2,TW,"Taiwan, Province of China",752092
+2022-Q3,TW,"Taiwan, Province of China",794930
+2022-Q4,TW,"Taiwan, Province of China",836840
+2023-Q1,TW,"Taiwan, Province of China",907211
+2023-Q2,TW,"Taiwan, Province of China",987536
+2023-Q3,TW,"Taiwan, Province of China",1049487
+2023-Q4,TW,"Taiwan, Province of China",1106311
+2024-Q1,TW,"Taiwan, Province of China",1178832
+2024-Q2,TW,"Taiwan, Province of China",1219387
+2024-Q3,TW,"Taiwan, Province of China",1271075
+2024-Q4,TW,"Taiwan, Province of China",1334820
+2025-Q1,TW,"Taiwan, Province of China",1417799
+2025-Q2,TW,"Taiwan, Province of China",1511720
+2025-Q3,TW,"Taiwan, Province of China",1614260
+2025-Q4,TW,"Taiwan, Province of China",1735979
+2026-Q1,TW,"Taiwan, Province of China",1890259
+2026-Q2,TW,"Taiwan, Province of China",2083789
+2020-Q1,TJ,Tajikistan,2599
+2020-Q2,TJ,Tajikistan,2811
+2020-Q3,TJ,Tajikistan,3194
+2020-Q4,TJ,Tajikistan,3756
+2021-Q1,TJ,Tajikistan,4327
+2021-Q2,TJ,Tajikistan,4808
+2021-Q3,TJ,Tajikistan,5274
+2021-Q4,TJ,Tajikistan,5597
+2022-Q1,TJ,Tajikistan,6140
+2022-Q2,TJ,Tajikistan,6721
+2022-Q3,TJ,Tajikistan,7424
+2022-Q4,TJ,Tajikistan,8244
+2023-Q1,TJ,Tajikistan,8937
+2023-Q2,TJ,Tajikistan,9613
+2023-Q3,TJ,Tajikistan,10610
+2023-Q4,TJ,Tajikistan,11355
+2024-Q1,TJ,Tajikistan,12351
+2024-Q2,TJ,Tajikistan,13040
+2024-Q3,TJ,Tajikistan,13891
+2024-Q4,TJ,Tajikistan,14692
+2025-Q1,TJ,Tajikistan,16007
+2025-Q2,TJ,Tajikistan,17649
+2025-Q3,TJ,Tajikistan,20062
+2025-Q4,TJ,Tajikistan,22663
+2026-Q1,TJ,Tajikistan,26111
+2026-Q2,TJ,Tajikistan,29879
+2020-Q1,TZ,"Tanzania, United Republic of",17267
+2020-Q2,TZ,"Tanzania, United Republic of",19288
+2020-Q3,TZ,"Tanzania, United Republic of",21372
+2020-Q4,TZ,"Tanzania, United Republic of",22745
+2021-Q1,TZ,"Tanzania, United Republic of",24089
+2021-Q2,TZ,"Tanzania, United Republic of",26518
+2021-Q3,TZ,"Tanzania, United Republic of",28341
+2021-Q4,TZ,"Tanzania, United Republic of",30232
+2022-Q1,TZ,"Tanzania, United Republic of",32358
+2022-Q2,TZ,"Tanzania, United Republic of",35625
+2022-Q3,TZ,"Tanzania, United Republic of",37923
+2022-Q4,TZ,"Tanzania, United Republic of",39754
+2023-Q1,TZ,"Tanzania, United Republic of",42327
+2023-Q2,TZ,"Tanzania, United Republic of",45353
+2023-Q3,TZ,"Tanzania, United Republic of",48357
+2023-Q4,TZ,"Tanzania, United Republic of",51367
+2024-Q1,TZ,"Tanzania, United Republic of",55681
+2024-Q2,TZ,"Tanzania, United Republic of",61372
+2024-Q3,TZ,"Tanzania, United Republic of",65542
+2024-Q4,TZ,"Tanzania, United Republic of",70044
+2025-Q1,TZ,"Tanzania, United Republic of",76288
+2025-Q2,TZ,"Tanzania, United Republic of",84757
+2025-Q3,TZ,"Tanzania, United Republic of",96581
+2025-Q4,TZ,"Tanzania, United Republic of",106127
+2026-Q1,TZ,"Tanzania, United Republic of",121146
+2026-Q2,TZ,"Tanzania, United Republic of",140947
+2020-Q1,TH,Thailand,304181
+2020-Q2,TH,Thailand,331449
+2020-Q3,TH,Thailand,358303
+2020-Q4,TH,Thailand,383466
+2021-Q1,TH,Thailand,412666
+2021-Q2,TH,Thailand,441763
+2021-Q3,TH,Thailand,476990
+2021-Q4,TH,Thailand,510059
+2022-Q1,TH,Thailand,589373
+2022-Q2,TH,Thailand,627698
+2022-Q3,TH,Thailand,683099
+2022-Q4,TH,Thailand,724189
+2023-Q1,TH,Thailand,764382
+2023-Q2,TH,Thailand,803463
+2023-Q3,TH,Thailand,858245
+2023-Q4,TH,Thailand,900719
+2024-Q1,TH,Thailand,978756
+2024-Q2,TH,Thailand,1009178
+2024-Q3,TH,Thailand,1048091
+2024-Q4,TH,Thailand,1090563
+2025-Q1,TH,Thailand,1145723
+2025-Q2,TH,Thailand,1203196
+2025-Q3,TH,Thailand,1314225
+2025-Q4,TH,Thailand,1437597
+2026-Q1,TH,Thailand,1570196
+2026-Q2,TH,Thailand,1747146
+2020-Q1,TL,Timor-Leste,433
+2020-Q2,TL,Timor-Leste,463
+2020-Q3,TL,Timor-Leste,487
+2020-Q4,TL,Timor-Leste,519
+2021-Q1,TL,Timor-Leste,560
+2021-Q2,TL,Timor-Leste,594
+2021-Q3,TL,Timor-Leste,614
+2021-Q4,TL,Timor-Leste,685
+2022-Q1,TL,Timor-Leste,751
+2022-Q2,TL,Timor-Leste,867
+2022-Q3,TL,Timor-Leste,970
+2022-Q4,TL,Timor-Leste,1017
+2023-Q1,TL,Timor-Leste,1118
+2023-Q2,TL,Timor-Leste,1213
+2023-Q3,TL,Timor-Leste,1325
+2023-Q4,TL,Timor-Leste,1433
+2024-Q1,TL,Timor-Leste,1579
+2024-Q2,TL,Timor-Leste,1718
+2024-Q3,TL,Timor-Leste,1848
+2024-Q4,TL,Timor-Leste,1946
+2025-Q1,TL,Timor-Leste,2222
+2025-Q2,TL,Timor-Leste,2349
+2025-Q3,TL,Timor-Leste,2670
+2025-Q4,TL,Timor-Leste,2990
+2026-Q1,TL,Timor-Leste,3545
+2026-Q2,TL,Timor-Leste,4312
+2020-Q1,TG,Togo,5107
+2020-Q2,TG,Togo,5650
+2020-Q3,TG,Togo,6279
+2020-Q4,TG,Togo,6845
+2021-Q1,TG,Togo,7475
+2021-Q2,TG,Togo,8309
+2021-Q3,TG,Togo,9017
+2021-Q4,TG,Togo,9784
+2022-Q1,TG,Togo,10730
+2022-Q2,TG,Togo,11610
+2022-Q3,TG,Togo,12700
+2022-Q4,TG,Togo,13761
+2023-Q1,TG,Togo,14875
+2023-Q2,TG,Togo,16053
+2023-Q3,TG,Togo,17044
+2023-Q4,TG,Togo,18183
+2024-Q1,TG,Togo,19365
+2024-Q2,TG,Togo,20597
+2024-Q3,TG,Togo,21836
+2024-Q4,TG,Togo,23297
+2025-Q1,TG,Togo,26970
+2025-Q2,TG,Togo,28565
+2025-Q3,TG,Togo,31619
+2025-Q4,TG,Togo,35980
+2026-Q1,TG,Togo,40421
+2026-Q2,TG,Togo,45690
+2020-Q1,TO,Tonga,127
+2020-Q2,TO,Tonga,150
+2020-Q3,TO,Tonga,164
+2020-Q4,TO,Tonga,168
+2021-Q1,TO,Tonga,180
+2021-Q2,TO,Tonga,192
+2021-Q3,TO,Tonga,213
+2021-Q4,TO,Tonga,223
+2022-Q1,TO,Tonga,227
+2022-Q2,TO,Tonga,248
+2022-Q3,TO,Tonga,263
+2022-Q4,TO,Tonga,290
+2023-Q1,TO,Tonga,311
+2023-Q2,TO,Tonga,333
+2023-Q3,TO,Tonga,354
+2023-Q4,TO,Tonga,367
+2024-Q1,TO,Tonga,401
+2024-Q2,TO,Tonga,433
+2024-Q3,TO,Tonga,447
+2024-Q4,TO,Tonga,466
+2025-Q1,TO,Tonga,504
+2025-Q2,TO,Tonga,594
+2025-Q3,TO,Tonga,619
+2025-Q4,TO,Tonga,697
+2026-Q1,TO,Tonga,778
+2026-Q2,TO,Tonga,891
+2020-Q1,TT,Trinidad and Tobago,8522
+2020-Q2,TT,Trinidad and Tobago,9753
+2020-Q3,TT,Trinidad and Tobago,10915
+2020-Q4,TT,Trinidad and Tobago,11983
+2021-Q1,TT,Trinidad and Tobago,13190
+2021-Q2,TT,Trinidad and Tobago,14332
+2021-Q3,TT,Trinidad and Tobago,15512
+2021-Q4,TT,Trinidad and Tobago,16573
+2022-Q1,TT,Trinidad and Tobago,18175
+2022-Q2,TT,Trinidad and Tobago,19172
+2022-Q3,TT,Trinidad and Tobago,20238
+2022-Q4,TT,Trinidad and Tobago,21132
+2023-Q1,TT,Trinidad and Tobago,22297
+2023-Q2,TT,Trinidad and Tobago,23535
+2023-Q3,TT,Trinidad and Tobago,24514
+2023-Q4,TT,Trinidad and Tobago,25457
+2024-Q1,TT,Trinidad and Tobago,26930
+2024-Q2,TT,Trinidad and Tobago,27938
+2024-Q3,TT,Trinidad and Tobago,28982
+2024-Q4,TT,Trinidad and Tobago,30428
+2025-Q1,TT,Trinidad and Tobago,33231
+2025-Q2,TT,Trinidad and Tobago,33727
+2025-Q3,TT,Trinidad and Tobago,36481
+2025-Q4,TT,Trinidad and Tobago,38880
+2026-Q1,TT,Trinidad and Tobago,41845
+2026-Q2,TT,Trinidad and Tobago,45768
+2020-Q1,TN,Tunisia,88631
+2020-Q2,TN,Tunisia,96518
+2020-Q3,TN,Tunisia,102800
+2020-Q4,TN,Tunisia,113249
+2021-Q1,TN,Tunisia,123955
+2021-Q2,TN,Tunisia,133148
+2021-Q3,TN,Tunisia,141516
+2021-Q4,TN,Tunisia,152080
+2022-Q1,TN,Tunisia,165393
+2022-Q2,TN,Tunisia,174269
+2022-Q3,TN,Tunisia,182535
+2022-Q4,TN,Tunisia,193939
+2023-Q1,TN,Tunisia,208372
+2023-Q2,TN,Tunisia,220399
+2023-Q3,TN,Tunisia,231523
+2023-Q4,TN,Tunisia,245586
+2024-Q1,TN,Tunisia,260464
+2024-Q2,TN,Tunisia,272555
+2024-Q3,TN,Tunisia,283326
+2024-Q4,TN,Tunisia,298164
+2025-Q1,TN,Tunisia,316372
+2025-Q2,TN,Tunisia,333356
+2025-Q3,TN,Tunisia,357283
+2025-Q4,TN,Tunisia,389842
+2026-Q1,TN,Tunisia,420582
+2026-Q2,TN,Tunisia,455987
+2020-Q1,TM,Turkmenistan,865
+2020-Q2,TM,Turkmenistan,1045
+2020-Q3,TM,Turkmenistan,2241
+2020-Q4,TM,Turkmenistan,3425
+2021-Q1,TM,Turkmenistan,3526
+2021-Q2,TM,Turkmenistan,3754
+2021-Q3,TM,Turkmenistan,4004
+2021-Q4,TM,Turkmenistan,4364
+2022-Q1,TM,Turkmenistan,4794
+2022-Q2,TM,Turkmenistan,5355
+2022-Q3,TM,Turkmenistan,5781
+2022-Q4,TM,Turkmenistan,5994
+2023-Q1,TM,Turkmenistan,6316
+2023-Q2,TM,Turkmenistan,6655
+2023-Q3,TM,Turkmenistan,6772
+2023-Q4,TM,Turkmenistan,7152
+2024-Q1,TM,Turkmenistan,7163
+2024-Q2,TM,Turkmenistan,7390
+2024-Q3,TM,Turkmenistan,7807
+2024-Q4,TM,Turkmenistan,8336
+2025-Q1,TM,Turkmenistan,8619
+2025-Q2,TM,Turkmenistan,8137
+2025-Q3,TM,Turkmenistan,7901
+2025-Q4,TM,Turkmenistan,7779
+2026-Q1,TM,Turkmenistan,7738
+2026-Q2,TM,Turkmenistan,7777
+2020-Q1,TC,Turks and Caicos Islands,194
+2020-Q2,TC,Turks and Caicos Islands,232
+2020-Q3,TC,Turks and Caicos Islands,271
+2020-Q4,TC,Turks and Caicos Islands,315
+2021-Q1,TC,Turks and Caicos Islands,346
+2021-Q2,TC,Turks and Caicos Islands,379
+2021-Q3,TC,Turks and Caicos Islands,396
+2021-Q4,TC,Turks and Caicos Islands,417
+2022-Q1,TC,Turks and Caicos Islands,451
+2022-Q2,TC,Turks and Caicos Islands,493
+2022-Q3,TC,Turks and Caicos Islands,522
+2022-Q4,TC,Turks and Caicos Islands,550
+2023-Q1,TC,Turks and Caicos Islands,579
+2023-Q2,TC,Turks and Caicos Islands,619
+2023-Q3,TC,Turks and Caicos Islands,662
+2023-Q4,TC,Turks and Caicos Islands,700
+2024-Q1,TC,Turks and Caicos Islands,741
+2024-Q2,TC,Turks and Caicos Islands,782
+2024-Q3,TC,Turks and Caicos Islands,810
+2024-Q4,TC,Turks and Caicos Islands,845
+2025-Q1,TC,Turks and Caicos Islands,882
+2025-Q2,TC,Turks and Caicos Islands,1238
+2025-Q3,TC,Turks and Caicos Islands,1081
+2025-Q4,TC,Turks and Caicos Islands,1174
+2026-Q1,TC,Turks and Caicos Islands,1286
+2026-Q2,TC,Turks and Caicos Islands,1423
+2020-Q1,TR,Türkiye,480618
+2020-Q2,TR,Türkiye,542562
+2020-Q3,TR,Türkiye,596755
+2020-Q4,TR,Türkiye,670969
+2021-Q1,TR,Türkiye,747120
+2021-Q2,TR,Türkiye,815145
+2021-Q3,TR,Türkiye,863930
+2021-Q4,TR,Türkiye,926888
+2022-Q1,TR,Türkiye,1015107
+2022-Q2,TR,Türkiye,1085601
+2022-Q3,TR,Türkiye,1157705
+2022-Q4,TR,Türkiye,1243553
+2023-Q1,TR,Türkiye,1317401
+2023-Q2,TR,Türkiye,1396972
+2023-Q3,TR,Türkiye,1498372
+2023-Q4,TR,Türkiye,1581758
+2024-Q1,TR,Türkiye,1675304
+2024-Q2,TR,Türkiye,1729362
+2024-Q3,TR,Türkiye,1791160
+2024-Q4,TR,Türkiye,1864219
+2025-Q1,TR,Türkiye,1954709
+2025-Q2,TR,Türkiye,2045120
+2025-Q3,TR,Türkiye,2181072
+2025-Q4,TR,Türkiye,2362908
+2026-Q1,TR,Türkiye,2544065
+2026-Q2,TR,Türkiye,2748151
+2020-Q1,UG,Uganda,21053
+2020-Q2,UG,Uganda,23072
+2020-Q3,UG,Uganda,24971
+2020-Q4,UG,Uganda,26676
+2021-Q1,UG,Uganda,27846
+2021-Q2,UG,Uganda,29917
+2021-Q3,UG,Uganda,33204
+2021-Q4,UG,Uganda,36304
+2022-Q1,UG,Uganda,39472
+2022-Q2,UG,Uganda,42374
+2022-Q3,UG,Uganda,45996
+2022-Q4,UG,Uganda,49197
+2023-Q1,UG,Uganda,52672
+2023-Q2,UG,Uganda,56274
+2023-Q3,UG,Uganda,60371
+2023-Q4,UG,Uganda,64232
+2024-Q1,UG,Uganda,68495
+2024-Q2,UG,Uganda,72510
+2024-Q3,UG,Uganda,77988
+2024-Q4,UG,Uganda,83906
+2025-Q1,UG,Uganda,91451
+2025-Q2,UG,Uganda,100212
+2025-Q3,UG,Uganda,115137
+2025-Q4,UG,Uganda,130626
+2026-Q1,UG,Uganda,147165
+2026-Q2,UG,Uganda,167060
+2020-Q1,UA,Ukraine,568562
+2020-Q2,UA,Ukraine,611294
+2020-Q3,UA,Ukraine,650147
+2020-Q4,UA,Ukraine,693442
+2021-Q1,UA,Ukraine,737846
+2021-Q2,UA,Ukraine,776084
+2021-Q3,UA,Ukraine,818046
+2021-Q4,UA,Ukraine,870261
+2022-Q1,UA,Ukraine,931796
+2022-Q2,UA,Ukraine,954612
+2022-Q3,UA,Ukraine,992765
+2022-Q4,UA,Ukraine,1029538
+2023-Q1,UA,Ukraine,1071147
+2023-Q2,UA,Ukraine,1122708
+2023-Q3,UA,Ukraine,1176158
+2023-Q4,UA,Ukraine,1244062
+2024-Q1,UA,Ukraine,1274317
+2024-Q2,UA,Ukraine,1311480
+2024-Q3,UA,Ukraine,1349094
+2024-Q4,UA,Ukraine,1378125
+2025-Q1,UA,Ukraine,1430578
+2025-Q2,UA,Ukraine,1492408
+2025-Q3,UA,Ukraine,1577185
+2025-Q4,UA,Ukraine,1651906
+2026-Q1,UA,Ukraine,1729006
+2026-Q2,UA,Ukraine,1825045
+2020-Q1,AE,United Arab Emirates,95190
+2020-Q2,AE,United Arab Emirates,110078
+2020-Q3,AE,United Arab Emirates,122101
+2020-Q4,AE,United Arab Emirates,133327
+2021-Q1,AE,United Arab Emirates,145143
+2021-Q2,AE,United Arab Emirates,156951
+2021-Q3,AE,United Arab Emirates,167202
+2021-Q4,AE,United Arab Emirates,179501
+2022-Q1,AE,United Arab Emirates,196134
+2022-Q2,AE,United Arab Emirates,211046
+2022-Q3,AE,United Arab Emirates,224821
+2022-Q4,AE,United Arab Emirates,242446
+2023-Q1,AE,United Arab Emirates,264766
+2023-Q2,AE,United Arab Emirates,287270
+2023-Q3,AE,United Arab Emirates,308913
+2023-Q4,AE,United Arab Emirates,331735
+2024-Q1,AE,United Arab Emirates,358187
+2024-Q2,AE,United Arab Emirates,377607
+2024-Q3,AE,United Arab Emirates,397298
+2024-Q4,AE,United Arab Emirates,422730
+2025-Q1,AE,United Arab Emirates,453949
+2025-Q2,AE,United Arab Emirates,487478
+2025-Q3,AE,United Arab Emirates,534821
+2025-Q4,AE,United Arab Emirates,591961
+2026-Q1,AE,United Arab Emirates,656185
+2026-Q2,AE,United Arab Emirates,732839
+2020-Q1,GB,United Kingdom,1635516
+2020-Q2,GB,United Kingdom,1749625
+2020-Q3,GB,United Kingdom,1843208
+2020-Q4,GB,United Kingdom,1956184
+2021-Q1,GB,United Kingdom,2075096
+2021-Q2,GB,United Kingdom,2175726
+2021-Q3,GB,United Kingdom,2272740
+2021-Q4,GB,United Kingdom,2398439
+2022-Q1,GB,United Kingdom,2555010
+2022-Q2,GB,United Kingdom,2686737
+2022-Q3,GB,United Kingdom,2805910
+2022-Q4,GB,United Kingdom,2946458
+2023-Q1,GB,United Kingdom,3110915
+2023-Q2,GB,United Kingdom,3278228
+2023-Q3,GB,United Kingdom,3422806
+2023-Q4,GB,United Kingdom,3595978
+2024-Q1,GB,United Kingdom,3796457
+2024-Q2,GB,United Kingdom,3935798
+2024-Q3,GB,United Kingdom,4080458
+2024-Q4,GB,United Kingdom,4258046
+2025-Q1,GB,United Kingdom,4465829
+2025-Q2,GB,United Kingdom,4684240
+2025-Q3,GB,United Kingdom,4927421
+2025-Q4,GB,United Kingdom,5220983
+2026-Q1,GB,United Kingdom,5559767
+2026-Q2,GB,United Kingdom,5953889
+2020-Q1,US,United States,9763122
+2020-Q2,US,United States,10434232
+2020-Q3,US,United States,11086139
+2020-Q4,US,United States,11660333
+2021-Q1,US,United States,12307169
+2021-Q2,US,United States,12895305
+2021-Q3,US,United States,13515151
+2021-Q4,US,United States,14190290
+2022-Q1,US,United States,15137065
+2022-Q2,US,United States,15941648
+2022-Q3,US,United States,16686238
+2022-Q4,US,United States,17416689
+2023-Q1,US,United States,18326730
+2023-Q2,US,United States,19338656
+2023-Q3,US,United States,20226711
+2023-Q4,US,United States,21077020
+2024-Q1,US,United States,22233197
+2024-Q2,US,United States,23027788
+2024-Q3,US,United States,23845773
+2024-Q4,US,United States,24759357
+2025-Q1,US,United States,25853769
+2025-Q2,US,United States,27113067
+2025-Q3,US,United States,28629080
+2025-Q4,US,United States,30298253
+2026-Q1,US,United States,32410529
+2026-Q2,US,United States,35064239
+2020-Q1,UY,Uruguay,35715
+2020-Q2,UY,Uruguay,39419
+2020-Q3,UY,Uruguay,43159
+2020-Q4,UY,Uruguay,45990
+2021-Q1,UY,Uruguay,49018
+2021-Q2,UY,Uruguay,52690
+2021-Q3,UY,Uruguay,56909
+2021-Q4,UY,Uruguay,59696
+2022-Q1,UY,Uruguay,63840
+2022-Q2,UY,Uruguay,68753
+2022-Q3,UY,Uruguay,73881
+2022-Q4,UY,Uruguay,77628
+2023-Q1,UY,Uruguay,81919
+2023-Q2,UY,Uruguay,87926
+2023-Q3,UY,Uruguay,93387
+2023-Q4,UY,Uruguay,97024
+2024-Q1,UY,Uruguay,101830
+2024-Q2,UY,Uruguay,107319
+2024-Q3,UY,Uruguay,112462
+2024-Q4,UY,Uruguay,117234
+2025-Q1,UY,Uruguay,123580
+2025-Q2,UY,Uruguay,129798
+2025-Q3,UY,Uruguay,140220
+2025-Q4,UY,Uruguay,149551
+2026-Q1,UY,Uruguay,160501
+2026-Q2,UY,Uruguay,177169
+2020-Q1,UZ,Uzbekistan,24575
+2020-Q2,UZ,Uzbekistan,29267
+2020-Q3,UZ,Uzbekistan,34889
+2020-Q4,UZ,Uzbekistan,41139
+2021-Q1,UZ,Uzbekistan,48415
+2021-Q2,UZ,Uzbekistan,56168
+2021-Q3,UZ,Uzbekistan,64278
+2021-Q4,UZ,Uzbekistan,74253
+2022-Q1,UZ,Uzbekistan,86479
+2022-Q2,UZ,Uzbekistan,98721
+2022-Q3,UZ,Uzbekistan,110371
+2022-Q4,UZ,Uzbekistan,125981
+2023-Q1,UZ,Uzbekistan,140105
+2023-Q2,UZ,Uzbekistan,154003
+2023-Q3,UZ,Uzbekistan,167475
+2023-Q4,UZ,Uzbekistan,182921
+2024-Q1,UZ,Uzbekistan,199289
+2024-Q2,UZ,Uzbekistan,212185
+2024-Q3,UZ,Uzbekistan,222625
+2024-Q4,UZ,Uzbekistan,238184
+2025-Q1,UZ,Uzbekistan,257749
+2025-Q2,UZ,Uzbekistan,275788
+2025-Q3,UZ,Uzbekistan,306711
+2025-Q4,UZ,Uzbekistan,349244
+2026-Q1,UZ,Uzbekistan,395040
+2026-Q2,UZ,Uzbekistan,445969
+2020-Q1,VU,Vanuatu,247
+2020-Q2,VU,Vanuatu,276
+2020-Q3,VU,Vanuatu,296
+2020-Q4,VU,Vanuatu,312
+2021-Q1,VU,Vanuatu,328
+2021-Q2,VU,Vanuatu,348
+2021-Q3,VU,Vanuatu,368
+2021-Q4,VU,Vanuatu,392
+2022-Q1,VU,Vanuatu,425
+2022-Q2,VU,Vanuatu,451
+2022-Q3,VU,Vanuatu,493
+2022-Q4,VU,Vanuatu,521
+2023-Q1,VU,Vanuatu,554
+2023-Q2,VU,Vanuatu,600
+2023-Q3,VU,Vanuatu,628
+2023-Q4,VU,Vanuatu,654
+2024-Q1,VU,Vanuatu,691
+2024-Q2,VU,Vanuatu,710
+2024-Q3,VU,Vanuatu,765
+2024-Q4,VU,Vanuatu,903
+2025-Q1,VU,Vanuatu,1046
+2025-Q2,VU,Vanuatu,1001
+2025-Q3,VU,Vanuatu,1109
+2025-Q4,VU,Vanuatu,1201
+2026-Q1,VU,Vanuatu,1289
+2026-Q2,VU,Vanuatu,1451
+2020-Q1,VE,"Venezuela, Bolivarian Republic of",83817
+2020-Q2,VE,"Venezuela, Bolivarian Republic of",89282
+2020-Q3,VE,"Venezuela, Bolivarian Republic of",95465
+2020-Q4,VE,"Venezuela, Bolivarian Republic of",100228
+2021-Q1,VE,"Venezuela, Bolivarian Republic of",105798
+2021-Q2,VE,"Venezuela, Bolivarian Republic of",111074
+2021-Q3,VE,"Venezuela, Bolivarian Republic of",116360
+2021-Q4,VE,"Venezuela, Bolivarian Republic of",120903
+2022-Q1,VE,"Venezuela, Bolivarian Republic of",127527
+2022-Q2,VE,"Venezuela, Bolivarian Republic of",133810
+2022-Q3,VE,"Venezuela, Bolivarian Republic of",141050
+2022-Q4,VE,"Venezuela, Bolivarian Republic of",147568
+2023-Q1,VE,"Venezuela, Bolivarian Republic of",156172
+2023-Q2,VE,"Venezuela, Bolivarian Republic of",167204
+2023-Q3,VE,"Venezuela, Bolivarian Republic of",177624
+2023-Q4,VE,"Venezuela, Bolivarian Republic of",187079
+2024-Q1,VE,"Venezuela, Bolivarian Republic of",203090
+2024-Q2,VE,"Venezuela, Bolivarian Republic of",216340
+2024-Q3,VE,"Venezuela, Bolivarian Republic of",224877
+2024-Q4,VE,"Venezuela, Bolivarian Republic of",231096
+2025-Q1,VE,"Venezuela, Bolivarian Republic of",244921
+2025-Q2,VE,"Venezuela, Bolivarian Republic of",257825
+2025-Q3,VE,"Venezuela, Bolivarian Republic of",284220
+2025-Q4,VE,"Venezuela, Bolivarian Republic of",313110
+2026-Q1,VE,"Venezuela, Bolivarian Republic of",345018
+2026-Q2,VE,"Venezuela, Bolivarian Republic of",375920
+2020-Q1,VN,Viet Nam,505532
+2020-Q2,VN,Viet Nam,559974
+2020-Q3,VN,Viet Nam,601156
+2020-Q4,VN,Viet Nam,648835
+2021-Q1,VN,Viet Nam,691796
+2021-Q2,VN,Viet Nam,751010
+2021-Q3,VN,Viet Nam,843598
+2021-Q4,VN,Viet Nam,936490
+2022-Q1,VN,Viet Nam,1002684
+2022-Q2,VN,Viet Nam,1070392
+2022-Q3,VN,Viet Nam,1144766
+2022-Q4,VN,Viet Nam,1237554
+2023-Q1,VN,Viet Nam,1313681
+2023-Q2,VN,Viet Nam,1430601
+2023-Q3,VN,Viet Nam,1537574
+2023-Q4,VN,Viet Nam,1617140
+2024-Q1,VN,Viet Nam,1739877
+2024-Q2,VN,Viet Nam,1832224
+2024-Q3,VN,Viet Nam,1931120
+2024-Q4,VN,Viet Nam,2068806
+2025-Q1,VN,Viet Nam,2198359
+2025-Q2,VN,Viet Nam,2314072
+2025-Q3,VN,Viet Nam,2507142
+2025-Q4,VN,Viet Nam,2760619
+2026-Q1,VN,Viet Nam,2972715
+2026-Q2,VN,Viet Nam,3244777
+2020-Q1,VG,"Virgin Islands, British",189
+2020-Q2,VG,"Virgin Islands, British",270
+2020-Q3,VG,"Virgin Islands, British",273
+2020-Q4,VG,"Virgin Islands, British",283
+2021-Q1,VG,"Virgin Islands, British",305
+2021-Q2,VG,"Virgin Islands, British",337
+2021-Q3,VG,"Virgin Islands, British",355
+2021-Q4,VG,"Virgin Islands, British",382
+2022-Q1,VG,"Virgin Islands, British",406
+2022-Q2,VG,"Virgin Islands, British",412
+2022-Q3,VG,"Virgin Islands, British",413
+2022-Q4,VG,"Virgin Islands, British",450
+2023-Q1,VG,"Virgin Islands, British",547
+2023-Q2,VG,"Virgin Islands, British",570
+2023-Q3,VG,"Virgin Islands, British",584
+2023-Q4,VG,"Virgin Islands, British",629
+2024-Q1,VG,"Virgin Islands, British",663
+2024-Q2,VG,"Virgin Islands, British",661
+2024-Q3,VG,"Virgin Islands, British",683
+2024-Q4,VG,"Virgin Islands, British",787
+2025-Q1,VG,"Virgin Islands, British",834
+2025-Q2,VG,"Virgin Islands, British",947
+2025-Q3,VG,"Virgin Islands, British",980
+2025-Q4,VG,"Virgin Islands, British",1071
+2026-Q1,VG,"Virgin Islands, British",1216
+2026-Q2,VG,"Virgin Islands, British",1584
+2020-Q1,VI,"Virgin Islands, U.S.",673
+2020-Q2,VI,"Virgin Islands, U.S.",812
+2020-Q3,VI,"Virgin Islands, U.S.",919
+2020-Q4,VI,"Virgin Islands, U.S.",986
+2021-Q1,VI,"Virgin Islands, U.S.",1079
+2021-Q2,VI,"Virgin Islands, U.S.",1166
+2021-Q3,VI,"Virgin Islands, U.S.",1236
+2021-Q4,VI,"Virgin Islands, U.S.",1313
+2022-Q1,VI,"Virgin Islands, U.S.",1417
+2022-Q2,VI,"Virgin Islands, U.S.",1477
+2022-Q3,VI,"Virgin Islands, U.S.",1547
+2022-Q4,VI,"Virgin Islands, U.S.",1603
+2023-Q1,VI,"Virgin Islands, U.S.",1659
+2023-Q2,VI,"Virgin Islands, U.S.",1748
+2023-Q3,VI,"Virgin Islands, U.S.",1822
+2023-Q4,VI,"Virgin Islands, U.S.",1868
+2024-Q1,VI,"Virgin Islands, U.S.",1987
+2024-Q2,VI,"Virgin Islands, U.S.",2062
+2024-Q3,VI,"Virgin Islands, U.S.",2117
+2024-Q4,VI,"Virgin Islands, U.S.",2184
+2025-Q1,VI,"Virgin Islands, U.S.",2274
+2025-Q2,VI,"Virgin Islands, U.S.",2457
+2025-Q3,VI,"Virgin Islands, U.S.",2554
+2025-Q4,VI,"Virgin Islands, U.S.",2710
+2026-Q1,VI,"Virgin Islands, U.S.",2892
+2026-Q2,VI,"Virgin Islands, U.S.",3238
+2020-Q1,YE,Yemen,12584
+2020-Q2,YE,Yemen,14080
+2020-Q3,YE,Yemen,15710
+2020-Q4,YE,Yemen,17516
+2021-Q1,YE,Yemen,19751
+2021-Q2,YE,Yemen,21926
+2021-Q3,YE,Yemen,24490
+2021-Q4,YE,Yemen,27142
+2022-Q1,YE,Yemen,29840
+2022-Q2,YE,Yemen,32576
+2022-Q3,YE,Yemen,36082
+2022-Q4,YE,Yemen,40086
+2023-Q1,YE,Yemen,44363
+2023-Q2,YE,Yemen,48468
+2023-Q3,YE,Yemen,54063
+2023-Q4,YE,Yemen,59222
+2024-Q1,YE,Yemen,64246
+2024-Q2,YE,Yemen,67646
+2024-Q3,YE,Yemen,72767
+2024-Q4,YE,Yemen,79137
+2025-Q1,YE,Yemen,86324
+2025-Q2,YE,Yemen,94603
+2025-Q3,YE,Yemen,113783
+2025-Q4,YE,Yemen,133164
+2026-Q1,YE,Yemen,146772
+2026-Q2,YE,Yemen,164027
+2020-Q1,ZM,Zambia,6964
+2020-Q2,ZM,Zambia,8048
+2020-Q3,ZM,Zambia,9033
+2020-Q4,ZM,Zambia,9847
+2021-Q1,ZM,Zambia,10877
+2021-Q2,ZM,Zambia,11869
+2021-Q3,ZM,Zambia,12944
+2021-Q4,ZM,Zambia,14008
+2022-Q1,ZM,Zambia,15367
+2022-Q2,ZM,Zambia,16662
+2022-Q3,ZM,Zambia,18096
+2022-Q4,ZM,Zambia,19443
+2023-Q1,ZM,Zambia,20975
+2023-Q2,ZM,Zambia,22853
+2023-Q3,ZM,Zambia,24503
+2023-Q4,ZM,Zambia,25983
+2024-Q1,ZM,Zambia,28399
+2024-Q2,ZM,Zambia,30499
+2024-Q3,ZM,Zambia,32704
+2024-Q4,ZM,Zambia,35507
+2025-Q1,ZM,Zambia,38852
+2025-Q2,ZM,Zambia,42738
+2025-Q3,ZM,Zambia,50681
+2025-Q4,ZM,Zambia,57053
+2026-Q1,ZM,Zambia,64531
+2026-Q2,ZM,Zambia,73066
+2020-Q1,ZW,Zimbabwe,13270
+2020-Q2,ZW,Zimbabwe,14787
+2020-Q3,ZW,Zimbabwe,16351
+2020-Q4,ZW,Zimbabwe,17355
+2021-Q1,ZW,Zimbabwe,18740
+2021-Q2,ZW,Zimbabwe,20321
+2021-Q3,ZW,Zimbabwe,21794
+2021-Q4,ZW,Zimbabwe,23154
+2022-Q1,ZW,Zimbabwe,24924
+2022-Q2,ZW,Zimbabwe,26742
+2022-Q3,ZW,Zimbabwe,28680
+2022-Q4,ZW,Zimbabwe,30390
+2023-Q1,ZW,Zimbabwe,32544
+2023-Q2,ZW,Zimbabwe,34626
+2023-Q3,ZW,Zimbabwe,36333
+2023-Q4,ZW,Zimbabwe,38118
+2024-Q1,ZW,Zimbabwe,40726
+2024-Q2,ZW,Zimbabwe,43628
+2024-Q3,ZW,Zimbabwe,46049
+2024-Q4,ZW,Zimbabwe,49319
+2025-Q1,ZW,Zimbabwe,53796
+2025-Q2,ZW,Zimbabwe,59415
+2025-Q3,ZW,Zimbabwe,68050
+2025-Q4,ZW,Zimbabwe,75557
+2026-Q1,ZW,Zimbabwe,84670
+2026-Q2,ZW,Zimbabwe,96576
+2020-Q1,AX,Åland Islands,404
+2020-Q2,AX,Åland Islands,394
+2020-Q3,AX,Åland Islands,472
+2020-Q4,AX,Åland Islands,514
+2021-Q1,AX,Åland Islands,596
+2021-Q2,AX,Åland Islands,633
+2021-Q3,AX,Åland Islands,659
+2021-Q4,AX,Åland Islands,701
+2022-Q1,AX,Åland Islands,838
+2022-Q2,AX,Åland Islands,910
+2022-Q3,AX,Åland Islands,962
+2022-Q4,AX,Åland Islands,1038
+2023-Q1,AX,Åland Islands,1003
+2023-Q2,AX,Åland Islands,1032
+2023-Q3,AX,Åland Islands,1074
+2023-Q4,AX,Åland Islands,1096
+2024-Q1,AX,Åland Islands,1142
+2024-Q2,AX,Åland Islands,1233
+2024-Q3,AX,Åland Islands,1304
+2024-Q4,AX,Åland Islands,1362
+2025-Q1,AX,Åland Islands,1439
+2025-Q2,AX,Åland Islands,1533
+2025-Q3,AX,Åland Islands,1590
+2025-Q4,AX,Åland Islands,1673
+2026-Q1,AX,Åland Islands,1753
+2026-Q2,AX,Åland Islands,1872
