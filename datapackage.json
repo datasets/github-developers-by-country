@@ -1,7 +1,7 @@
 {
   "name": "github-developers-by-country",
   "title": "GitHub developers by country",
-  "description": "How many GitHub developer accounts each country has every quarter since 2020, and how many developers push code in each major programming language. India, with 29 million, is closing on the US (35 million) and added more in the past year.",
+  "description": "India, with 29 million GitHub developer accounts, is closing on the US (35 million) and added more in the past year. How many GitHub developer accounts each country has every quarter since 2020, and how many developers push code in each major programming language.",
   "keywords": [
     "github developers by country",
     "software developers by country",
@@ -176,7 +176,8 @@
             "type": "temporal",
             "title": null,
             "axis": {
-              "format": "%Y"
+              "format": "%Y",
+              "tickCount": "year"
             }
           },
           "y": {

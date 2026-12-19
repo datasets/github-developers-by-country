@@ -1,4 +1,4 @@
-How many GitHub developer accounts each country has every quarter since 2020, and how many developers push code in each major programming language. India, with 29 million, is closing on the US (35 million) and added more in the past year. From GitHub's Innovation Graph, updated quarterly.
+India, with 29 million GitHub developer accounts, is closing on the US (35 million) and added more in the past year. How many GitHub developer accounts each country has every quarter since 2020, and how many developers push code in each major programming language. From GitHub's Innovation Graph, updated quarterly.
 
 ## What stands out
 
