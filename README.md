@@ -2,7 +2,7 @@ India, with 29 million GitHub developer accounts, is closing on the US (35 milli
 
 ## What stands out
 
-- **India is catching the US.** India had 29.0 million GitHub developer accounts in mid-2026 and the US 35.1 million. India added 8.5 million in the year, the US 7.9 million; since 2020 India's count has grown sevenfold, the US's 3.6-fold.
+- **India is catching the US.** India had 29.0 million GitHub developer accounts in mid-2026 and the US 35.1 million. India added 8.5 million in the year, the US 8 million; since 2020 India's count has grown sevenfold, the US's 3.6-fold.
 - **More developers code in Python and JavaScript in India than in the US.** 908,000 developers in India pushed Python code in the second quarter of 2026, against 746,000 in the US; in early 2020 the US had three times as many as India.
 - **Among the fastest growth:** Nigeria's count rose elevenfold since 2020, from 174,000 to 2.0 million; Iraq's, Bangladesh's and Pakistan's about ninefold (among countries with over 50,000 accounts in 2020).
 
